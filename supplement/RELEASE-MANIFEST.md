@@ -48,11 +48,12 @@ undo the completed Version 1 publication record.
 | Source archive SHA-256 | computed from the immutable export archive |
 | Source archive bytes | computed from the immutable export archive |
 | PDF artifact | `prs-beyond-redundancy-four.pdf` |
-| Local built PDF SHA-256 | `fae8e8ae26a204d7a33971f7b3519d902a4e3acf79a1d368bd692f06aceb4e61` |
-| Local built PDF bytes | `471926` |
+| Local built PDF SHA-256 | `3369ce97dd49842e63a133b2fd43fc1298084a53d30712f253b5e188828bae8b` |
+| Local built PDF bytes | `475874` |
 | PDF SHA-256 | computed from the immutable export build |
 | PDF bytes | computed from the immutable export build |
 | Toolchain lock | `supplement/toolchain/`; five pinned files with hashes below |
+| Companion software | `software/projective-reed-solomon/`; independently locked and hashed by `supplement/SOFTWARE-MANIFEST.json` |
 
 ## Artifact rows
 
@@ -64,11 +65,13 @@ record SHA-256 plus exact byte count.
 
 | Manifest object | SHA-256 | Bytes |
 |---|---|---:|
-| `EVIDENCE-MANIFEST.json` | `b2f063aecc881c77a2c8544195a40e8215a2d5196e7b074acef4ed71ec601c42` | 21513 |
-| `EVIDENCE-ROWS.md` | `f477c19d75e2eb27e5961b896257e4bc0f7bd8dac51dd421b2924da323b21bc9` | 14280 |
-| `package_evidence_bundle.py` | `6d231b8b1d6c7384c482c6c408433400ae2f23305cf61514de17277e35574f79` | 15090 |
-| `verify.py` | `85994615bee2ed33efd74ab102937fe8365113c4d71a6d2d92671fc5b7fb1aa4` | 16721 |
+| `EVIDENCE-MANIFEST.json` | `f122f39273a5110d81691019c795ee15ded4e8ecc546533b2f934cc536af2146` | 22053 |
+| `EVIDENCE-ROWS.md` | `8782b72682ea83681c3116ddeb91478865bcbb29f988a4d625d6583ba23ac442` | 14616 |
+| `package_evidence_bundle.py` | `b5c59f2d79170abca1ce305d98acb35a71428d36ab257d9ecd06aa043981037f` | 15213 |
+| `verify.py` | `9730b4b5717d6d6b6a3d67045d7e76cc267802c54945eed50e673ab75a2b7544` | 16849 |
 | `build_r6_paper_table.py` | `b46a30752ea17d85093e6181d50ca8dbd6f12386416aedc3e8509406a2060f98` | 3878 |
+| `package_software.py` | `f01c53a315c95ecafc96b4fb2402616cbb67322fd0ecd3adb512b16b60f7b8ef` | 2057 |
+| `SOFTWARE-MANIFEST.json` | `2b5ddec0957041fb1221cbe8f6ce6c18dfa372861128c979884a28601b021a6d` | 4581 |
 
 Verify the complete local bundle from the paper directory:
 

@@ -62,6 +62,25 @@ Build the manuscript with `make check`.  The canonical output is
 `prs-beyond-redundancy-four.pdf`;
 `main.pdf` is not part of the export.
 
+The paper repository includes the self-contained Projective Reed--Solomon
+Toolkit under `software/projective-reed-solomon/`. Run its fast gate with:
+
+```text
+make software-check
+```
+
+The gate checks formatting, warning-free Clippy, and the locked test suite.
+`make software-slow-check` runs the four ignored exhaustive release regressions
+over GF(8), GF(9), and GF(32). The separately named
+`make software-gf16-check` runs the full GF(16)/R11 semilinear census; the full
+`make release-check` requires both slow gates.
+The `projective-reed-solomon` executable exposes `canonicalize`, `distance`,
+`decode`, `classify`, and `verify`; its README provides runnable examples, and
+`software/projective-reed-solomon/docs/cli.md` records the JSON workflow, exit
+behavior, and certificate boundary.
+`supplement/SOFTWARE-MANIFEST.json` hashes every shipped file in the software
+subtree, excluding only build and Git directories.
+
 In the export layout, `lean/` is a separately initialized repository
 containing the exact paper-facing formal closure and its pinned build flake.
 Its eventual immutable public commit in

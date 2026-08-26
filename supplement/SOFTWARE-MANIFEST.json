@@ -1,0 +1,127 @@
+{
+  "entries": [
+    {
+      "bytes": 9,
+      "path": "software/projective-reed-solomon/.gitignore",
+      "sha256": "306fd52e74fca6746e12acc750f232de15e71da917756a1270d74c91f5eb7368"
+    },
+    {
+      "bytes": 296,
+      "path": "software/projective-reed-solomon/CHANGELOG.md",
+      "sha256": "4f70d4fd4e5edbd1654c28cc87ebd330b0c5fdd79039ef9b778779f7866c4a83"
+    },
+    {
+      "bytes": 338,
+      "path": "software/projective-reed-solomon/CITATION.cff",
+      "sha256": "0772021fc1e4ada77a61a5d00acab923666f8642b50c11d63af4d267e8b8ce47"
+    },
+    {
+      "bytes": 14682,
+      "path": "software/projective-reed-solomon/Cargo.lock",
+      "sha256": "b9176f8180d4368212d7a2a54698956951367f9716459dc5302292610e2f16ed"
+    },
+    {
+      "bytes": 870,
+      "path": "software/projective-reed-solomon/Cargo.toml",
+      "sha256": "19b3f282a450029f32b7fe762c2aa1ecd004935972b37ec21124ab28bd33bfa1"
+    },
+    {
+      "bytes": 1067,
+      "path": "software/projective-reed-solomon/LICENSE",
+      "sha256": "4e0707ba71e80441ab251d8a520456723b8747e3929fc9df17d831e3ee282b15"
+    },
+    {
+      "bytes": 7338,
+      "path": "software/projective-reed-solomon/README.md",
+      "sha256": "58dfa82c59f383d36b2f6e1619f74f3c3a1984a9ed425753b4ef21056144aa3b"
+    },
+    {
+      "bytes": 72442,
+      "path": "software/projective-reed-solomon/data/frozen-orbits-v1.json",
+      "sha256": "aebaf01b3fefef4dea738bc476a04193b4f24f7953ad533374319e4d4b616e85"
+    },
+    {
+      "bytes": 7140,
+      "path": "software/projective-reed-solomon/data/theorem-domain-v1.json",
+      "sha256": "1619d15d50ae70d9a59bceb67a7c53d4d795b59e2880f570ad870ef364b9aba3"
+    },
+    {
+      "bytes": 815,
+      "path": "software/projective-reed-solomon/docs/benchmarks.md",
+      "sha256": "e37845e5402f3aa9af64c3a30a4951e6bf377368f52976cd8763200fcbb804e6"
+    },
+    {
+      "bytes": 1168,
+      "path": "software/projective-reed-solomon/docs/certificate-schemas.md",
+      "sha256": "1a4bee227ecff2d9c5f984b8e9fa3664e423d43108d05e83d40391593f51f876"
+    },
+    {
+      "bytes": 3754,
+      "path": "software/projective-reed-solomon/docs/cli.md",
+      "sha256": "953919b4e11a7d6aa1fe136749481423167158156d61f98a57c7b27805a667b7"
+    },
+    {
+      "bytes": 951,
+      "path": "software/projective-reed-solomon/docs/complexity.md",
+      "sha256": "ef6cd1116dcb364486dea934a98dfa9166a378dffb0f869282acc30bd2f80c24"
+    },
+    {
+      "bytes": 951,
+      "path": "software/projective-reed-solomon/docs/terminal-hyperplane-solver.md",
+      "sha256": "f9aa898b7c605dcd8f55834d3713529908095e1ab37877fc4ab43eb2b8f429f5"
+    },
+    {
+      "bytes": 1531,
+      "path": "software/projective-reed-solomon/docs/testing.md",
+      "sha256": "683402f10a8a5612317c26056a50596281b80ca154228012b58fa2453ddd3bc5"
+    },
+    {
+      "bytes": 1532,
+      "path": "software/projective-reed-solomon/docs/theorem-boundary.md",
+      "sha256": "715e2da351001a1273951264c81cc5e2fbb5e7edaad7886c448252a1f02dcdee"
+    },
+    {
+      "bytes": 268,
+      "path": "software/projective-reed-solomon/examples/shallow-r5-f7.json",
+      "sha256": "6b806b838c60ebc4a1b8fc236aa833c7f1c9dccd3073f21044cbd8be684aad64"
+    },
+    {
+      "bytes": 268,
+      "path": "software/projective-reed-solomon/examples/tangent-r5-f7.json",
+      "sha256": "b9dc17c41bc3b86fdda1ae35679f4d0e704fc05ca1cceb7a05e219fb53e10410"
+    },
+    {
+      "bytes": 86,
+      "path": "software/projective-reed-solomon/rust-toolchain.toml",
+      "sha256": "e1633ee4dccddc1fd314c184e83109e96a8366e1fbc8f8e51e505f8aa879a929"
+    },
+    {
+      "bytes": 16898,
+      "path": "software/projective-reed-solomon/src/bin/projective_reed_solomon_benchmark.rs",
+      "sha256": "f26801fd0af895aa60f8eaba1c0c89148666a1e94855e3d17a9fd3709fb93363"
+    },
+    {
+      "bytes": 145296,
+      "path": "software/projective-reed-solomon/src/lib.rs",
+      "sha256": "bab1c096625c6c23d26a4c8080165bed6b610531f8eccce3a9bf83e12e9b30b1"
+    },
+    {
+      "bytes": 5788,
+      "path": "software/projective-reed-solomon/src/main.rs",
+      "sha256": "99a99e5912037fcd87bf5375b514c6a58bd3c4fac5cdc22603352a9964fe5de4"
+    },
+    {
+      "bytes": 6440,
+      "path": "software/projective-reed-solomon/tests/cli.rs",
+      "sha256": "5722021011890d8a37c82fea458387b402d6246885099870c6527c78ef2c426f"
+    },
+    {
+      "bytes": 5788,
+      "path": "software/projective-reed-solomon/tests/properties.rs",
+      "sha256": "412788269195977d64479c08615c2a8f05698b0a457acaaf0f4fc4881f8bf7c1"
+    }
+  ],
+  "hash": "sha256",
+  "path_base": "paper",
+  "schema": "beyond-four-prs-software-manifest-v1"
+}

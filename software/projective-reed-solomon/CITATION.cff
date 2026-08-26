@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, cite the companion paper and archived software release."
+title: "Projective Reed--Solomon Toolkit"
+type: software
+authors:
+  - family-names: Rudd
+    given-names: Tavis
+version: 0.1.0
+date-released: 2026-08-25
+license: MIT
+repository-code: "https://github.com/tavisrudd/beyond4-prs"

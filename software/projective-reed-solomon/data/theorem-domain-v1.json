@@ -1,0 +1,189 @@
+{
+  "schema": "projective-reed-solomon-theorem-domain-v1",
+  "registry_version": 1,
+  "frozen_at_authority_commit": "9da3651b5f1e0cd390f8fb40f74415e0fedc0b0e",
+  "frozen_surface": {
+    "theorem_map": {
+      "path": "theorem-map.md",
+      "sha256": "281c4c07fd78ffc7fa89ca9659f83ba3831aaa13b664ac44f03ada9805ee2abe"
+    },
+    "r5_certificate": {
+      "path": "supplement/evidence/r5/2026-07-22-prs-deep-hole-census.json",
+      "sha256": "e360e7e60b5890ea8e46eb2cd513b860fc1e7c2d0d618fc597052c5901d3304c"
+    },
+    "r6_certificate": {
+      "path": "supplement/evidence/r6/2026-07-22-prs-deep-hole-census.json",
+      "sha256": "df74a3f2905e4cb75a0b4b544ef4039fe67320d1af5d076c9c203da7e83163ff"
+    },
+    "r7_certificate": {
+      "path": "supplement/evidence/r7/2026-07-23-prs-deep-hole-calibration.json",
+      "sha256": "e92afa19573f45be2000c2b31a6c216e116d34b0fb06671e7443f95e37e2ef00"
+    },
+    "r10_binary_q16_certificate": {
+      "path": "supplement/evidence/lucas-m9/2026-08-02-higher-lucas-modular-carriers-q16.json",
+      "sha256": "dca46bbe94cb46d78afc8a8ced2adc37bd9220f981bae9484f43bf54bad16b34"
+    }
+  },
+  "code_convention": {
+    "name": "full-length-projective-reed-solomon",
+    "length": "q+1",
+    "dimension": "q+1-r",
+    "parity_check_finite_column": "h_r(a)=(1,a,...,a^(r-1))^T",
+    "parity_check_infinity_column": "h_r(infinity)=e_(r-1)",
+    "syndrome_coordinates": "projective divided-power coordinates (s_0:...:s_(r-1))",
+    "split_free_depth": "no split squarefree locator of degree r-2 in the two-row Hankel kernel"
+  },
+  "verdicts": {
+    "DEEP": "exact distance equals a certified covering radius, with a replayable split-free and radius route",
+    "NOT_DEEP": "a verified lower-weight split locator and recovered nonzero magnitudes give a closer error pattern",
+    "UNRESOLVED": "the syndrome-side statement is exact but a required covering-radius or arithmetic residue is not settled on the frozen surface",
+    "UNSUPPORTED": "the requested parameter or structural classification lies outside the frozen theorem-domain table"
+  },
+  "levels": [
+    {
+      "redundancy": 5,
+      "code_parameter_predicate": "q is a prime power and q>=7",
+      "split_free_classification": "complete",
+      "split_free_predicate": "q>=7",
+      "covering_radius": 4,
+      "covering_radius_predicate": "q>=7",
+      "deep_classification": "complete",
+      "deep_predicate": "q>=7",
+      "families": [
+        "persistent.tangent",
+        "persistent.sigma",
+        "r5.osculating_rational",
+        "r5.osculating_conjugate",
+        "r5.char3_nucleus",
+        "r5.char3_wild",
+        "r5.sporadic"
+      ],
+      "finite_exception_fields": [7, 8, 9, 11, 13, 17, 19],
+      "source_locators": [
+        "theorem-map row R5",
+        "manuscript label thm:r5",
+        "supplement label Certificate R5"
+      ]
+    },
+    {
+      "redundancy": 6,
+      "code_parameter_predicate": "q is a prime power and q>=7",
+      "split_free_classification": "complete",
+      "split_free_predicate": "q>=7",
+      "covering_radius": 5,
+      "covering_radius_predicate": "q>=7",
+      "deep_classification": "complete",
+      "deep_predicate": "q>=7",
+      "families": [
+        "persistent.tangent",
+        "persistent.sigma",
+        "r6.char2_nucleus",
+        "r6.sporadic"
+      ],
+      "finite_exception_fields": [7, 8, 9, 11, 13],
+      "source_locators": [
+        "theorem-map row R6",
+        "manuscript label thm:r6",
+        "supplement labels Certificate R6 and Certificate R6-NF"
+      ]
+    },
+    {
+      "redundancy": 7,
+      "code_parameter_predicate": "q is a prime power and q>=7",
+      "split_free_classification": "complete",
+      "split_free_predicate": "q>=7",
+      "covering_radius": 6,
+      "covering_radius_predicate": "q>=11",
+      "deep_classification": "complete only where q>=11",
+      "deep_predicate": "q>=11",
+      "unresolved_predicate": "q in {7,8,9} and the syndrome is split-free",
+      "families": [
+        "persistent.tangent",
+        "persistent.sigma",
+        "r7.char2_central",
+        "r7.sporadic"
+      ],
+      "finite_exception_fields": [7, 8, 9, 11],
+      "source_locators": [
+        "theorem-map row R7",
+        "manuscript label thm:r7",
+        "supplement labels Certificate R7 and Certificate R7 direct locus"
+      ]
+    },
+    {
+      "redundancy": 8,
+      "code_parameter_predicate": "q is a prime power and q>=8",
+      "split_free_classification": "persistent-only in the proved range",
+      "split_free_predicate": "q>=43",
+      "covering_radius": 7,
+      "covering_radius_predicate": "q>=43",
+      "deep_classification": "complete only where q>=43",
+      "deep_predicate": "q>=43",
+      "unsupported_predicate": "q<43",
+      "families": [
+        "persistent.tangent",
+        "persistent.sigma"
+      ],
+      "finite_exception_fields": [],
+      "source_locators": [
+        "theorem-map row R8",
+        "manuscript label thm:r8",
+        "supplement label Certificate R8"
+      ]
+    },
+    {
+      "redundancy": 9,
+      "code_parameter_predicate": "q is a prime power and q>=9",
+      "split_free_classification": "persistent-only in the proved range",
+      "split_free_predicate": "q>=53",
+      "covering_radius": 8,
+      "covering_radius_predicate": "q>=53",
+      "deep_classification": "complete only where q>=53",
+      "deep_predicate": "q>=53",
+      "unsupported_predicate": "q<53",
+      "families": [
+        "persistent.tangent",
+        "persistent.sigma",
+        "r9.char7_quartic_carrier_shallow"
+      ],
+      "local_geometric_rules": [
+        "at q=7 the characteristic-seven carrier has 819 split-free quartics, but r=9 is not an admissible positive-dimension full-length code parameter",
+        "at q=49 every characteristic-seven carrier point is shallow",
+        "at q=7^m>=343 every characteristic-seven carrier point is shallow",
+        "the characteristic-five point is shallow for every q>5"
+      ],
+      "finite_exception_fields": [],
+      "source_locators": [
+        "theorem-map row R9",
+        "manuscript label thm:r9",
+        "supplement label Certificate R9"
+      ]
+    },
+    {
+      "redundancy": 10,
+      "code_parameter_predicate": "q is a prime power and q>=10",
+      "split_free_classification": "persistent-only in the proved range",
+      "split_free_predicate": "q>=59",
+      "covering_radius": 9,
+      "covering_radius_predicate": "q>=59",
+      "deep_classification": "complete only where q>=59",
+      "deep_predicate": "q>=59",
+      "unsupported_predicate": "q<59",
+      "families": [
+        "persistent.tangent",
+        "persistent.sigma",
+        "r10.char2_maximal_lucas_shallow"
+      ],
+      "local_geometric_rules": [
+        "for q=2^m with m>=4 every point of P<e2,e3,e4,e5,e6,e7> is shallow",
+        "the degree-nine Lucas theorem closes the former rank-two and positive-moduli residues"
+      ],
+      "finite_exception_fields": [],
+      "source_locators": [
+        "theorem-map row R10",
+        "manuscript labels cor:r10 and thm:m9-shallow",
+        "supplement labels Certificate R10 and Certificate Lucas M9"
+      ]
+    }
+  ]
+}
