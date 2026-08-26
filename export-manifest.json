@@ -44,7 +44,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "f024bc2c64d5ee62ee2603e6802fa558d5e6f0e24150be8c0befd0eae5eb7080",
+      "sha256": "8b06a422c6b921f48b6d183e3277c65ffac553429463279d409d4831356cb6dd",
       "source_blob": null
     },
     {
@@ -575,8 +575,8 @@
       "path": "supplement/EVIDENCE-MANIFEST.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "90b637ff2378755a38fb05bb0aa7b08d44ddfa75cb6dea3ce000d4037ac30f01",
-      "source_blob": "654b262f0233d57bcf500747a28c0dfa9d89d883"
+      "sha256": "64b2f5f14a3c44d1b9ce2dd34e9f0f7daf59b4a864d59538187bde118a0d6768",
+      "source_blob": "000cc24e39088bcc2b0a9fc8e305f154a5e75521"
     },
     {
       "bytes": 14615,
@@ -584,8 +584,8 @@
       "path": "supplement/EVIDENCE-ROWS.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "dbd3ef1309bb9494c8ee2cec9cb324de24cdebe7ac777a955280ffe2499f0368",
-      "source_blob": "abbc0678ccb6c6e6e27e7743d6aa7f31570efa46"
+      "sha256": "421fdb6814ddc465f1c819920c668e1725d4fbb5e18a48203a329ff23609ef68",
+      "source_blob": "7dccd36c161b1ccb4b7a6cac59495baaf7ba8c4f"
     },
     {
       "bytes": 21960,
@@ -593,8 +593,8 @@
       "path": "supplement/LEAN-STATEMENTS.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "cd19270cd84b7fafee22735ababa17c62a84c1e40d717902f65a80ad539fefbf",
-      "source_blob": "64a9efca65f05e4b2bdcec91c8d94273847a9765"
+      "sha256": "0ebcf53174daca177ee7882c88e9bf2abaa5fb75ed70e32a48602fca5d6d00c2",
+      "source_blob": "44933b176184ea1385b342fd0d24111a3107803f"
     },
     {
       "bytes": 5436,
@@ -611,8 +611,8 @@
       "path": "supplement/RELEASE-MANIFEST.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "6a443f389f9f2419c6af524c885da69d11cf5b8de1d9c01fa8abe06d860728bc",
-      "source_blob": "715e63fb03c2891c6ab82b81f62966128c3dce7a"
+      "sha256": "c755bf3872483bf95e43e6387bc9301f33b94a80f36d29c95ee52e887856228b",
+      "source_blob": "cedf6fc6ccfeb580e56bcb5c50977d9363136d39"
     },
     {
       "bytes": 9411,
@@ -1287,5 +1287,5 @@
   "repository": "beyond4-prs",
   "repository_map_sha256": "d1e7c4d4540ec2e850948c256aac9776888a4221392e3951ffd2cf5252702be0",
   "schema_version": 1,
-  "source_commit": "19beb73f617742bd0967e80016f1d90c7722d088"
+  "source_commit": "a7afeb538d5140416d49a1f767572ea15f9808f4"
 }

@@ -1,6 +1,6 @@
 # Export provenance
 
-- Source snapshot commit: `19beb73f617742bd0967e80016f1d90c7722d088`
+- Source snapshot commit: `a7afeb538d5140416d49a1f767572ea15f9808f4`
 - Repository identity: `tavisrudd/beyond4-prs`
 - Export method: deterministic, content-addressed source materialization.
 - File hashes and source blob identities are recorded in `export-manifest.json`.
