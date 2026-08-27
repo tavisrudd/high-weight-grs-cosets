@@ -43,7 +43,7 @@
       {
         "aspect": "framing",
         "requirement": "Only the endpoint criterion, not the full carrier classification, is imported.",
-        "matched": "The manuscript proves the full-carrier shallowness separately by the final-pair argument."
+        "matched": "The manuscript proves the adjacent-zero carrier structure separately."
       }
     ]
   }

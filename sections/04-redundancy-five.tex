@@ -31,6 +31,42 @@ not supply, and what this section adds, is the passage from a
 redundancy-five syndrome to its pencil: which lines arise as some
 $W_f$, and which \emph{syndromes} are thereby split-free.
 
+\begin{theorem}[Complete redundancy-five classification]\label{thm:r5}%
+\coverage{conditional_deduction}%
+\lean{PRSRedundancyFiveCertified.redundancyFiveSynthesisWithCertificate,PRSRedundancyFive.FamilyData,PRSRedundancyFiveCertificate}%
+\evidence{certificate-r5}%
+\proves{redundancy-five-classification}%
+Let $q\geq7$ be a prime power.  The covering radius of $\PRS(q-4)$ is
+$4$.  Its projective deep-hole syndromes are exactly the following
+disjoint families:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item the tangent family $\mathrm T$, of size $q(q+1)$;
+\item the conjugate-secant family $\mathrm S$, of size
+      $q(q^2-1)/2$;
+\item if $\operatorname{char}\F_q\ne3$, the rational osculating-pair
+      family $\mathrm O^+$ when $q\equiv2\pmod3$, of size $q(q+1)/2$,
+      or the conjugate osculating-pair family $\mathrm O^-$ when
+      $q\equiv1\pmod3$, of size $q(q-1)/2$;
+\item in characteristic three, one $\PGL_2(q)$-fixed nucleus point and
+      one wild Artin--Schreier orbit $\mathrm W$ of size $(q^2-1)/2$;
+\item the sporadic $\PGL_2(q)$-orbits in Table~\ref{tab:r5sporadic},
+      occurring exactly for
+      $q\in\{7,8,9,11,13,17,19\}$.
+\end{enumerate}
+There are no other deep-hole syndromes.  The three corresponding
+nonsporadic totals are
+\[
+\frac{q^2(q+3)}2,\qquad
+\frac{q(q+1)(q+2)}2,\qquad
+\frac{q^3+3q^2+q+1}{2},
+\]
+according as $q\equiv1\pmod3$ with characteristic not three,
+$q\equiv2\pmod3$, or $\operatorname{char}\F_q=3$.
+\end{theorem}
+
+At \(q=8\) the classification gives \(1116\) deep-hole directions,
+splitting as \(360\) nonsporadic and \(756\) sporadic ones.
+
 \begin{proposition}[Radius gate]\label{prop:r5-radius}%
 \coverage{fragment}%
 \lean{PRSFoundation.CoveringRadiusInput.deep_iff_splitFree}%
@@ -470,9 +506,9 @@ should be taken in the form derived in their proof, namely
 $|S\cap\mathcal O_3|=(\nu_L-\eta_L)/3$ together with
 $\nu_L=(\#E_L(\F_q)-\eta_L)/2$
 \cite[Prop.~4.5(3) and Thm.~5.1]{KaipaPradhan2025}; the denominator
-printed in the displayed statement of their Theorem~1.3(3) is $3$, which
-is a typographical slip, since $6$ is what their proof gives and what
-makes their five incidence counts sum to $q+1$.
+printed in their Theorem~1.3(3) differs from this proof consequence.  We use
+the latter, whose denominator $6$ also makes the five incidence counts sum to
+$q+1$.
 Proposition~\ref{prop:r5-count} itself drops
 the restriction $\operatorname{char}\F_q\neq2,3$ altogether, brings in
 lines meeting the curve through the $d_3$ term, and needs no invariant

@@ -45,7 +45,7 @@ nix develop
 ```
 
 Build the manuscript with `make check`.  The canonical output is
-`prs-beyond-redundancy-four.pdf`;
+`high-weight-grs-cosets.pdf`;
 `main.pdf` is not part of the export.
 
 The paper repository includes the self-contained Projective Reed--Solomon

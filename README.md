@@ -1,35 +1,30 @@
-# Deep Holes of Projective Reed--Solomon Codes Beyond Redundancy Four: Recursive Carriers and Exact Classifications Through Redundancy Ten
+# High-Weight Cosets of Generalized and Extended Reed--Solomon Codes
 
 [![Version 1 concept DOI](https://img.shields.io/badge/Version_1_concept_DOI-10.5281%2Fzenodo.21682069-blue.svg)](https://doi.org/10.5281/zenodo.21682069)
 
 ## Read the paper
 
-[**Open the paper (PDF) →**](prs-beyond-redundancy-four.pdf)
+[**Open the paper (PDF) →**](high-weight-grs-cosets.pdf)
 
-[**Open the TIT submission version (PDF) →**](prs-beyond-redundancy-four-tit-submission.pdf)
+[**Open the TIT submission version (PDF) →**](high-weight-grs-cosets-tit.pdf)
 
-This directory contains the manuscript
-*Deep holes of projective Reed--Solomon codes beyond redundancy four:
-recursive carriers and exact classifications through redundancy ten* and its public
-verification bundle.
+This directory contains the manuscript and its public verification bundle.
+For every redundancy \(r\geq6\), it classifies all cosets of weight at least
+\(r-1\) for sufficiently long generalized and extended Reed--Solomon codes
+whose support is obtained from the projective line by deleting any prescribed
+finite set.  The classification gives exact deep-hole shells, all MDS and NMDS
+one-column extensions, family-wise minimum-support counts, and aggregate weight
+enumerators.
 
-The first previously open case, redundancy five, and redundancy six are
-classified for every prime power \(q\geq7\).  Redundancy seven has a complete
-split-free classification for every \(q\geq7\), promoted to a deep-hole
-classification for \(q\geq11\); redundancies eight, nine, and ten have exact
-deep-hole classifications for \(q\geq43,53,59\), respectively.
-
-The governing mechanism is coherent polar contraction.  For every
-\(r\geq6\), the reduced recursively contained locus is unconditionally the
-union of the catalecticant rank-two scheme and one maximal adjacent-zero
-Lucas carrier.  Dense squarefree markers select one terminal component, while
-Pascal nesting merges all modular descendants into that carrier.  Under the
-stated intermediate-package hypothesis this yields the uniform
-arbitrary-redundancy classification; at redundancy ten a final-pair
-Artin--Schreier argument proves that the entire degree-nine Lucas carrier is
-shallow over every \(\mathbb F_{2^m}\), \(m\geq4\).  The supplement states
-exactly where bounded certificates, mathematical arguments, and conditional
-Lean interfaces enter.
+The proof spine is coherent polar contraction.  An exact terminal
+decomposition, recursive carrier theorem, simultaneous finite-field selector,
+and genus-one terminal count leave only the catalecticant rank-two locus and a
+characteristic-dependent Lucas carrier.  In the tame range the latter is
+empty, producing the complete coding-theoretic classification.  Detailed
+redundancy-five through redundancy-seven results supply sharp refinements;
+the former R8--R10 calculations remain companion records rather than claims of
+the submission.  The supplement states exactly where computation, imported
+theorems, and formal interfaces enter.
 
 ## Build
 
@@ -43,9 +38,9 @@ make supplement-check
 ```
 
 `make check` builds the canonical manuscript
-`prs-beyond-redundancy-four.pdf`.  `make tit-check` builds the
+`high-weight-grs-cosets.pdf`.  `make tit-check` builds the
 IEEEtran single-column review manuscript
-`prs-beyond-redundancy-four-tit-submission.pdf`.
+`high-weight-grs-cosets-tit.pdf`.
 
 ## Companion software
 

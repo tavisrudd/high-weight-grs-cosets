@@ -30,7 +30,7 @@ HERE = Path(__file__).resolve().parent
 if HERE.name == "r7" and HERE.parent.name == "evidence":
     SUPPLEMENT = HERE.parents[1]
 else:
-    SUPPLEMENT = HERE.parent / "papers" / "beyond4_prs" / "supplement"
+    SUPPLEMENT = HERE.parent / "papers" / "high_weight_grs_cosets" / "supplement"
 R5_REPLAY = (
     SUPPLEMENT / "evidence" / "r5" /
     "2026-07-22-redundancy-five-deep-hole-replay.py"

@@ -10,7 +10,7 @@ The conceptual theorems above are accompanied by deterministic evidence
 bundles.  Table~\ref{tab:evidence} records which claims use exhaustive
 computation.  Each public label resolves, through the supplement
 schema, to its generator, certificate, replay where stated, and
-SHA-256 manifest.  Table~\ref{tab:dependency-map} summarizes the corresponding
+SHA-256 manifest.  Section~\ref{sec:results-map} summarizes the corresponding
 mathematical mechanisms and closing gates.
 
 \small
@@ -49,15 +49,6 @@ implementation\\
 Certificate SC & terminal factorization and coherent-Fano identities &
 Python and Singular elimination replays; density and finite-component
 selection are separately kernel checked\\
-Certificate R8 & threshold, nucleus, witness, and budget data &
-generator plus separately written replay; no ambient syndrome census\\
-Certificate R9 & residual-quadratic and characteristic-seven data &
-independent algebra replay and exact \(q=49\) carrier bridge\\
-Certificate R10 & threshold and persistent orbit arithmetic &
-separate prime-power and cyclic-orbit replay\\
-Certificate Lucas M9 & rank-two twists; full \(q=16,32\) carrier;
-\(q=64\) invariant block & independent action and Hankel replay; the
-\(q=64\) complement and the uniform genus-one argument are mathematical\\
 \end{longtable}
 \normalsize
 
@@ -88,7 +79,11 @@ source, canonical classification representatives and stabilizers,
 certificate schemas, generators, independent replays where available,
 expected hashes, toolchain locks, and a top-level verification command.
 This appendix assigns each computational or formal claim its exact trust
-route.
+route.  The supplement is part of the submission package.  The accepted
+artifact will additionally record its release commit, archive hash, and
+version-specific DOI in \texttt{supplement/RELEASE-MANIFEST.md}; the stable
+concept DOI is \href{https://doi.org/10.5281/zenodo.21682069}%
+{10.5281/zenodo.21682069}.
 
 The repository includes Projective Reed--Solomon Toolkit under
 \texttt{software/}.  This proof-carrying executable lets a reader move from a
@@ -98,8 +93,16 @@ canonical form without a coding verdict, while \texttt{distance} and
 \texttt{decode} return exact nearest-error data with a locator-and-magnitude
 witness, subject to an explicit candidate budget.  The witness independently
 reconstructs the displayed error pattern; minimality additionally trusts the
-increasing-degree search execution.  The
-\texttt{classify} command consults the packaged R5--R10 theorem registry and
+increasing-degree search execution.  For \(r\geq6\),
+\texttt{simultaneous-locator} performs the composite contraction of
+Theorem~\ref{thm:simultaneous-marker-escape}, accepts prescribed finite or
+infinite forbidden roots, and returns a replayable degree-\((r-2)\) locator
+when its bounded search succeeds.  The paper theorem guarantees existence
+outside the two carriers in its stated field range; budget exhaustion remains
+fail-closed.  The
+\texttt{classify} command consults the packaged theorem registry: R5--R7 are
+the fixed-level results retained here, while R8--R10 remain separately
+reviewed companion rows and are not claims of this submission.  The command
 returns \texttt{DEEP}, \texttt{NOT\_DEEP}, \texttt{UNRESOLVED}, or
 \texttt{UNSUPPORTED}.  Only \texttt{DEEP} carries a positive certificate;
 \texttt{verify} recomputes its transporter, family route, and applicability of

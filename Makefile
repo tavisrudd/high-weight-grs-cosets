@@ -7,18 +7,21 @@ SOFTWARE_MANIFEST := software/projective-reed-solomon/Cargo.toml
 SOURCE_DATE_EPOCH ?= 1784886946
 export SOURCE_DATE_EPOCH
 export FORCE_SOURCE_DATE = 1
-TEX_SOURCES := main.tex main-tit.tex formal-annotations.tex $(wildcard frontmatter/*.tex) \
-	sections/01-introduction.tex sections/02-overview.tex \
+TEX_SOURCES := high-weight-grs-cosets.tex high-weight-grs-cosets-tit.tex formal-annotations.tex $(wildcard frontmatter/*.tex) \
+	sections/01-introduction.tex sections/02-results-map.tex sections/02-overview.tex \
 	sections/03-dictionary.tex sections/04-redundancy-five.tex \
-	sections/05-polar-induction.tex sections/06-redundancies-six-seven.tex \
+	sections/05-simultaneous-contraction.tex sections/05-polar-induction.tex \
+	sections/05-polar-tit-interface.tex \
+	sections/06-high-weight-cosets.tex sections/06-redundancies-six-seven.tex \
 	sections/07-recursive-carriers.tex \
 	sections/08-fixed-level-roadmap.tex \
-	sections/07-fixed-level-eight-nine.tex sections/09-lucas-carriers.tex \
+	supplement/companion-source/07-fixed-level-eight-nine.tex \
+	supplement/companion-source/09-lucas-carriers.tex \
 	sections/10-verification.tex sections/11-provenance-boundary.tex \
-	appendices/r9-slice-data.tex
-PDF_BASENAME := prs-beyond-redundancy-four
+	supplement/companion-source/r9-slice-data.tex
+PDF_BASENAME := high-weight-grs-cosets
 PDF := $(PDF_BASENAME).pdf
-TIT_PDF_BASENAME := prs-beyond-redundancy-four-tit-submission
+TIT_PDF_BASENAME := high-weight-grs-cosets-tit
 TIT_PDF := $(TIT_PDF_BASENAME).pdf
 
 .PHONY: all check lint tit-check software-check software-slow-check \
@@ -34,17 +37,17 @@ lint:
 
 $(PDF): $(TEX_SOURCES) refs.bib
 	python3 supplement/lint_tex_spacing.py $(TEX_SOURCES)
-	$(LATEXMK) $(LATEXMK_FLAGS) -jobname=$(PDF_BASENAME) main.tex
+	$(LATEXMK) $(LATEXMK_FLAGS) -jobname=$(PDF_BASENAME) high-weight-grs-cosets.tex
 
 check: lint
 	python3 supplement/lint_tex_spacing.py $(TEX_SOURCES)
-	$(LATEXMK) $(LATEXMK_FLAGS) -jobname=$(PDF_BASENAME) main.tex
+	$(LATEXMK) $(LATEXMK_FLAGS) -jobname=$(PDF_BASENAME) high-weight-grs-cosets.tex
 	@test -f $(PDF_BASENAME).log
 	@if grep -En 'Overfull|Underfull|LaTeX (Font )?Warning|Package .* Warning|undefined references|Citation .* undefined' $(PDF_BASENAME).log; then exit 1; fi
 
 tit-check: lint
 	python3 supplement/lint_tex_spacing.py $(TEX_SOURCES)
-	$(LATEXMK) $(TIT_LATEXMK_FLAGS) -jobname=$(TIT_PDF_BASENAME) main-tit.tex
+	$(LATEXMK) $(TIT_LATEXMK_FLAGS) -jobname=$(TIT_PDF_BASENAME) high-weight-grs-cosets-tit.tex
 	@test -f $(TIT_PDF_BASENAME).log
 	@if grep -En 'Overfull|Underfull|LaTeX (Font )?Warning|Package .* Warning|undefined references|Citation .* undefined' $(TIT_PDF_BASENAME).log; then exit 1; fi
 	@pages=$$($(PDFINFO) $(TIT_PDF) | awk '/^Pages:/ {print $$2}'); echo "TIT single-column pages: $$pages / target < 50"; test "$$pages" -lt 50
@@ -66,5 +69,5 @@ supplement-check:
 release-check: check tit-check software-check software-slow-check software-gf16-check supplement-check
 
 clean:
-	$(LATEXMK) -c -jobname=$(PDF_BASENAME) main.tex
-	$(LATEXMK) -c -jobname=$(TIT_PDF_BASENAME) main-tit.tex
+	$(LATEXMK) -c -jobname=$(PDF_BASENAME) high-weight-grs-cosets.tex
+	$(LATEXMK) -c -jobname=$(TIT_PDF_BASENAME) high-weight-grs-cosets-tit.tex

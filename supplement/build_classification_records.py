@@ -284,7 +284,7 @@ def build() -> dict:
     r6_nf = load(ARTIFACTS["R6-NF"][1])
     r7 = load(ARTIFACTS["R7"][1])
     return {
-        "schema": "beyond4-prs-public-classification-records-v1",
+        "schema": "high-weight-grs-cosets-public-classification-records-v1",
         "generated_from_frozen_certificates": True,
         "records": {
             "R5": r5_record(r5),

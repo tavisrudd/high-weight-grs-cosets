@@ -1,7 +1,7 @@
 \section{The recursive carrier theorem}\label{sec:recursive-carriers}
 
-The finite-depth theorem reduces the uniform problem to the geometry of polar
-lines contained in the terminal bad locus.  We now determine that locus after
+Composite contraction reduces the uniform problem to the geometry of linear
+spaces contained in the terminal bad locus.  We determine that locus after
 reduction in each geometric fiber and show that all modular descendants merge
 into one linear carrier.
 
@@ -10,14 +10,61 @@ characteristic \(p>0\).  In divided-power coordinates define
 \begin{equation}\label{eq:maximal-lucas-carrier}
  \cM^{\max}_{r,p}=
  \PP\!\left\langle e_j:
- \binom{r-2}{j}=\binom{r-2}{j-1}=0\pmod p\right\rangle .
+ 0\leq j\leq r-1,\quad
+ \binom{r-2}{j}=\binom{r-2}{j-1}=0\pmod p\right\rangle ,
 \end{equation}
+where \(\binom nk=0\) when \(k\notin\{0,\ldots,n\}\).
 An empty span denotes the empty projective scheme.  Let
 \(\cP_r\) be the rank-at-most-two consecutive catalecticant scheme in
 \(\PP(\Gamma^{r-1}E)\).
 
-The next three propositions prove the unconditional geometric layer: they
-find every reduced terminal component, merge all modular descendants, and
+\begin{definition}[Reduced terminal bad scheme]\label{def:terminal-bad-scheme}%
+\coverage{absent}%
+For a cubic pencil with Pl\"ucker coordinates \(z_0,\ldots,z_5\), put
+\[
+ \Phi_z(t,s)=z_0+z_1(t+s)+z_2(t^2+ts+s^2)+z_3ts
+              +z_4ts(t+s)+z_5t^2s^2
+\]
+and let \(K\subset\mathbb Z[z_0,\ldots,z_5]\) be the ideal
+\begin{align*}
+(&3z_4^2-9z_2z_5-z_3z_5, z_3z_4-3z_1z_5,
+ z_3^2-9z_0z_5,\\
+ &z_2z_3-z_1z_4+z_0z_5, z_1z_3-3z_0z_4,
+ 3z_1^2-9z_0z_2-z_0z_3).
+\end{align*}
+The polynomial \(\Phi_z\) is the off-diagonal ordered-pair equation of the
+pencil: the diagonal factor has already been divided out.  The ideal \(K\)
+is the saturated coefficient-elimination ideal of its symmetric residual
+factorization; the anti-invariant collision component is removed before
+elimination.  This identification is the computer-assisted statement checked
+by Certificate SC.
+
+For
+\[
+ z(c)=(c_2c_4-c_3^2,-c_1c_4+c_2c_3,c_1c_3-c_2^2,
+ c_0c_4-c_1c_3,-c_0c_3+c_1c_2,c_0c_2-c_1^2)
+\]
+and
+\[
+ D=\det\begin{pmatrix}
+ c_0&c_1&c_2\\c_1&c_2&c_3\\c_2&c_3&c_4
+ \end{pmatrix},
+\]
+define in characteristic \(p\)
+\[
+ I_{\mathrm{res},p}
+ =\sqrt{\bigl((z^*K)\otimes\F_p:D^\infty\bigr)},
+ \qquad
+ \mathcal B_{5,p}^{\mathrm{red}}
+ =V(D)\cup V(I_{\mathrm{res},p}).
+\]
+This is the \emph{reduced terminal bad scheme}.  Thus the scheme being
+decomposed is fixed before its component calculation; it is not inferred
+from a finite-field census.
+\end{definition}
+
+The next two propositions and one theorem prove the unconditional geometric
+layer: they find every reduced terminal component, merge all modular descendants, and
 select the components that persist up the contraction tower.  On a first
 pass, read their statements and the four-row component table in
 Proposition~\ref{prop:recursive-component-selection}, then resume at
@@ -25,15 +72,11 @@ Theorem~\ref{thm:recursive-carrier}.  The intervening elimination and
 characteristic-wise substitutions prove exhaustiveness and add no hypothesis
 to the finite-depth theorem.
 
-\begin{proposition}[Reduced terminal carrier]\label{prop:reduced-terminal-carrier}%
+\begin{proposition}[Computer-assisted terminal decomposition]\label{prop:reduced-terminal-carrier}%
 \coverage{absent}%
-In bottom coordinates \(c=(c_0,\ldots,c_4)\), put
-\[
- D=\det\begin{pmatrix}
- c_0&c_1&c_2\\c_1&c_2&c_3\\c_2&c_3&c_4
- \end{pmatrix}.
-\]
-The reduced terminal bad carrier is the irredundant union of the prime
+\evidence{certificate-stable-components}%
+The reduced terminal bad scheme of
+Definition~\ref{def:terminal-bad-scheme} is the irredundant union of the prime
 cubic \(V(D)\) and one residual prime.  Away from characteristics two and
 three the residual prime is the projected Veronese surface
 \[
@@ -44,9 +87,8 @@ the locus of syndrome quartics that are scalar multiples of squares of binary
 quadratics.  The coordinates in \eqref{eq:terminal-residual-param} are the
 bottom \(c_i\); writing \(z_i=\binom4ic_i\) for the plain coefficients of the
 associated quartic \(f_c=\sum_{i=0}^4z_iX^{4-i}Y^i\), the parametrization gives
-\(f_c=6(uX^2+vXY+wY^2)^2\), so the same surface is the plain-coefficient
-Veronese of \eqref{eq:r8-cyclic-veronese}, which is written in those rescaled
-coordinates.
+\(f_c=6(uX^2+vXY+wY^2)^2\), so the same surface is the
+plain-coefficient Veronese in rescaled divided-power coordinates.
 In characteristic two it is the plane \(V(c_0,c_4)\).  In
 characteristic three it is the cone with \(c_2\) free and prime ideal
 \[
@@ -56,17 +98,17 @@ characteristic three it is the cone with \(c_2\) free and prime ideal
 \]
 There is no flat reduced integral model having exactly these residual
 fibers.
+
+For a base-point-free separable terminal pencil, lying outside this scheme is
+equivalent to geometric \(S_3\) monodromy of its cubic map.  Thus
+Proposition~\ref{prop:r5-count} and Lemma~\ref{lem:r5-branch} apply to every
+terminal point outside \(\mathcal B_{5,p}^{\mathrm{red}}\).
 \end{proposition}
 
 \begin{proof}
 The elimination has a concrete geometric source.  On
-\(\operatorname{Gr}(2,\Gamma^3E)\), let \(z_0,\ldots,z_5\) be Plücker
-coordinates for a cubic pencil.  Its universal symmetric ordered-root
-equation is
-\[
- \Phi_z(t,s)=z_0+z_1(t+s)+z_2(t^2+ts+s^2)+z_3ts
-              +z_4ts(t+s)+z_5t^2s^2.
-\]
+\(\operatorname{Gr}(2,\Gamma^3E)\), use the Plücker coordinates and
+ordered-pair equation of Definition~\ref{def:terminal-bad-scheme}.
 For the Hankel matrix
 \[
  H_c=\begin{pmatrix}c_0&c_1&c_2&c_3\\c_1&c_2&c_3&c_4\end{pmatrix},
@@ -93,15 +135,8 @@ already removed.  Thus the two displayed primes are the only possible
 noncollision components before small-characteristic specialization.
 
 The exact saturated bridge can also be read without the elimination file.
-Let \(J\) be the pullback under \(z(c)\) of
-\[
-\begin{split}
-&(3z_4^2-9z_2z_5-z_3z_5,\ z_3z_4-3z_1z_5,\
-z_3^2-9z_0z_5,\\
-&\hspace{13mm}z_2z_3-z_1z_4+z_0z_5,\ z_1z_3-3z_0z_4,\
-3z_1^2-9z_0z_2-z_0z_3).
-\end{split}
-\]
+Let \(J=z^*K\) in the notation of
+Definition~\ref{def:terminal-bad-scheme}.
 If \(V\) denotes the seven-generator residual ideal printed below, exact
 reduction gives \(J\subseteq V\), \(3D\,V\subseteq J\), and
 \((J:D^\infty)=V\) over \(\mathbb Q\).  The factor \(3\) is necessary over
@@ -146,10 +181,30 @@ Hilbert polynomial in a flat projective family rules out the final assertion.
 The exact eliminations and the characteristic-\(2,3,5\) reductions are
 replayed by the stable-component certificates described in
 Section~\ref{sec:verification}.
+
+Finally, a base-point-free separable cubic map has transitive geometric
+monodromy \(C_3\) or \(S_3\).  Its off-diagonal ordered-pair curve is
+reducible exactly in the cyclic case, and the noncollision reducibility is
+precisely the saturated residual factorization encoded by \(K\).  A pencil
+outside the displayed scheme therefore has geometric monodromy \(S_3\),
+which proves the last clause.
 \end{proof}
+
+\begin{definition}[Coherent polar flag]
+A coherent polar flag from redundancy \(r\) to redundancy five is a sequence
+\[
+ f=f_r,\qquad f_{j-1}=\iota_{\lambda_j}f_j
+ \quad (j=r,\ldots,6),
+\]
+with distinct geometric markers \(\lambda_j\), such that every contraction is
+nonzero and every earlier marker remains a forbidden root for the lower
+witness system.  A coherent lift reverses this sequence using
+Equation~\eqref{eq:lift}.
+\end{definition}
 
 \begin{proposition}[Maximal Lucas union]\label{prop:maximal-lucas-union}%
 \coverage{absent}%
+\imports{wang-wu-hu}%
 Every normal-rational-curve nucleus encountered in a coherent polar flag,
 and every later lift of it, is contained in
 \(\cM^{\max}_{r,p}\).  Their reduced union equals that single linear
@@ -190,7 +245,17 @@ exact boundary.  The adjacent-zero carrier
 \eqref{eq:maximal-lucas-carrier}, its nesting through coherent lifts, and
 its split-squarefree Hankel incidence are separate questions addressed here.
 
-\begin{proposition}[Recursive component selection]
+\begin{definition}[Reduced recursively contained carrier]
+Take the reduced union of the irreducible upper components whose generic
+coherent contraction row space is contained in a component of
+\(\mathcal B_{5,p}^{\mathrm{red}}\), together with every coherent lift of an
+intermediate normal-rational-curve nucleus.  This is the \emph{reduced
+recursively contained carrier}.  Fixed-gcd strata and isolated marker
+collisions are excluded: they are handled by lower packages and deletion
+divisors, respectively.
+\end{definition}
+
+\begin{theorem}[Recursive carrier]
 \label{prop:recursive-component-selection}%
 \coverage{fragment}%
 The reduced recursively contained carrier generated by the terminal carrier
@@ -201,7 +266,7 @@ and all intermediate nuclei is exactly
 Fixed linear gcds retain their quadratic-graph package, and marker collisions
 remain deletion divisors; neither is included in
 \eqref{eq:recursive-carrier}.
-\end{proposition}
+\end{theorem}
 
 \begin{proof}
 Retain \(m\) markers.  If \(h\) is the coefficient row of their product,
@@ -276,20 +341,16 @@ This exhausts every component and proves \eqref{eq:recursive-carrier} by
 induction on the flag length.
 \end{proof}
 
-\begin{theorem}[Finite-depth recursive-carrier consequence]
+\begin{theorem}[Uniform recursive-carrier consequence]
 \label{thm:recursive-carrier}%
-\coverage{conditional_deduction}%
-\uses{thm:induction}%
+\coverage{absent}%
+\uses{thm:simultaneous-marker-escape}%
 \evidence{certificate-stable-components}%
 \proves{recursive-carrier-classification}%
 Let \(r\geq6\), and let \(q\) be a prime power with
 \begin{equation}\label{eq:uniform-threshold}
- q\geq Q_r:=6r-15+\left\lfloor2\sqrt{6r-17}\right\rfloor.
+ q\geq Q_r^*:=6r-16+\left\lfloor2\sqrt{6r-18}\right\rfloor.
 \end{equation}
-Assume that at every intermediate redundancy the transverse strata admit
-the one-step lower packages of Definition~\ref{def:lower-package}, with
-terminal deletion at most \(6r-17\), exact-linear-gcd deletion at most
-\(2r-2\), and every other parameter budget below \(3r-5\).
 Every split-free redundancy-\(r\) syndrome lies in
 \(\cP_r\cup\cM^{\max}_{r,p}\).  If \(p>r-1\), the modular term is empty,
 and the projective deep-hole syndromes are exactly the persistent tangent
@@ -298,19 +359,17 @@ and conjugate-secant families.  Their cardinality is
                          \frac{q(q+1)^2}{2},
 \]
 and their orbit law is \(T/T^{r-1}\) modulo inversion and coefficient
-Frobenius, with tangent cocycle \(z\mapsto z+(r-1)u\).
+Frobenius, with tangent cocycle \(z\mapsto z+(r-1)u\).  In characteristic
+two the carrier containment holds under
+\(q\geq6r-22+\lfloor2\sqrt{6r-24}\rfloor\).
 \end{theorem}
 
 \begin{proof}
-Proposition~\ref{prop:recursive-component-selection} supplies the
-all-level contained-component hypothesis in the finite-depth escape theorem.
-The lower packages and their bounds are hypotheses here; they must be
-discharged at each fixed redundancy and are not inferred from component
-selection.
-Solving the genus-one inequality gives \eqref{eq:uniform-threshold}; the
-modular pullback costs only one parameter by
-Proposition~\ref{prop:maximal-lucas-union}.  Thus every point outside
-\eqref{eq:recursive-carrier} has a split squarefree kernel member.
+Proposition~\ref{prop:recursive-component-selection} identifies the complete
+reduced carrier.  Theorem~\ref{thm:simultaneous-marker-escape}, with (s=0),
+gives a split squarefree kernel member at every point outside it.  Its strict
+genus-one inequality is exactly \eqref{eq:uniform-threshold}; no intermediate
+lower package is assumed.
 
 If \(p>r-1\), no interior entry of Pascal row \(r-2\) vanishes, so
 \(\cM^{\max}_{r,p}=\varnothing\).  Rank one and rational secants are shallow;
@@ -320,12 +379,11 @@ Seroussi--Roth--Dür radius range, so split-free and deep coincide.  The count
 and orbit law are the persistent calculation already used at R6 and R7.
 \end{proof}
 
-The carrier theorem is fiberwise and reduced, and its finite-depth
-consequence is explicitly conditional on the displayed lower packages.  It
-makes no assertion about nilpotent
+The carrier theorem is fiberwise and reduced.  It makes no assertion about nilpotent
 structure in a chosen integral incidence model, and in small characteristic
 it classifies the only possible carrier of additional split-free points, not
-the arithmetic of every point on that carrier.
+the arithmetic of every point on that carrier.  The simultaneous-marker
+theorem proves escape from its complement directly.
 
 \begin{proposition}[Upper-level radius gate]\label{prop:upper-radius}%
 \coverage{fragment}%
@@ -338,8 +396,8 @@ For the ranges used below,
  \rho(\PRS(q-9))&=9 &&(q\geq59).
 \end{aligned}
 \]
-More generally, the radius is \(r-1\) in the range of
-Theorem~\ref{thm:recursive-carrier}.
+More generally, the radius is \(r-1\) under the full-support,
+large-characteristic hypotheses of Theorem~\ref{thm:main}.
 \end{proposition}
 
 \begin{proof}

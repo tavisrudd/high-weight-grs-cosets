@@ -6,14 +6,14 @@
       "sha256": "306fd52e74fca6746e12acc750f232de15e71da917756a1270d74c91f5eb7368"
     },
     {
-      "bytes": 624,
+      "bytes": 1081,
       "path": "software/projective-reed-solomon/CHANGELOG.md",
-      "sha256": "2c199e44748e3ce858d7b13ec1ca9b4a40b3c8216257cbc2984d77f4a5e000d5"
+      "sha256": "c756ffa226af28e719fe7598f156c4eea6b87e038add5cffa1d27dbb7af09b85"
     },
     {
-      "bytes": 338,
+      "bytes": 349,
       "path": "software/projective-reed-solomon/CITATION.cff",
-      "sha256": "0772021fc1e4ada77a61a5d00acab923666f8642b50c11d63af4d267e8b8ce47"
+      "sha256": "ef240c2e072db26dec6928560d2138241148afd37522446c97e57342c19d70c3"
     },
     {
       "bytes": 14682,
@@ -21,9 +21,9 @@
       "sha256": "b9176f8180d4368212d7a2a54698956951367f9716459dc5302292610e2f16ed"
     },
     {
-      "bytes": 870,
+      "bytes": 881,
       "path": "software/projective-reed-solomon/Cargo.toml",
-      "sha256": "19b3f282a450029f32b7fe762c2aa1ecd004935972b37ec21124ab28bd33bfa1"
+      "sha256": "73fc67f5f8f27695e631a837f9a30eb9be22bfe1165cd076e53153492f68041d"
     },
     {
       "bytes": 1067,
@@ -31,9 +31,9 @@
       "sha256": "4e0707ba71e80441ab251d8a520456723b8747e3929fc9df17d831e3ee282b15"
     },
     {
-      "bytes": 7751,
+      "bytes": 8307,
       "path": "software/projective-reed-solomon/README.md",
-      "sha256": "881a4e40cba2d363d74799f7bb419e0c592cc1a37dc8ac49856214f6eb1aec52"
+      "sha256": "874b9cf3d2d075ee5ad44688de2cd3ecfa1a261fd80786f461d4a3a7b43845fb"
     },
     {
       "bytes": 72442,
@@ -51,19 +51,19 @@
       "sha256": "e37845e5402f3aa9af64c3a30a4951e6bf377368f52976cd8763200fcbb804e6"
     },
     {
-      "bytes": 1761,
+      "bytes": 1972,
       "path": "software/projective-reed-solomon/docs/certificate-schemas.md",
-      "sha256": "6fa078d3439fcde8d2752df0f2ecaeeb4c27a263d93168f810e62a9a707c982e"
+      "sha256": "44bd76e0dd79cf3d6610eb6493e387e7a6f641b9006d29426cde115bd5ff0427"
     },
     {
-      "bytes": 4109,
+      "bytes": 4908,
       "path": "software/projective-reed-solomon/docs/cli.md",
-      "sha256": "33a4949b3fbed5455db6aa4e8c7ea48040adfdd2811396907f4dbd767e32d3b7"
+      "sha256": "2c4817b2c4077db3c6e563c87d618e493797dc63ef76b142d631d61660a33a77"
     },
     {
-      "bytes": 951,
+      "bytes": 1601,
       "path": "software/projective-reed-solomon/docs/complexity.md",
-      "sha256": "ef6cd1116dcb364486dea934a98dfa9166a378dffb0f869282acc30bd2f80c24"
+      "sha256": "1238c29c22bbda070c1d70b416972b38e865ee1ef2584a18f7ec00fe9afa8ad5"
     },
     {
       "bytes": 951,
@@ -76,9 +76,9 @@
       "sha256": "683402f10a8a5612317c26056a50596281b80ca154228012b58fa2453ddd3bc5"
     },
     {
-      "bytes": 1591,
+      "bytes": 1795,
       "path": "software/projective-reed-solomon/docs/theorem-boundary.md",
-      "sha256": "54742628f42e1b96325e4047b48d25936f4cca7a879099a853b414276a607b66"
+      "sha256": "fb64337270970748b2e3abe444cc4f8846e1b764505196e9a268284770a80eac"
     },
     {
       "bytes": 268,
@@ -101,19 +101,19 @@
       "sha256": "f26801fd0af895aa60f8eaba1c0c89148666a1e94855e3d17a9fd3709fb93363"
     },
     {
-      "bytes": 145551,
+      "bytes": 154096,
       "path": "software/projective-reed-solomon/src/lib.rs",
-      "sha256": "6ea7a4d4ebef3fe5685f083826aec6240cdd875681cde0ce48fed86258d2e3b5"
+      "sha256": "da093ae6992c0ea7fc8ad4cf922545a9b1621fae6e5ab144456ff13209f3e300"
     },
     {
-      "bytes": 6553,
+      "bytes": 8197,
       "path": "software/projective-reed-solomon/src/main.rs",
-      "sha256": "3df565d5567aa28a387cf60f9ff0284ce776fee2e057a779ba5b335250614276"
+      "sha256": "a9aa33a7e02785aa69998efd44499d63a9b991c08c8bb24319ec606f3bfa0d3e"
     },
     {
-      "bytes": 6762,
+      "bytes": 7836,
       "path": "software/projective-reed-solomon/tests/cli.rs",
-      "sha256": "afce65dcce66534d8b13958c0549b4f5b451e4059a23baf5736e969f70943a66"
+      "sha256": "a30ed12c9f85e5176114465f613d2d7649e8fff99f154eb421153d029c08146a"
     },
     {
       "bytes": 5788,

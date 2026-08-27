@@ -1,20 +1,22 @@
-We classify deep holes of full-length projective Reed--Solomon codes beyond
-redundancy four, beginning with redundancy five, the first previously open
-case. At redundancies five and six, the classifications are complete for every
-prime power \(q\geq7\). At redundancy seven, we classify all split-free syndrome
-directions for \(q\geq7\) and all deep holes for \(q\geq11\); at \(q=8\), exact
-distances leave precisely ten deep directions in two orbits. At redundancies
-eight, nine, and ten, exact deep-hole classifications hold for
-\(q\geq43,53,59\), respectively.
+Let a redundancy-\(r\) generalized Reed--Solomon code have evaluation set
+\(S=\mathbf P^1(\mathbb F_q)\setminus A\), where \(|A|=s\), and arbitrary
+nonzero column multipliers.  For \(r\geq6\),
+\(\operatorname{char}\mathbb F_q>r-1\), and
+\[
+q\geq6(r+s)-16+\left\lfloor2\sqrt{6(r+s)-18}\right\rfloor,
+\]
+we classify every coset of weight at least \(r-1\).  If \(s=0\), the covering
+radius is \(r-1\), and its maximum-weight directions are the tangent and
+conjugate-secant points of the normal rational curve.  If \(s>0\), the radius
+is \(r\): omitted curve points have weight \(r\), while tangents, conjugate
+secants, and rational secants incident with \(A\) give exactly weight \(r-1\).
+We count both shells and classify their MDS and NMDS one-column extensions
+and family-aggregate weight enumerators.
 
-The key mechanism is coherent polar contraction, which propagates
-split-squarefree witnesses detected in a two-row Hankel kernel. For every
-\(r\geq6\), it unconditionally identifies the reduced recursively contained
-locus as the catalecticant rank-two scheme together with one maximal
-adjacent-zero Lucas carrier. Under explicit intermediate-stage hypotheses and
-\(q\geq6r-15+\lfloor2\sqrt{6r-17}\rfloor\), every split-free syndrome lies in
-this union; when \(\operatorname{char}\mathbb F_q>r-1\) and the covering radius
-equals \(r-1\), only the tangent and conjugate-secant deep-hole families remain.
-At redundancy ten, the degree-nine Lucas carrier is shallow over every
-\(\mathbb F_{2^m}\), \(m\geq4\). Public software and replayable certificates record
-the trust boundaries.
+The proof contracts all \(r-5\) markers at once.  Outside the catalecticant
+rank-two locus and one explicit Lucas carrier, a degree-six selector reaches a
+terminal cubic pencil; an exact genus-one count supplies a split cubic avoiding
+the markers and \(A\).  This gives arbitrary-redundancy carrier containment in
+every characteristic, a sharper binary threshold, and many witnesses of
+weight at most \(r-2\).  Exact R5--R7 results supply small-field and modular
+refinements; public artifacts record the trust boundaries.

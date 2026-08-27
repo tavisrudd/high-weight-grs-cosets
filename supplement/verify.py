@@ -201,7 +201,7 @@ def project_import_closure(module: str, seen: set[str]) -> None:
 
 def check_formal_scope() -> None:
     labels: set[str] = set()
-    for source in tex_include_closure(PAPER / "main.tex", set()):
+    for source in tex_include_closure(PAPER / "high-weight-grs-cosets.tex", set()):
         text = active_tex(source.read_text(encoding="utf-8"), source)
         labels.update(
             re.findall(
@@ -224,8 +224,8 @@ def check_formal_scope() -> None:
             "Lean statement map differs from the manuscript labels: "
             f"missing [{missing}]; obsolete [{obsolete}]"
         )
-    if len(labels) != 84:
-        raise SystemExit(f"expected 84 adopted manuscript labels, found {len(labels)}")
+    if len(labels) != 55:
+        raise SystemExit(f"expected 55 adopted manuscript labels, found {len(labels)}")
 
     formal_sources = (AGGREGATE.is_file(), AXIOM_AUDIT.is_file())
     if formal_sources == (False, False):

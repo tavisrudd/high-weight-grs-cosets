@@ -1,4 +1,4 @@
-\section{Reading map}\label{sec:overview}
+\section{Fixed-level proof map and related work}\label{sec:overview}
 
 Here is the argument in one pass.  A syndrome \(f\) determines a linear
 system \(W_f\) of binary forms through its two-row Hankel matrix.  The
@@ -30,9 +30,9 @@ catalecticant locus carrying the tangent, conjugate-secant, and shallow
 rational-secant strata.  The second is a linear coordinate space forced by
 adjacent binomial coefficients that vanish in the field characteristic; this
 is why a new obstruction can appear in small characteristic.  The
-classification of the contained branch is unconditional.  Proving that every
-point outside it escapes additionally requires the pointed lower packages and
-field-size bounds stated in Theorem~\ref{thm:main}.
+classification of the contained branch is unconditional.  The simultaneous-
+marker theorem chooses every retained root at once and proves that every point
+outside it escapes under the field-size bound of Theorem~\ref{thm:main}.
 Figure~\ref{fig:polar-flow} displays this single recursion.
 
 \begin{figure}[H]
@@ -124,15 +124,14 @@ at $q=7,9$\\
 \(8\) & \(q\geq43\) & Persistent-only & Complete; \(\rho=7\) & Below range\\
 \(9\) & \(q\geq53\) & Persistent-only & Complete; \(\rho=8\) & Below range\\
 \(10\) & \(q\geq59\) & Persistent-only & Complete; \(\rho=9\) & Below range\\
-\(r\geq6\) & \(q\geq Q_r\) & Contained in persistent plus maximal Lucas;
-persistent-only if \(p>r-1\), conditional on the intermediate lower
-packages & Complete under that hypothesis if \(p>r-1\) & Stagewise packages;
-Lucas arithmetic in small characteristic\\
+\(r\geq6\) & \(q\geq Q_r^*\) & Contained in persistent plus maximal Lucas;
+persistent-only if \(p>r-1\) & Complete if \(p>r-1\) & Lucas arithmetic in
+small characteristic\\
 \bottomrule
 \end{tabular}
 \end{table}
 
-Here \(Q_r=6r-15+\lfloor2\sqrt{6r-17}\rfloor\).  The R7 finite record
+Here \(Q_r^*=6r-16+\lfloor2\sqrt{6r-18}\rfloor\).  The R7 finite record
 is exposed only as a four-field exception delta beyond the uniform
 \(T/T^6\) spine: the full fourteen-field ledger remains in the supplement.
 At the even diagonal $r=q-1$, equivalently the dimension-two code,
@@ -233,7 +232,7 @@ tools, but not the coherent marked contraction used here.  The nucleus
 results locate characteristic-dependent kernels, while the present
 work computes which of their coherent lifts meet the PRS splitting
 incidence.  Accordingly, the mathematical spine consists of the
-redundancy-five terminal classification, finite-depth coherent polar escape,
+redundancy-five terminal classification, simultaneous-marker escape,
 the reduced recursive carrier theorem, and the arithmetic evaluation of
 that carrier through redundancy ten.  Wang--Wu--Hu's projective-subline
 criterion is imported at its exact endpoint; the adjacent-zero carrier, its

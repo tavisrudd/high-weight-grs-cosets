@@ -22,6 +22,10 @@ LINKS: dict[str, dict[str, list[str]]] = {
     "cor:r5-binary-shallow": {"imports": ["aubry-perret"]},
     "lem:s3": {"imports": ["aubry-perret"]},
     "prop:upper-radius": {"imports": ["duer", "seroussi-roth"]},
+    "prop:reduced-terminal-carrier": {
+        "evidence": ["certificate-stable-components"]
+    },
+    "prop:maximal-lucas-union": {"imports": ["wang-wu-hu"]},
     "prop:linearized": {"imports": ["wang-wu-hu"]},
     "thm:r5": {
         "evidence": ["certificate-r5"],
@@ -54,7 +58,7 @@ LINKS: dict[str, dict[str, list[str]]] = {
     },
     "thm:recursive-carrier": {
         "evidence": ["certificate-stable-components"],
-        "uses": ["thm:induction"],
+        "uses": ["thm:simultaneous-marker-escape"],
         "proves": ["recursive-carrier-classification"],
     },
     "thm:m9-shallow": {
@@ -63,7 +67,7 @@ LINKS: dict[str, dict[str, list[str]]] = {
         "proves": ["degree-nine-lucas-shallowness"],
     },
     "thm:main": {
-        "uses": ["thm:r5", "thm:r6", "thm:r7", "thm:r8", "thm:r9", "cor:r10"],
+        "uses": ["thm:simultaneous-marker-escape", "prop:recursive-component-selection"],
         "proves": ["main-fixed-level-classification-package"],
     },
 }

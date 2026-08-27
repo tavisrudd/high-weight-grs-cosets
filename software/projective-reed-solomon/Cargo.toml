@@ -6,7 +6,7 @@ description = "Proof-carrying structural decoder for full-length projective Reed
 license = "MIT"
 rust-version = "1.93"
 readme = "README.md"
-repository = "https://github.com/tavisrudd/beyond4-prs"
+repository = "https://github.com/tavisrudd/high-weight-grs-cosets"
 keywords = ["coding-theory", "reed-solomon", "finite-fields", "certificates"]
 categories = ["algorithms", "mathematics", "command-line-utilities"]
 

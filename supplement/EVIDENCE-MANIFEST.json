@@ -249,12 +249,12 @@
       "sha256": "5ec8e194404cda1e92c13c231ed80bc8795d1a867ec040080b357e2826f8f1f9"
     },
     {
-      "bytes": 17164,
+      "bytes": 17175,
       "path": "evidence/r7/2026-07-26-r7-direct-locus-replay.py",
       "public_label": "Certificate R7",
       "replay_class": "rederive",
       "role": "independent-direct-locus-replay",
-      "sha256": "658126d67e53707f29a2482d6cba8ef7cef28fe20f9298af585ebba6af180586"
+      "sha256": "619ea2591ece8871e445dbe910a7913ee9be7a6aa144812f1f8d031fb1705d2a"
     },
     {
       "bytes": 3837,
@@ -457,12 +457,12 @@
       "sha256": "0a1e753be5f4f7beea7ea1f146530a3241bd7350a1e052bb4658cfc7c40e0560"
     },
     {
-      "bytes": 545925,
+      "bytes": 545936,
       "path": "CLASSIFICATION-RECORDS.json",
       "public_label": "Supplement",
       "replay_class": "compare",
       "role": "Classification records",
-      "sha256": "20dcda20829e92a6a53299c6c3a4cc3992116479380fd3559f4168c970b48147"
+      "sha256": "ac21a857430e43374e2ad09df6347ff84e5aae2538b31a5fef06844e45f020d6"
     },
     {
       "bytes": 96416,
@@ -478,39 +478,39 @@
       "public_label": "Supplement",
       "replay_class": "compare",
       "role": "Classification-record checksums",
-      "sha256": "78d1e6150abe7e72292cf70bca6347780da4de22d8a9ac21245387c59c6dba12"
+      "sha256": "b315418d7323eb9979aa60b12bbe4e72116fc751d9b2caa42e487c568cdd4231"
     },
     {
-      "bytes": 21960,
+      "bytes": 17630,
       "path": "LEAN-STATEMENTS.md",
       "public_label": "Supplement",
       "replay_class": "compare",
       "role": "Lean statement-adequacy source",
-      "sha256": "0ebcf53174daca177ee7882c88e9bf2abaa5fb75ed70e32a48602fca5d6d00c2"
+      "sha256": "84e79a859beeb18737792beb18b5a84c2830ea5a4d58a3d06676d6d56b395baf"
     },
     {
-      "bytes": 9411,
+      "bytes": 9407,
       "path": "REPRODUCING.md",
       "public_label": "Supplement",
       "replay_class": "compare",
       "role": "Reproduction guide",
-      "sha256": "5d01807bce122829ba7fdea0c342a6932c50d921a874e67c0ac64a6082b8c829"
+      "sha256": "24748b1b8a5fa0b7e05a2758b582aaf8090ab971498e6f3ba01f5eb2f15c1180"
     },
     {
-      "bytes": 4581,
+      "bytes": 4583,
       "path": "SOFTWARE-MANIFEST.json",
       "public_label": "Supplement",
       "replay_class": "compare",
       "role": "Companion-software manifest",
-      "sha256": "eb7fb25cabf6a89917d5eea53e14bf06778ef9527119594805d7879e1d10fd95"
+      "sha256": "fd4f7c96fd2bf7750614ee2f5a30f9065fd8ba32a9b33b2ea779ead1466c6cae"
     },
     {
-      "bytes": 12027,
+      "bytes": 12038,
       "path": "build_classification_records.py",
       "public_label": "Supplement",
       "replay_class": "compare",
       "role": "Classification-record builder",
-      "sha256": "bf9c33cb526535b0253c7a92be928f7c91844a03f8e149e8270ddabb44032698"
+      "sha256": "a9057a6ac257abb1a8703e17dce803da2ecd0ee05b119bf9ad3d13bd87f64d50"
     },
     {
       "bytes": 3878,
@@ -545,12 +545,12 @@
       "sha256": "f01c53a315c95ecafc96b4fb2402616cbb67322fd0ecd3adb512b16b60f7b8ef"
     },
     {
-      "bytes": 16023,
+      "bytes": 16041,
       "path": "verify.py",
       "public_label": "Supplement",
       "replay_class": "compare",
       "role": "Top-level verifier",
-      "sha256": "3d46a0d21314136d7ea73a6650b8b51ed51c812ba29870ebb1e0db55d0907c17"
+      "sha256": "31638bd8e17433f0b9baf3474df6b32f62458eef033fa2529be55478e856cfaa"
     },
     {
       "bytes": 17225,

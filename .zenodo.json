@@ -1,6 +1,6 @@
 {
-  "title": "Deep holes of projective Reed–Solomon codes beyond redundancy four: recursive carriers and exact classifications through redundancy ten",
-  "description": "This preprint classifies projective Reed–Solomon split-free syndrome directions from redundancy five through ten and obtains deep-hole classifications wherever the covering-radius gate is available. Coherent polar contraction proves that, for every redundancy r≥6, the reduced recursively contained locus is exactly the catalecticant rank-two scheme plus one maximal adjacent-zero Lucas carrier. Fixed-level packages give exact deep-hole classifications at redundancies eight, nine, and ten for q≥43,53,59; a final-pair Artin–Schreier argument makes the full degree-nine Lucas carrier shallow over every F_{2^m}, m≥4. Replayable certificates and conditional Lean interfaces have explicit claim boundaries.",
+  "title": "High-Weight Cosets of Generalized and Extended Reed–Solomon Codes",
+  "description": "For every redundancy r≥6, this preprint classifies all cosets of weight at least r−1 for sufficiently long generalized and extended Reed–Solomon codes supported on a projective line with any prescribed finite set of points deleted. The result gives exact deep-hole shells, all MDS and NMDS one-column extensions, family-wise minimum-support counts, and aggregate weight enumerators. Its proof combines coherent polar contraction, an exact computer-assisted terminal decomposition, a recursive carrier theorem, simultaneous finite-field selection, and a genus-one terminal count. Detailed redundancy-five through redundancy-seven results provide sharper fixed-level refinements. The electronic supplement exposes the exact computational and imported-theorem boundaries.",
   "creators": [
     {
       "name": "Rudd, Tavis",
@@ -13,6 +13,8 @@
   "upload_type": "publication",
   "publication_type": "preprint",
   "keywords": [
+    "generalized Reed–Solomon codes",
+    "extended Reed–Solomon codes",
     "projective Reed–Solomon codes",
     "Reed–Solomon codes",
     "deep holes",
@@ -26,7 +28,6 @@
     "apolarity",
     "catalecticants",
     "Hankel matrices",
-    "Artin–Schreier theory",
     "Lucas theorem",
     "algebraic coding theory",
     "formalized mathematics",

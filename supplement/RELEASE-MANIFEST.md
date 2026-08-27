@@ -13,14 +13,14 @@ archived by Zenodo.  Its immutable record is:
 
 | Version 1 field | Value |
 |---|---|
-| Paper-export repository | `https://github.com/tavisrudd/beyond4-prs` |
+| Paper-export repository | `https://github.com/tavisrudd/high-weight-grs-cosets` |
 | Release tag | `v0.1.0` |
 | Release commit | `0d3cea228b852c45f048c3446604ee2146219144` |
-| GitHub release | `https://github.com/tavisrudd/beyond4-prs/releases/tag/v0.1.0` |
+| GitHub release | `https://github.com/tavisrudd/high-weight-grs-cosets/releases/tag/v0.1.0` |
 | Zenodo record | `21682216` |
 | Version DOI | `10.5281/zenodo.21682216` |
 | Concept DOI | `10.5281/zenodo.21682069` |
-| Source archive | `tavisrudd/beyond4-prs-v0.1.0.zip` |
+| Source archive | `tavisrudd/high-weight-grs-cosets-v0.1.0.zip` |
 | Source archive SHA-256 | `99c02781074a47c10cf2be75289900c1f4c15650a849ece96ce08b7feba8046b` |
 | Source archive bytes | `900454` |
 | Released PDF SHA-256 | `43315c95e51c95992a09ce133862824264f23611fa8090923fc469e5aad56bec` |
@@ -47,9 +47,9 @@ undo the completed Version 1 publication record.
 | DOI | external publication step |
 | Source archive SHA-256 | computed from the immutable export archive |
 | Source archive bytes | computed from the immutable export archive |
-| PDF artifact | `prs-beyond-redundancy-four.pdf` |
-| Local built PDF SHA-256 | `494304f3f67de6d6a2643c74b842c449b61fa718a321a3199812d1bac56d18d7` |
-| Local built PDF bytes | `472403` |
+| PDF artifact | `high-weight-grs-cosets.pdf` |
+| Local built PDF SHA-256 | `171826dc1b892d92b078bfa444cfb4b4ae8ff5f68775ab6f203e9ef291c581f1` |
+| Local built PDF bytes | `305153` |
 | PDF SHA-256 | computed from the immutable export build |
 | PDF bytes | computed from the immutable export build |
 | Toolchain lock | `supplement/toolchain/`; five pinned files with hashes below |
@@ -65,13 +65,13 @@ record SHA-256 plus exact byte count.
 
 | Manifest object | SHA-256 | Bytes |
 |---|---|---:|
-| `EVIDENCE-MANIFEST.json` | `adc527592ca233d6e03b293eb579e4a53abdbbffb356a8334da96f55266c5b03` | 22052 |
-| `EVIDENCE-ROWS.md` | `52fcd427f4583fbaf9bd389450bc777bca48bc9b874e10dd8be7130edc6db943` | 14615 |
+| `EVIDENCE-MANIFEST.json` | `62fbf9e5ab4d78a5401b1a6a308450c0b7429f127bcd28a74799792b1f8d1021` | 22052 |
+| `EVIDENCE-ROWS.md` | `96c06c5c8e70a9f3889f1154fd02985446b29cccbe8036636a3c644b61e7b5ee` | 14615 |
 | `package_evidence_bundle.py` | `b5c59f2d79170abca1ce305d98acb35a71428d36ab257d9ecd06aa043981037f` | 15213 |
-| `verify.py` | `3d46a0d21314136d7ea73a6650b8b51ed51c812ba29870ebb1e0db55d0907c17` | 16023 |
+| `verify.py` | `31638bd8e17433f0b9baf3474df6b32f62458eef033fa2529be55478e856cfaa` | 16041 |
 | `build_r6_paper_table.py` | `b46a30752ea17d85093e6181d50ca8dbd6f12386416aedc3e8509406a2060f98` | 3878 |
 | `package_software.py` | `f01c53a315c95ecafc96b4fb2402616cbb67322fd0ecd3adb512b16b60f7b8ef` | 2057 |
-| `SOFTWARE-MANIFEST.json` | `eb7fb25cabf6a89917d5eea53e14bf06778ef9527119594805d7879e1d10fd95` | 4581 |
+| `SOFTWARE-MANIFEST.json` | `fd4f7c96fd2bf7750614ee2f5a30f9065fd8ba32a9b33b2ea779ead1466c6cae` | 4583 |
 
 Verify the complete local bundle from the paper directory:
 

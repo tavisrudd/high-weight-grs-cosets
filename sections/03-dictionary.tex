@@ -109,23 +109,22 @@ so its degree is at most two.
 
 \subsection{Coding consequences and recognition}
 
-The dictionary has two immediate coding consequences.  First, a
-split-free direction is a deep hole whenever the stated covering-radius
-gate applies, so the classification theorems give exact projective
-deep-hole counts and not only normal forms.  It is not a one-column MDS
-extension: an extension needs a point outside the span of every
-\(r-1\) columns, while split-freeness gives only \(r-2\), and at
-radius \(r-1\) no point of the larger kind exists.  D\"ur's
-completeness--covering-radius equivalence makes that a biconditional, so
-each radius gate proved here simultaneously rules the corresponding
-extensions out; see Remark~\ref{rem:q8-no-extension}.  Second,
-they give recognition procedures.  From a syndrome one forms $H_f$,
-computes $W_f$, and tests the listed geometric families: a common
-quadratic factor detects the persistent tangent and conjugate-secant
-families; the relevant contraction kernel detects the modular locus;
-and the finite exceptional fields are decided by the canonical orbit
-representatives printed in Table~\ref{tab:r5sporadic} and recorded in
-the supplement.
+A split squarefree degree-\((r-2)\) member of \(W_f\), with roots in the
+evaluation support, is an explicit coset representative of weight at most
+\(r-2\).  Its absence is a deep-hole condition only after the independent
+covering-radius gate.  Section~\ref{sec:high-weight-cosets} applies this
+dictionary to deleted supports and arbitrary GRS multipliers, classifies the
+weight-\(r\) and weight-\((r-1)\) shells, and translates them into MDS and NMDS
+one-column extensions.  In the full-support case the radius is \(r-1\), so
+the MDS extension class is empty; omitted curve points supply that class as
+soon as the support is proper.
+
+The same dictionary gives recognition procedures.  From a syndrome one
+forms \(H_f\), computes \(W_f\), and tests the listed geometric families: a
+common quadratic factor detects the persistent tangent and conjugate-secant
+families; the relevant contraction kernel detects the modular locus; and the
+finite exceptional fields are decided by the canonical orbit representatives
+printed in Table~\ref{tab:r5sporadic} and recorded in the supplement.
 
 Recognition at the fixed redundancies proved here begins with
 row-reduction of \(H_f\) and the listed family-membership tests.

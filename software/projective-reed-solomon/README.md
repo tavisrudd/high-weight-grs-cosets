@@ -1,6 +1,6 @@
 # Projective Reed--Solomon Toolkit
 
-Exact, proof-carrying tools for full-length projective Reed--Solomon syndromes.
+Exact, proof-carrying tools for projective Reed--Solomon syndrome geometry.
 
 The toolkit turns a syndrome over an explicitly represented finite field into
 one of three kinds of output: a semilinear canonical form, an exact nearest-error
@@ -10,9 +10,14 @@ decoding work beyond the paper's classification range; a positive deep-hole verd
 matching theorem-domain entry and carries a certificate that can be replayed
 independently.
 
-The software accompanies *Projective Reed--Solomon deep holes beyond redundancy
-four*. It is self-contained here so this directory can later be extracted as a
-standalone repository without repairing paths or recovering data files.
+The software accompanies *High-weight cosets of generalized and extended
+Reed--Solomon codes*.  Its simultaneous locator implements the constructive
+step in the paper's arbitrary-redundancy theorem: prescribed projective roots
+can be forbidden, so point-deleted supports use the same certificate path.
+Outside the explicit carriers, the theorem guarantees existence in its stated
+field range; the command searches for and returns a replayable witness.  This
+directory is self-contained so it can later be extracted as a standalone
+repository without repairing paths or recovering data files.
 
 ## Choose the operation
 
@@ -23,7 +28,8 @@ Write `q` for the field order and `r` for the redundancy.
 | `canonicalize` | Which semilinear orbit contains this syndrome? | Every `r >= 5`, `q >= r` |
 | `distance` | What is its exact distance from the code? | Every `r >= 5`, `q >= r`, within the candidate budget |
 | `decode` | What nearest error pattern realizes that distance? | Same exact search as `distance` |
-| `classify` | Does the frozen theorem package prove it deep or not deep? | Registry-gated R5--R10, plus the certified even-field diagonal family at `r=q-1` |
+| `simultaneous-locator` | Can one degree-`r-5` marker contraction exhibit a degree-`r-2` locator avoiding prescribed projective roots? | Every `r >= 6`, `q >= r`, within the candidate budget |
+| `classify` | Does the frozen theorem package prove it deep or not deep? | Certified negative witnesses at every `r>=5`; positive verdicts remain registry-gated |
 | `verify` | Does this locator or positive deep certificate replay? | Every emitted certificate schema |
 
 `canonicalize` never attaches a coding verdict. `classify` is fail-closed: it

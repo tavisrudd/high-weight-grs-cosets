@@ -1,192 +1,119 @@
 \section{Introduction}
 
-This paper gives a recursive obstruction theorem for projective
-Reed--Solomon deep holes at arbitrary redundancy and exact classifications
-through redundancy ten.  The common mechanism is a coherent polar flag, a
-marked contraction that propagates splitting information without forgetting
-the factor needed for a squarefree lift.  The contained part of the
-recursion is exactly the persistent catalecticant scheme together with one
-maximal Lucas carrier.  At a fixed depth, the transverse part escapes by a
-uniform point count once the explicit one-step lower packages at every
-intermediate stage have been established.
+The weight of a coset of a linear code is the minimum Hamming weight of a
+vector in that coset.  We determine the cosets of weight at least \(r-1\) for
+a family of long generalized and extended Reed--Solomon codes of redundancy
+\(r\).  The same classification determines their deep holes and the
+one-column extensions whose Singleton defect is at most one.
 
-Let $\PRS(k)$ denote the projective Reed--Solomon code of length $q+1$
-obtained by evaluating homogeneous binary forms of degree $k-1$ on
-$\PP^1(\F_q)$.  If the redundancy is
-\[
-  r=q+1-k,
-\]
-a parity-check matrix has as columns the $\F_q$-points of the
-degree-$(r-1)$ normal rational curve
+Let \(A\subseteq\PP^1(\F_q)\), put \(s=|A|\) and
+\(S=\PP^1(\F_q)\setminus A\), and let \(C_S(v)\) be a redundancy-\(r\)
+generalized Reed--Solomon code on \(S\), with arbitrary nonzero coordinate
+multipliers \(v\).  A parity-check matrix \(H_S\) has columns proportional to
+the points of the degree-\((r-1)\) normal rational curve
 \[
   \NRC_{r-1}=\{(1,t,\ldots,t^{r-1}):t\in\F_q\}
               \cup\{(0,\ldots,0,1)\}\subset\PP^{r-1}.
 \]
-Call a projective syndrome direction \emph{split-free} if it is not
-contained in the span of $r-2$ distinct columns.  When
-$\rho(\PRS(q+1-r))=r-1$, the split-free directions are precisely the
-projective syndrome directions of deep-hole cosets.  The logical
-separation used throughout the paper is
-\[
-\boxed{\quad
- \text{split-free classification}
- \;+\;\rho(\PRS(q+1-r))=r-1
- \quad\Longrightarrow\quad
- \text{deep-hole classification}.
-\quad}
-\]
-The first term is proved geometrically; the covering-radius equality
-is a separate coding-theoretic input and is never inferred from a
-finite split-free census.
+For a syndrome \(f\), let \(d_S(f)\) be the least number of columns of \(H_S\)
+whose span contains \(f\); this is the weight of the corresponding coset.
+Column multipliers do not change these projective spans.
 
-\noindent\emph{Two logical layers.}
-The arbitrary-redundancy result separates an unconditional component theorem
-from a conditional finite-field escape theorem.  Propositions~\ref{prop:reduced-terminal-carrier}--%
-\ref{prop:recursive-component-selection} identify the reduced recursively
-contained locus without a field-size bound or a lower-package hypothesis.
-The theorem below then assumes the pointed lower packages and its displayed
-bound on \(q\) to show that every split-free point lies in that locus.  The
-fixed-level theorems discharge those extra inputs only through redundancy
-ten.
-
-\begin{theorem}[Recursive obstruction and fixed-level consequences]
+\begin{theorem}[High-weight cosets]
 \label{thm:main}%
-\coverage{fragment}%
-\uses{thm:r5,thm:r6,thm:r7,thm:r8,thm:r9,cor:r10}%
+\coverage{absent}%
+\uses{thm:simultaneous-marker-escape,prop:recursive-component-selection}%
 \proves{main-fixed-level-classification-package}%
-Let \(r\geq6\), and let
+Let \(r\geq6\), let \(A\subseteq\PP^1(\F_q)\) have size \(s\), and assume
+\(r\leq q+1-s\).  Put
 \[
- q\geq6r-15+\left\lfloor2\sqrt{6r-17}\right\rfloor .
+ Q^*_{r,s}=6(r+s)-16+
+ \left\lfloor2\sqrt{6(r+s)-18}\right\rfloor .
 \]
-Every split-free redundancy-\(r\) syndrome belongs to
+If \(q\geq Q^*_{r,s}\), then
 \[
- \cP_r\cup
- \PP\!\left\langle e_j:
- \binom{r-2}{j}=\binom{r-2}{j-1}=0
- \pmod{\operatorname{char}\F_q}\right\rangle .
+ f\notin \cP_r\cup\cM^{\max}_{r,p}
+ \quad\Longrightarrow\quad d_S(f)\leq r-2,
+ \qquad p=\operatorname{char}\F_q,
  \autoeqtag{eq:main-carrier-containment}
 \]
-provided the explicit one-step lower packages of
-Definition~\ref{def:lower-package}, with the stated deletion bounds, exist at
-every intermediate redundancy.
-Under the same package hypothesis, if
-\(\operatorname{char}\F_q>r-1\), the second term is empty and the
-deep-hole syndromes are exactly the persistent tangent and conjugate-secant
-families, of total cardinality \(q(q+1)^2/2\).
-
-At fixed levels, the classifications are exact at redundancies five and six
-for every \(q\geq7\), at redundancy seven in the split-free sense for every
-\(q\geq7\), and at redundancies eight, nine, and ten for
-\(q\geq43,53,59\), respectively.  The redundancy-seven result promotes to
-deep holes whenever the radius is six, in particular for \(q\geq11\).
-\end{theorem}
-
-Theorems~\ref{thm:r5}, \ref{thm:r6}, \ref{thm:r7}, \ref{thm:r8},
-\ref{thm:r9}, and Corollary~\ref{cor:r10} give the fixed levels.  The
-redundancy-ten conclusion uses Theorem~\ref{thm:m9-shallow}: the first fresh
-higher Lucas carrier is entirely shallow, including the two-dimensional
-quotient missed by the projective-additive section.
-
-The correspondence between deep holes,
-one-symbol MDS extensions, and uncovered points of a normal rational
-curve was developed in
-\cite[Prop.~1]{Kaipa2017} and
-\cite[Lem.~II.4 and Thms.~I.4--I.6]{ZWK2020}; it belongs to the regime
-in which the covering radius is \(r\), and every radius proved here is
-\(r-1\), where D\"ur's equivalence instead forbids the extension.  See
-Remark~\ref{rem:q8-no-extension}.
-Zhang, Wan, and Kaipa classified projective Reed--Solomon deep-hole
-directions through redundancy four and identified redundancy five as
-the next case \cite{ZWK2020}.  Theorem~\ref{thm:r5} closes that case;
-Theorem~\ref{thm:spine} gives the complete redundancy-six
-classification and the radius-delimited redundancy-seven result.
-Their lower tangent and conjugate-secant families remain inputs to the
-terminal redundancy-five analysis.  Once that terminal classification is
-known, the finite-depth theorem propagates it through marked contractions;
-the prior lower-redundancy theory thus supplies the base data for the new
-recursive mechanism.
-
-Thus redundancy five is the first previously open level in the sequence,
-and Theorem~\ref{thm:r5} classifies it over every prime power \(q\geq7\).
-
-\begin{theorem}[Complete redundancy-five classification]\label{thm:r5}%
-\coverage{conditional_deduction}%
-\lean{PRSRedundancyFiveCertified.redundancyFiveSynthesisWithCertificate,PRSRedundancyFive.FamilyData,PRSRedundancyFiveCertificate}%
-\evidence{certificate-r5}%
-\proves{redundancy-five-classification}%
-Let $q\geq7$ be a prime power.  The covering radius of $\PRS(q-4)$ is
-$4$.  Its projective deep-hole syndromes are exactly the following
-disjoint families:
-\begin{enumerate}[label=\textup{(\roman*)}]
-\item the tangent family $\mathrm T$, of size $q(q+1)$;
-\item the conjugate-secant family $\mathrm S$, of size
-      $q(q^2-1)/2$;
-\item if $\operatorname{char}\F_q\ne3$, the rational osculating-pair
-      family $\mathrm O^+$ when $q\equiv2\pmod3$, of size $q(q+1)/2$,
-      or the conjugate osculating-pair family $\mathrm O^-$ when
-      $q\equiv1\pmod3$, of size $q(q-1)/2$;
-\item in characteristic three, one $\PGL_2(q)$-fixed nucleus point and
-      one wild Artin--Schreier orbit $\mathrm W$ of size $(q^2-1)/2$;
-\item the sporadic $\PGL_2(q)$-orbits in Table~\ref{tab:r5sporadic},
-      occurring exactly for
-      $q\in\{7,8,9,11,13,17,19\}$.
-\end{enumerate}
-There are no other deep-hole syndromes.  The three corresponding
-nonsporadic totals are
+where \(\cP_r\) is the rank-at-most-two catalecticant locus and
 \[
-\frac{q^2(q+3)}2,\qquad
-\frac{q(q+1)(q+2)}2,\qquad
-\frac{q^3+3q^2+q+1}{2},
+ \cM^{\max}_{r,p}=
+ \PP\!\left\langle e_j:
+ 0\leq j\leq r-1,\quad
+ \binom{r-2}{j}=\binom{r-2}{j-1}=0\pmod p\right\rangle ,
 \]
-according as $q\equiv1\pmod3$ with characteristic not three,
-$q\equiv2\pmod3$, or $\operatorname{char}\F_q=3$.
+where \(\binom nk=0\) for \(k\notin\{0,\ldots,n\}\).
+In characteristic two the same conclusion holds with
+\(6(r+s)-22+\lfloor2\sqrt{6(r+s)-24}\rfloor\) in place of
+\(Q^*_{r,s}\).
+
+Assume in addition that \(p>r-1\).  If \(s=0\), the covering radius is
+\(r-1\), and the cosets of weight \(r-1\) are exactly the tangent and
+conjugate-secant directions.  If \(s>0\), the covering radius is \(r\): the
+weight-\(r\) directions are the omitted curve points, and the weight-\(r-1\)
+directions are exactly the tangent points, conjugate-secant points, and
+interior points of rational secants incident with \(A\).  Their projective
+counts are
+\[
+ N_r=s,\qquad
+ N_{r-1}=\frac{q(q+1)^2}{2}
+       +\frac{(q-1)s(2q+1-s)}2.
+\]
+The corresponding numbers of nonzero cosets are \((q-1)N_r\) and
+\((q-1)N_{r-1}\).
 \end{theorem}
 
-At \(q=8\) the classification gives \(1116\) deep-hole directions,
-splitting as \(360\) nonsporadic and \(756\) sporadic ones.
+The only computer-algebra input to the uniform theorem is the exact reduced
+terminal-carrier decomposition in Proposition~\ref{prop:reduced-terminal-carrier},
+verified by the registered Gr\"obner-elimination certificate.  Recursive
+component selection, simultaneous finite-field selection, shell transfer, and
+the enumerative double counts are mathematical arguments.  The covering-radius
+and MDS-extension gates are imported from Seroussi--Roth and D\"ur.
 
-The Hankel dictionary turns redundancy five into a pencil of cubics.
-Cyclic descent gives the arithmetic families in
-Theorem~\ref{thm:r5}; the \(S_3\) case is controlled by the
-off-diagonal fiber square and a genus-one point bound.  At higher
-redundancy, coherent polar contraction lowers the degree while retaining the
-removed root as a forbidden marker.  The recursive carrier theorem identifies
-the polar lines that remain trapped; the fixed-level arguments evaluate the
-transverse packages and Lucas-carrier arithmetic.  Section~\ref{sec:overview}
-gives the short proof route.
+The same statement has two immediate coding readings.  Appending \(f\) as a new
+parity-check column gives a code \(\widehat C_f\) with
+\(d(\widehat C_f)=d_S(f)+1\).  Thus the two displayed shells classify all
+MDS and NMDS one-column extensions in this family.  A family-wise double count
+determines the aggregate number of minimum words in the tangent,
+conjugate-secant, and incident-split-secant families; the standard NMDS
+recurrence then gives their complete family-aggregate weight enumerators.
 
-\begin{theorem}[Redundancy-six deep holes and redundancy-seven split-free syndromes]
-\label{thm:spine}%
-\coverage{conditional_deduction}%
-\lean{PRSRedundancySixSeven.redundancySixAllFieldSynthesis,redundancySevenAllFieldSynthesis,PRSPolarInduction.fifthPower_sigmaInversionOrbitCount}%
-The following statements hold.
-\begin{enumerate}[label=\textup{(\alph*)}]
-\item For every prime power $q\geq7$, the projective deep-hole
-      directions of $\PRS(q-5)$ are exactly the persistent tangent and
-      conjugate-secant families, the five finite-field exception rows of
-      Theorem~\ref{thm:r6}, and, when $q=2^m$ with odd $m\geq5$, one
-      characteristic-two nucleus orbit.
-\item For every prime power $q\geq7$, Theorem~\ref{thm:r7} gives the
-      complete split-free redundancy-seven classification.  For $q\geq13$
-      only the persistent families and, when $q=2^m$ with odd $m$, one
-      central nucleus point remain.  The result is a deep-hole classification
-      for $q\geq11$.  At $q=8$ the known radius is seven; exact extraction
-      leaves the nine-direction diagonal tangent orbit and the fixed central
-      nucleus, so the classification is complete there as well. The radii at
-      $q=7,9$ remain separate.
-\end{enumerate}
-\end{theorem}
+For \(s=0\), \(C_S(v)\) is monomially equivalent to the full extended or
+projective Reed--Solomon code.  For \(s>0\), a projective change of coordinate moves an
+omitted point to infinity, so the code is monomially equivalent to an
+ordinary GRS code.  To our knowledge, no earlier result classifies, for
+arbitrary redundancy, every projective syndrome direction of such a code
+with coset weight at least \(r-1\) after finitely many prescribed points are
+deleted.  In the range of Theorem~\ref{thm:main}, these are exactly the
+omitted curve points in weight \(r\), and the tangent, conjugate-secant, and
+deleted-point-incident split-secant directions in weight \(r-1\).
 
-Table~\ref{tab:classification-status} separates the split-free result,
-radius gate, deep-hole conclusion, and remaining field gap at every level.
-The R6 and R7 conclusions are all-field structural classifications: their
-polar arguments exhaust every field outside a bounded range, and deterministic
-certificates close the remaining prime powers.
+The qualification is essential.  The covering-radius, syndrome, and
+MDS-extension dictionaries are classical
+\cite{SeroussiRoth1986,Dur1994,Kaipa2017,WuDingChen2023}.  For full projective
+support at redundancy four, the tangent and conjugate-secant shell and its
+count are already known
+\cite{ZWK2020,BPS2022,DMPCosets2021}.  Point-deleted projective evaluation
+sets were studied in \cite{XuHongXu2017}, and recent work gives general
+MDS/NMDS constructions from deep holes \cite{LiLuLingLam2026}.  None of these
+results gives the complete point-deleted top two shells at arbitrary
+redundancy.  The novelty here is that conjunction and its uniform exclusion
+off the explicit carrier; the extension and enumerator statements are its
+consequences.
 
-The companion software has a wider computational domain than the classification
-theorems.  It performs exact semilinear canonicalization and budgeted
-distance/decoding for every \(r\geq5\) with \(q\geq r\), including R11 and
-higher redundancies.  Positive deep-hole classification remains fail-closed
-outside the proved R5--R10 range, except for the even diagonal family
-\(r=q-1\).  Thus ``through redundancy ten'' in the title describes the range of
-exact classifications, not the reach of the structural algorithms.
+The proof has two geometric inputs.  Composite contraction sends \(f\) to the
+terminal redundancy-five system while remembering all \(r-5\) contracted
+roots.  The reduced carrier theorem confines every trapped row space to
+\(\cP_r\cup\cM^{\max}_{r,p}\).  Outside that union, one terminal equation has
+degree at most six in each marker; a Vandermonde argument chooses all markers
+at once, and the exact R5 pencil count supplies a split cubic avoiding them
+and \(A\).  No intermediate classification is assumed.
+
+The full-support calculations remain useful where they are sharper than the
+uniform theorem.  Redundancy five supplies the terminal cubic engine and a
+complete classification over every prime power \(q\geq7\); redundancies six
+and seven supply exact small-field and modular refinements.  They are stated
+and proved after the arbitrary-redundancy theorem, with their separate radius
+and certificate boundaries kept explicit.
