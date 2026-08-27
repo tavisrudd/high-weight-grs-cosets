@@ -23,6 +23,7 @@ Column multipliers do not change these projective spans.
 \label{thm:main}%
 \coverage{absent}%
 \uses{thm:simultaneous-marker-escape,prop:recursive-component-selection}%
+\imports{duer,seroussi-roth,zwk-full-support-rank-two}%
 \proves{main-fixed-level-classification-package}%
 Let \(r\geq6\), let \(A\subseteq\PP^1(\F_q)\) have size \(s\), and assume
 \(r\leq q+1-s\).  Put
@@ -37,14 +38,16 @@ If \(q\geq Q^*_{r,s}\), then
  \qquad p=\operatorname{char}\F_q,
  \autoeqtag{eq:main-carrier-containment}
 \]
-where \(\cP_r\) is the rank-at-most-two catalecticant locus and
+where \(\cP_r\) is the rank-at-most-two locus of the consecutive
+three-row Hankel (second catalecticant) matrix of \(f\), and
 \[
  \cM^{\max}_{r,p}=
  \PP\!\left\langle e_j:
  0\leq j\leq r-1,\quad
  \binom{r-2}{j}=\binom{r-2}{j-1}=0\pmod p\right\rangle ,
 \]
-where \(\binom nk=0\) for \(k\notin\{0,\ldots,n\}\).
+where \(e_0,\ldots,e_{r-1}\) is the standard divided-power coordinate
+basis and \(\binom nk=0\) for \(k\notin\{0,\ldots,n\}\).
 In characteristic two the same conclusion holds with
 \(6(r+s)-22+\lfloor2\sqrt{6(r+s)-24}\rfloor\) in place of
 \(Q^*_{r,s}\).
@@ -111,16 +114,23 @@ count are already known
 sets were studied in \cite{XuHongXu2017}, and recent work gives general
 MDS/NMDS constructions from deep holes \cite{LiLuLingLam2026}.  None of these
 results gives the complete point-deleted top two shells at arbitrary
-redundancy.  The novelty here is that conjunction and its uniform exclusion
-off the explicit carrier; the extension and enumerator statements are its
-consequences.
+redundancy.  The new contribution is the
+syndrome-to-Hankel carrier classification together with simultaneous
+exclusion off that carrier; these yield the arbitrary-redundancy
+prescribed-deletion shell theorem.  The extension and enumerator statements
+are consequences.
 
-The key compression is simultaneous: instead of classifying intermediate
-redundancies, the proof selects all \(r-5\) roots and counts one terminal R5
-cubic pencil.  The carrier theorem confines trapped row spaces to
-\(\cP_r\cup\cM^{\max}_{r,p}\); outside it, a degree-six marker equation, a
-Vandermonde choice, and the exact R5 count give the split cubic.  The witnesses
-are abundant, not fragile: there are at least
+The witness sought is a degree-\((r-2)\) binary form in \(W_f\) whose distinct
+rational roots all lie in \(S\); by the Hankel criterion, its roots are the
+\(r-2\) parity-check columns spanning \(f\).  Instead of classifying every
+intermediate redundancy, the proof selects \(r-5\) of these linear factors
+simultaneously.  Contraction leaves a redundancy-five (R5) pencil of binary
+cubics, and any split squarefree member avoiding the selected roots and \(A\)
+completes the desired form.  The carrier theorem confines the cases in which
+every such contraction is trapped to the persistent rank-two locus \(\cP_r\)
+or the small-characteristic Lucas locus \(\cM^{\max}_{r,p}\); outside that union, a
+degree-six selector, a Vandermonde choice, and the exact R5 count produce the
+cubic.  The witnesses are abundant: there are at least
 \(q^{r-4}/(r-2)!-O_{r,s}(q^{r-9/2})\) split locators supported on \(S\).
 
 The full-support calculations remain useful where they are sharper than the
@@ -128,5 +138,5 @@ uniform theorem.  Redundancy five supplies the terminal cubic engine and a
 complete classification over every prime power \(q\geq7\); redundancies six
 and seven supply exact small-field and modular refinements.  They are stated
 and proved after the arbitrary-redundancy theorem, with their separate radius
-and certificate boundaries kept explicit.  The earlier R8--R10 calculations
-are companion records, not induction hypotheses or claims of this submission.
+and certificate boundaries kept explicit.  The R8--R10 calculations are not
+used as induction hypotheses and are not included here.

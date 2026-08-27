@@ -449,12 +449,12 @@
       "sha256": "232849ccd9b502308075d1d50c396dc2c34a51d2858dcbdfc39172055f3b3606"
     },
     {
-      "bytes": 6390,
+      "bytes": 6528,
       "path": "CERTIFICATE-SCHEMA.md",
       "public_label": "Supplement",
       "replay_class": "compare",
       "role": "Certificate schema",
-      "sha256": "0a1e753be5f4f7beea7ea1f146530a3241bd7350a1e052bb4658cfc7c40e0560"
+      "sha256": "532f95b4c2a2609f4d9f7bb25dc5cae114c9bb57d92a472e61798abc280d08c5"
     },
     {
       "bytes": 545936,
@@ -481,12 +481,12 @@
       "sha256": "b315418d7323eb9979aa60b12bbe4e72116fc751d9b2caa42e487c568cdd4231"
     },
     {
-      "bytes": 17630,
+      "bytes": 16918,
       "path": "LEAN-STATEMENTS.md",
       "public_label": "Supplement",
       "replay_class": "compare",
       "role": "Lean statement-adequacy source",
-      "sha256": "84e79a859beeb18737792beb18b5a84c2830ea5a4d58a3d06676d6d56b395baf"
+      "sha256": "b6dce8f2a783e6be2edb11aacc7670352c85594e57bf33d20b287aa570abfcce"
     },
     {
       "bytes": 9407,
@@ -550,7 +550,7 @@
       "public_label": "Supplement",
       "replay_class": "compare",
       "role": "Top-level verifier",
-      "sha256": "31638bd8e17433f0b9baf3474df6b32f62458eef033fa2529be55478e856cfaa"
+      "sha256": "a2a87d766c04f6c03b5466e965b47fb29d8c20d0d80ca96258e859b53a9fa86e"
     },
     {
       "bytes": 17225,

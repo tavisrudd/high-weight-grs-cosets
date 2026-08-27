@@ -55,20 +55,17 @@
       "source": "sections/03-dictionary.tex",
       "status": "Conditional terminal. The concrete dictionary and covering-radius premise are inputs."
     },
+    "lem:basepointfree-off-persistent": {
+      "coverage": "absent",
+      "lean": [],
+      "source": "sections/03-dictionary.tex",
+      "status": "Characteristic-free manuscript proof that a nonconstant geometric gcd forces second-catalecticant rank at most two; the Hankel normal forms identify the rank-one and rank-two gcd degrees."
+    },
     "lem:cyclic": {
       "coverage": "absent",
       "lean": [],
       "source": "sections/04-redundancy-five.tex",
       "status": "Manuscript proof of the cyclic stratum."
-    },
-    "lem:exact-linear-gcd-transport": {
-      "coverage": "fragment",
-      "lean": [
-        "PRSUniformCoveringRadius.exactLinearFlagParameterBudget_lt_uniformParameterBudget",
-        "UniformIteratedPackageInput.packages_fit_uniform_threshold"
-      ],
-      "source": "sections/05-polar-tit-interface.tex",
-      "status": "The factor-preserving flag\u2019s budget and simultaneous threshold use are kernel checked. Preservation of the concrete gcd under contraction is the displayed manuscript proof and an explicit formal input."
     },
     "lem:hankel": {
       "coverage": "conditional_deduction",
@@ -78,31 +75,11 @@
       "source": "sections/03-dictionary.tex",
       "status": "Conditional terminal. The concrete Hankel dictionary and its coding semantics are inputs."
     },
-    "lem:identically-colliding": {
-      "coverage": "absent",
-      "lean": [],
-      "source": "sections/05-polar-tit-interface.tex",
-      "status": "Manuscript reduction to the two inseparable fixed-level calculations."
-    },
-    "lem:linear-modular-pullback": {
-      "coverage": "fragment",
-      "lean": [
-        "PRSPolarInduction.mem_modularContractionKernel_iff"
-      ],
-      "source": "sections/05-polar-tit-interface.tex",
-      "status": "The abstract modular-kernel criterion is checked; the degree-specific linear pullback is a manuscript proof."
-    },
     "lem:marker-collision": {
       "coverage": "absent",
       "lean": [],
       "source": "sections/05-polar-tit-interface.tex",
       "status": "Manuscript marker-collision proof."
-    },
-    "lem:old-marker-fixed-factor": {
-      "coverage": "absent",
-      "lean": [],
-      "source": "sections/05-polar-tit-interface.tex",
-      "status": "Manuscript evaluation-minor and non-identical-vanishing proof; the degree bound enters the formal package as an explicit field."
     },
     "lem:r5-branch": {
       "coverage": "fragment",
@@ -115,12 +92,6 @@
       ],
       "source": "sections/04-redundancy-five.tex",
       "status": "The tame Riemann--Hurwitz budget is a structure field, and the sharper characteristic-two budget is a hypothesis of the last two theorems; the twelve-point and six-point bounds on a split-free fibre square are kernel checked."
-    },
-    "lem:r6-gcd1": {
-      "coverage": "absent",
-      "lean": [],
-      "source": "sections/06-redundancies-six-seven.tex",
-      "status": "Manuscript proof of exact-linear-gcd shallowness."
     },
     "lem:s3": {
       "coverage": "fragment",
@@ -166,6 +137,12 @@
       "source": "sections/07-recursive-carriers.tex",
       "status": "Manuscript Lucas/Pascal proof. The degree-one pullback enters the formal recursive interface as an explicit geometric input."
     },
+    "prop:persistent-count-orbits": {
+      "coverage": "absent",
+      "lean": [],
+      "source": "sections/07-recursive-carriers.tex",
+      "status": "Elementary uniform rank-two count and stabilizer calculation. The established full-support family/count boundary is cited in the proof; no Lean declaration carries the orbit classification."
+    },
     "prop:r5-bridge": {
       "coverage": "fragment",
       "lean": [
@@ -192,12 +169,6 @@
       "lean": [],
       "source": "sections/04-redundancy-five.tex",
       "status": "Manuscript proof identifying the fibre square with the residual-discriminant double cover and hence with the cited incidence curve."
-    },
-    "prop:r5-gcd1": {
-      "coverage": "absent",
-      "lean": [],
-      "source": "sections/04-redundancy-five.tex",
-      "status": "Manuscript proof, with the finite `q=7` clause supplied by Certificate R5."
     },
     "prop:r5-gcd2": {
       "coverage": "fragment",
@@ -294,12 +265,6 @@
       "source": "sections/06-redundancies-six-seven.tex",
       "status": "Manuscript degree computation, supplied as a collision-budget input to Lean."
     },
-    "prop:r7-gcd1": {
-      "coverage": "absent",
-      "lean": [],
-      "source": "sections/06-redundancies-six-seven.tex",
-      "status": "Manuscript exact-gcd-one avoidance proof; the exactness hypothesis is explicit."
-    },
     "prop:r7-pointed": {
       "coverage": "conditional_deduction",
       "lean": [
@@ -307,7 +272,7 @@
         "CoherentPolarInput.splitFree_implies_persistent_or_modular"
       ],
       "source": "sections/06-redundancies-six-seven.tex",
-      "status": "The conditional interface and its witness use are checked. The two-marker cover, deletion degree `25`, and point-count derivation are manuscript mathematics, not Lean conclusions."
+      "status": "The conditional interface and its witness use are checked. The second-marker scheme degree at most `14` and terminal bad-point bound `24` are manuscript mathematics, not Lean conclusions."
     },
     "prop:recursive-component-selection": {
       "coverage": "fragment",
@@ -358,6 +323,11 @@
     },
     "thm:main": {
       "coverage": "absent",
+      "imports": [
+        "duer",
+        "seroussi-roth",
+        "zwk-full-support-rank-two"
+      ],
       "lean": [],
       "proves": [
         "main-fixed-level-classification-package"
@@ -400,6 +370,10 @@
       "evidence": [
         "certificate-r6"
       ],
+      "imports": [
+        "duer",
+        "seroussi-roth"
+      ],
       "lean": [
         "PRSRedundancySixSeven.redundancySixAllFieldSynthesis",
         "PRSRedundancySixSevenCertificate.redundancySix_count_exhaustion",
@@ -420,6 +394,12 @@
       "evidence": [
         "certificate-r7"
       ],
+      "imports": [
+        "ball-de-beule-mds",
+        "duer",
+        "seroussi-roth",
+        "wu-ding-chen"
+      ],
       "lean": [
         "PRSRedundancySixSeven.redundancySevenAllFieldSynthesis",
         "PRSRedundancySixSevenCertificate.redundancySeven_count_exhaustion"
@@ -428,9 +408,10 @@
         "redundancy-seven-classification"
       ],
       "source": "sections/06-redundancies-six-seven.tex",
-      "status": "Conditional synthesis and finite-row arithmetic. The paper-local `q=7,8,9` rows are not promoted by Lean; at `q=8` the separately imported radius and executable exact-distance extraction (diagonal tangent plus central nucleus) lie outside this formal aggregate.",
+      "status": "Conditional synthesis and finite-row arithmetic. The paper-local `q=7,8,9` radius promotion is not proved by Lean: `q=7,9` use the parity-check extension argument and the Ball--De Beule MDS bound, while `q=8` uses the separately imported radius and executable exact-distance extraction.",
       "uses": [
-        "thm:r6"
+        "thm:r6",
+        "cor:one-column-extensions"
       ]
     },
     "thm:recursive-carrier": {
@@ -452,7 +433,13 @@
       "coverage": "absent",
       "lean": [],
       "source": "sections/05-simultaneous-contraction.tex",
-      "status": "Manuscript proof from the concrete reduced-carrier converse, the degree-six selector, the Vandermonde grid lemma, and the exact R5 count. No computation or Lean theorem supplies the arbitrary-redundancy escape."
+      "status": "Manuscript proof from the concrete reduced-carrier converse, the degree-six selector, the Vandermonde grid lemma, and the exact R5 count. No computation or Lean theorem supplies the arbitrary-redundancy escape.",
+      "uses": [
+        "prop:recursive-component-selection",
+        "prop:reduced-terminal-carrier",
+        "prop:r5-count",
+        "lem:r5-branch"
+      ]
     },
     "thm:spine": {
       "coverage": "conditional_deduction",
@@ -462,7 +449,11 @@
         "PRSPolarInduction.fifthPower_sigmaInversionOrbitCount"
       ],
       "source": "sections/08-fixed-level-roadmap.tex",
-      "status": "Derived manuscript aggregation of the R6/R7 clauses and persistent orbit law; each clause retains its own boundary."
+      "status": "Derived manuscript aggregation of the R6/R7 clauses and persistent orbit law; each clause retains its own boundary.",
+      "uses": [
+        "thm:r6",
+        "thm:r7"
+      ]
     }
   },
   "schema_version": 1
