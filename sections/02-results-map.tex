@@ -10,9 +10,13 @@ of all nonzero GRS column multipliers.
 \centering
 \small
 \caption{The high-weight cosets in the classification range of
-Theorem~\ref{thm:main}: \(q\geq Q^*_{r,s}\), and \(p\) odd or \(p=2\)
-with \(r\geq8\).  Counts are projective syndrome directions;
-literal nonzero coset counts are larger by a factor of \(q-1\).}
+Theorem~\ref{thm:main}: \(q\geq Q^*_{r,s}\), or \(q\geq Q^{(2)}_{r,s}\) in
+characteristic two.  For \(p=2\), \(r\in\{6,7\}\), and \(q\) an odd power of
+two, the carrier \(\cM^{\max}_{r,2}\) joins the weight-\((r-1)\) column
+and contributes \(\varepsilon_{r,q}\) directions: \(q+1\) at \(r=6\) and
+\(1\) at \(r=7\); otherwise \(\varepsilon_{r,q}=0\).  Counts are projective
+syndrome directions; literal nonzero coset counts are larger by a factor of
+\(q-1\).}
 \label{tab:headline-shells}
 \setlength{\tabcolsep}{5pt}
 \begin{tabular}{p{0.12\textwidth}p{0.12\textwidth}p{0.25\textwidth}
@@ -21,10 +25,10 @@ literal nonzero coset counts are larger by a factor of \(q-1\).}
 Support & Radius & Weight \(r\) & Weight \(r-1\)\\
 \midrule
 \(s=0\) & \(r-1\) & none & tangents and conjugate secants;
-count \(q(q+1)^2/2\)\\
+count \(q(q+1)^2/2+\varepsilon_{r,q}\)\\
 \(s>0\) & \(r\) & omitted curve points; count \(s\) & tangents,
 conjugate secants, and interiors of split secants incident with \(A\);
-count \(q(q+1)^2/2+(q-1)s(2q+1-s)/2\)\\
+count \(q(q+1)^2/2+(q-1)s(2q+1-s)/2+\varepsilon_{r,q}\)\\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -43,14 +47,10 @@ r-1&r&\text{NMDS}\\
 Theorem~\ref{thm:family-aggregate-nmds} then counts the minimum supports in
 each NMDS family and determines its complete aggregate weight enumerator.
 
-In the two remaining binary cases the general conclusion is
-\[
- d_S(f)\geq r-1
- \quad\Longrightarrow\quad
- f\in\cP_r\cup\cM^{\max}_{r,2},\qquad r\in\{6,7\},
-\]
-and, for full support, Theorems~\ref{thm:r6} and~\ref{thm:r7} decide the
-arithmetic of that carrier over every prime power \(q\geq7\).  The fixed R5--R7 classifications
+In the two binary cases \(r\in\{6,7\}\),
+Proposition~\ref{prop:binary-carrier-support} decides the arithmetic of the
+carrier for every deleted set in the range of Theorem~\ref{thm:main}.  The
+fixed R5--R7 classifications
 sharpen the uniform theorem in small fields but are not inputs to it.
 
 \subsection{Why the classification closes}

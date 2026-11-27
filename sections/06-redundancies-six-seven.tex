@@ -267,7 +267,7 @@ existence and uniqueness of the contained binary component.
 
 \begin{proposition}[Binary nucleus arithmetic]\label{prop:r6-nucleus}%
 \coverage{absent}%
-The scheme $\cN_3(\F_q)$ is one projective-semilinear orbit of $q+1$
+The scheme $\cN_3(\F_q)$ is one $\PGL_2(q)$-orbit of $q+1$
 points.  It is split-free over $q=2^m$ exactly when $m$ is odd.
 \end{proposition}
 
@@ -276,15 +276,34 @@ For the representative $e_3$,
 \[
        W_{e_3}=\langle1,t,t^4\rangle.
 \]
-If \(C=0\), the member \(A+Bt+Ct^4\) has degree at most one and
-cannot have four distinct roots.  Assume \(C\ne0\).  The root
-differences of $A+Bt+Ct^4$ then lie in the kernel of
-$u\mapsto u^4+(B/C)u$.  Four distinct rational roots exist exactly
-when all roots of $u^3=B/C$ are rational, equivalently when
-$3\mid q-1$, which for $q=2^m$ means $m$ is even.  The stabilizer of
-$e_3$ is the Borel of order $q(q-1)$, so the orbit has $q+1$ points;
-its lower-unipotent transforms and endpoint are precisely
-$\cN_3(\F_q)$.
+If \(C=0\), the quartic \(A+Bt+Ct^4\) has a root of multiplicity at least
+three at infinity and is not squarefree.  Assume \(C\ne0\).  If \(t_0\) is a
+root, then \(A+B(t_0+u)+C(t_0+u)^4=Cu^4+Bu\), so the roots are
+\(t_0+u\) with \(u^4+(B/C)u=0\).  Four distinct rational roots therefore
+imply \(B\ne0\) and three distinct rational solutions of \(u^3=B/C\); their
+ratios are cube roots of unity, so \(3\mid q-1\), which for \(q=2^m\) means
+\(m\) is even.  Conversely, for even \(m\) the member \(t^4+t\) has the four
+distinct roots \(\F_4\subseteq\F_q\).  By equivariance
+(Lemma~\ref{lem:hankel}), the whole orbit of \(e_3\) is split-free exactly
+when \(m\) is odd.
+
+In characteristic two the substitutions \(x\mapsto x+ay\) and
+\(y\mapsto\lambda y\) fix \([e_3]\):
+\[
+ (x+ay)^{[2]}y^{[3]}=e_3+4a\,xy^{[4]}+10a^2y^{[5]}=e_3,
+ \qquad x^{[2]}(\lambda y)^{[3]}=\lambda^3e_3 .
+\]
+They generate the Borel subgroup of order \(q(q-1)\) in \(\PGL_2(q)\), the
+stabilizer of a point in its doubly transitive action on \(\PP^1(\F_q)\).
+That subgroup is therefore maximal, and \(x\leftrightarrow y\) sends \(e_3\)
+to \(e_2\), so it is the full stabilizer of \([e_3]\) and the orbit has
+\(q+1\) points.  The lower-unipotent transforms give
+\[
+ x^{[2]}(y+bx)^{[3]}=e_3+3b\,e_2+6b^2e_1+10b^3e_0=e_3+b\,e_2,
+ \qquad b\in\F_q,
+\]
+and together with \(e_2\) these are the \(q+1\) points of
+\(\PP\langle e_2,e_3\rangle(\F_q)=\cN_3(\F_q)\).
 \end{proof}
 
 \pagebreak[3]

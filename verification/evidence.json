@@ -1,4 +1,10 @@
 {
+  "certificate-binary-carrier": {
+    "role": "Binary r in {6,7} Lucas-carrier orbit, witness systems, and deleted-support weights over q=2^m, 3<=m<=7, including exact q=8 distances below the Seroussi--Roth range.",
+    "checksum_manifest": "supplement/EVIDENCE-MANIFEST.json",
+    "manifest_prefixes": ["evidence/binary-carrier/"],
+    "commands": ["(cd supplement/evidence/binary-carrier && uv run --no-project --with numpy==2.5.4 python binary_carrier_check.py --check binary-carrier-certificate.json)"]
+  },
   "certificate-r5": {
     "role": "Seven-field redundancy-five bridge and audited comparison rows.",
     "checksum_manifest": "supplement/EVIDENCE-MANIFEST.json",

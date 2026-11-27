@@ -635,6 +635,7 @@ fail to exist.
 \begin{proposition}[Persistent count and orbit law]
 \label{prop:persistent-count-orbits}%
 \coverage{absent}%
+\uses{lem:rank-two-strata}%
 Put \(n=r-1\) and
 \[
  T=\{z\in\F_{q^2}^{\times}:z^{q+1}=1\}.
@@ -650,10 +651,11 @@ classification is asserted here when \(p\mid n\).
 \end{proposition}
 
 \begin{proof}
-The tangent/conjugate-secant identification and count agree with the
-established full-support calculation
-\cite[Thms.~I.4--I.6]{ZWK2020}; we record the
-same rank-two geometry uniformly in \(r\), together with its elementary
+The split-free identification and the count are
+Lemma~\ref{lem:rank-two-strata}: curve points and rational-secant interiors
+have split squarefree members of \(W_f\) once \(q+1\geq r-2\), and the
+tangent and conjugate-secant points have none.  For full support this agrees
+with \cite[Thms.~I.4--I.6]{ZWK2020}.  We record the count and the elementary
 stabilizer action.
 For a fixed irreducible quadratic, the rank-two syndrome fiber has all
 \(q+1\) projective points.  For a fixed square, the rank-one endpoint is
@@ -718,7 +720,8 @@ seven.
 The carrier theorem is fiberwise and reduced.  It makes no assertion about
 nilpotent structure in a chosen integral incidence model.  The two binary
 carriers \(\cM^{\max}_{6,2}\) and \(\cM^{\max}_{7,2}\) are decided, for full
-support, by the fixed-level classifications of Appendix~\ref{sec:r67}: above
+support, by the fixed-level classifications of Appendix~\ref{sec:r67}, and
+on deleted supports by Proposition~\ref{prop:binary-carrier-support}: above
 the threshold
 their split-free points are the nucleus orbit at redundancy six and the
 central nucleus point at redundancy seven, in both cases exactly when
@@ -728,7 +731,9 @@ split-free point above the threshold, although it is a genuine component of
 the recursively contained carrier.  Below the threshold the carrier
 arithmetic is open in general; the supplement records finite closures of
 the redundancy-eleven carriers over \(\F_{16}\), \(\F_{27}\), \(\F_{32}\),
-and \(\F_{49}\) as companion evidence, not as claims of this paper.
+and \(\F_{49}\) (its R11 binary-quotient, \(\F_{27}\)-sweep, and
+characteristic-seven certificates) as companion evidence, not as claims of
+this paper.
 
 \begin{proposition}[Covering radii at higher levels]\label{prop:upper-radius}%
 \coverage{fragment}%

@@ -99,6 +99,7 @@ described as an independent derivation.
 | Certificate R7 | \(q=7,8,9,11\) census and the finite coherent-polar bridge below 37 | primary quotient enumeration, representative/orbit replay, independent-arithmetic reconstruction, and an independent direct-locus enumeration of the complete split-free sets and orbit partitions |
 | Certificate R7 direct locus | fourteen-field candidate-domain exhaustion | direct-locus reconstruction with declared shared engine/R5/R6 inputs; checker is not a second field implementation |
 | Certificate SC | integral factorization and bridge identities in every characteristic; saturation over \(\mathbf Z[1/6]\); fibres \(2,3\) | dependency-free identity/factorization replay plus Singular primary decomposition |
+| Certificate BC | q=8,16,32,64,128 and r in {6,7}; every carrier point, with the deleted sets listed in the certificate | same-file deterministic regeneration and byte comparison; brute-force subset replay of the witness families at q=8,16,32 |
 | Certificate R8 | threshold, modular supports, and witness data | generator plus separately written replay |
 | Certificate R9 | residual-quadratic and characteristic-seven bridge data | generator, independent residual replay, and exact q=49 Rust record |
 | Certificate R10 | threshold and persistent orbit arithmetic | generator plus independent cyclic-orbit replay |
@@ -112,7 +113,9 @@ described as an independent derivation.
 Run these from the paper directory.  Each subshell changes only to the
 paper-local directory containing the named certificate.  The top-level
 `--replay` option runs the complete Python replay list; the two Singular commands are
-separate checks in the same evidence bundle.
+separate checks in the same evidence bundle.  The Certificate BC command needs
+NumPy 2.5.4, so it runs through `uv` and is not part of the `--replay` list;
+it takes about twelve seconds and prints `CHECK OK` with the certificate hash.
 
 ```text
 (cd supplement/evidence/r5 && python3 2026-07-22-redundancy-five-deep-hole-replay.py --json 2026-07-22-prs-deep-hole-census.json)
@@ -135,6 +138,7 @@ separate checks in the same evidence bundle.
 (cd supplement/evidence/lucas-m9 && python3 2026-08-02-higher-lucas-modular-carriers.py 16 --check 2026-08-02-higher-lucas-modular-carriers-q16.json)
 (cd supplement/evidence/lucas-m9 && python3 2026-08-02-higher-lucas-modular-carriers.py 32 --check 2026-08-02-higher-lucas-modular-carriers-q32.json)
 (cd supplement/evidence/lucas-m9 && python3 2026-08-02-higher-lucas-modular-carriers-replay.py)
+(cd supplement/evidence/binary-carrier && uv run --no-project --with numpy==2.5.4 python binary_carrier_check.py --check binary-carrier-certificate.json)
 (cd supplement/evidence/stable-components && python3 2026-07-24-r10-integral-bad-scheme-sc11.py --check)
 (cd supplement/evidence/stable-components && python3 2026-07-24-stable-component-fano-elimination.py --check)
 (cd supplement/evidence/stable-components && Singular -q 2026-07-24-r10-integral-bad-scheme-sc11.sing)

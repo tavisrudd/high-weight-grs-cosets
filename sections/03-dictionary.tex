@@ -16,7 +16,12 @@ basis \(X,Y\), our perfect divided-power/symmetric-power pairing is
        =\sum_{i=0}^n a_i b_i .
 \]
 Thus the pairing is coefficient extraction, with no binomial factors
-in any characteristic.  Define
+in any characteristic.  We identify a point \([u:v]\in\PP^1\) with the
+linear form \(\lambda=vX-uY\in E^\vee\) vanishing there, and put
+\(\nu(\lambda)=(ux+vy)^{[r-1]}\).  Thus \(\nu(t)=\nu(tX-Y)\),
+\(\nu(\infty)=\nu(X)=e_{r-1}\), and
+\(\langle\nu(\lambda),g\rangle=g(u,v)\) for every
+\(g\in\Sym^{r-1}E^\vee\).  Define
 \[
  H_f=
  \begin{pmatrix}
@@ -136,11 +141,88 @@ For \(f=(a_0:\cdots:a_{r-1})\), its matrix is
 \]
 Define
 \(\cP_r=\{[f]\in\PP(\Gamma^{r-1}E):
-\operatorname{rank}C_f^{(2)}\leq2\}\).
-This is the second secant variety, with its determinantal scheme structure.
-Its rank-two points split into tangent, rational-secant, and
-conjugate-secant types; only the first and third are split-free on full
-support.
+\operatorname{rank}C_f^{(2)}\leq2\}\), with its determinantal scheme
+structure.  For a nonzero quadratic form \(Q\in\Sym^2E^\vee\), put
+\[
+ \ell_Q=\bigl(Q\Sym^{r-3}E^\vee\bigr)^{\perp}\subset\Gamma^{r-1}E .
+\]
+The tangent line at \(\nu(t)\) is spanned by \(\nu(t)\) and
+\(\nu'(t)=\sum_i it^{i-1}e_i\), the first-order osculating span of
+Lemma~\ref{lem:hankel}; at \(\infty\) it is \(\PP\langle e_{r-2},e_{r-1}\rangle\).
+
+\begin{lemma}[Rank-two strata]
+\label{lem:rank-two-strata}%
+\coverage{absent}%
+\uses{lem:hankel}%
+Let \(r\geq5\) and work over a field \(K\).
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item \([f]\in\cP_r\) if and only if \(f\in\ell_Q\) for a nonzero
+      \(Q\in\Sym^2E^\vee\) defined over \(K\).  Each \(\PP(\ell_Q)\) is a
+      line: the secant line through \(\nu(\lambda_1)\) and
+      \(\nu(\lambda_2)\) if \(Q=\lambda_1\lambda_2\) with
+      \([\lambda_1]\ne[\lambda_2]\), and the tangent line at
+      \(\nu(\lambda)\) if \(Q=\lambda^2\).
+\item If \(f\in\ell_Q\) is not a curve point, then \(Q\) is unique up to
+      scalar, \(C_f^{(2)}\) and \(H_f\) have rank two, and
+      \(W_f=Q\Sym^{r-4}E^\vee\).
+\end{enumerate}
+Consequently, in every characteristic, \(\cP_r(\overline K)\) is the union
+of the secant and tangent lines of the normal rational curve, that is, its
+second secant variety.  Over \(\F_q\), \(\cP_r(\F_q)\) is the disjoint union
+of four strata: the \(q+1\) curve points; the interior points of rational
+secants (\(Q\) split); the \(q(q+1)\) off-curve rational points of tangent
+lines (\(Q\) a rational square); and the \(q(q^2-1)/2\) rational points of
+conjugate secants, the secant lines through \(\nu(\lambda)\) and
+\(\nu(\lambda^{q})\) with \([\lambda]\in\PP^1(\F_{q^2})\setminus\PP^1(\F_q)\)
+(\(Q\) irreducible).  At a tangent or conjugate-secant point, no member of
+\(W_f\) is a squarefree product of rational linear forms.
+\end{lemma}
+
+\begin{proof}
+Put \(n=r-1\).  A vector \((c_0,c_1,c_2)\) lies in the left kernel of
+\(C_f^{(2)}\) exactly when \(\sum_ic_ia_{i+j}=0\) for
+\(0\leq j\leq n-2\).  With \(Q=c_0X^2+c_1XY+c_2Y^2\), the left side is
+\(\langle f,QX^{n-2-j}Y^j\rangle\).  Hence the rank is at most two exactly
+when \(f\in\ell_Q\) for some nonzero \(Q\), and \(Q\) may be taken over
+\(K\) because the left kernel is.  Multiplication by \(Q\) is injective, so
+\(\dim\ell_Q=(n+1)-(n-1)=2\).  Since
+\(\langle\nu(\mu),QR\rangle=Q(\mu)R(\mu)\), the curve points in
+\(\PP(\ell_Q)\) are those at the roots of \(Q\).  If
+\(Q=\lambda_1\lambda_2\), both \(\nu(\lambda_i)\) lie in \(\ell_Q\) and are
+independent.  If \(Q=(tX-Y)^2\), every \(g\in Q\Sym^{n-2}E^\vee\) has a
+double root at \(t\), so \(g(1,t)\) and its derivative vanish there; these
+are the pairings of \(g\) with \(\nu(t)\) and \(\nu'(t)\), which are
+independent because their \(e_0\)- and \(e_1\)-coordinates are \((1,t)\) and
+\((0,1)\).  The case \(Q=X^2\) is the same after \(x\leftrightarrow y\).
+This proves~(a).
+
+For~(b), let \(Q'\) be a second form, not proportional to \(Q\), with
+\(f\in\ell_Q\cap\ell_{Q'}=(Q\Sym^{n-2}E^\vee+Q'\Sym^{n-2}E^\vee)^\perp\).  If
+\(Q\) and \(Q'\) are coprime, their Sylvester resultant is nonzero, so they
+generate every binary form of degree at least three; as \(n\geq4\), the sum
+is \(\Sym^nE^\vee\) and \(f=0\).  Otherwise \(Q=\lambda M\) and
+\(Q'=\lambda M'\) with \(M,M'\) independent linear forms, the sum is
+\(\lambda\Sym^{n-1}E^\vee\), and its one-dimensional annihilator is spanned
+by \(\nu(\lambda)\), so \(f\) is a curve point.  Hence \(Q\) is unique and
+the left kernel of \(C_f^{(2)}\) is a line, so the rank is two.  The same
+argument one degree lower shows that \(H_f\) has rank at most one exactly
+when \(f\) is a curve point: its left kernel vectors \((c_0,c_1)\) are the
+linear forms \(\lambda=c_0X+c_1Y\) with \(f\perp\lambda\Sym^{n-1}E^\vee\).
+Thus \(\operatorname{rank}H_f=2\) and \(\dim W_f=n-2\).  Finally,
+\(W_f=\{g\in\Sym^{n-1}E^\vee:\langle f,gX\rangle=\langle f,gY\rangle=0\}\),
+which contains \(Q\Sym^{n-3}E^\vee\), of dimension \(n-2\).
+
+Over \(\overline K\) every \(Q\) factors, and every tangent line is a limit of
+secant lines, so the closed set \(\cP_r(\overline K)\) is the second secant
+variety.  Over \(\F_q\), take \(Q\) rational.  A split \(Q\) gives the two
+rational endpoints and \(q-1\) interior points.  One of the \(q+1\) rational
+squares gives \(q\) off-curve points.  One of the \(q(q-1)/2\) irreducible
+\(Q=\lambda\lambda^{q}\) gives a line with no rational curve point and all
+of its \(q+1\) rational points.  By~(b), \(Q\) is determined by a non-curve
+point, so the strata are disjoint and the counts are as stated.  At a tangent
+or conjugate-secant point every member of \(W_f\) is divisible by a square or
+by an irreducible quadratic.
+\end{proof}
 
 \begin{lemma}[Base-point freeness off the persistent carrier]
 \label{lem:basepointfree-off-persistent}%

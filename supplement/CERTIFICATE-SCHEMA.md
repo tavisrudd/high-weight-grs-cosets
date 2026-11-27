@@ -16,6 +16,7 @@ and replay.
 | Certificate R7 | redundancy-seven split-free finite bridge | redundancy-seven calibration and replay |
 | Certificate R7 direct locus | fourteen-field direct-locus completeness reconstruction | compact candidate/orbit certificate and checker |
 | Certificate SC | stable-component identities, saturation, and vertical fibres | stable-component bundle |
+| Certificate BC | binary-carrier deleted-support cross-check (Proposition `prop:binary-carrier-support`) | binary-carrier checker, certificate, and checksum list |
 | Certificate R8 | redundancy-eight thresholds, nuclei, and witnesses | R8 generator and replay |
 | Certificate R9 | residual-quadratic and characteristic-seven bridge | R9 generator, replay, and q=49 record |
 | Certificate R10 | redundancy-ten threshold and orbit arithmetic | R10 generator and replay |

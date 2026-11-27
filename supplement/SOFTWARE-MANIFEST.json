@@ -91,9 +91,9 @@
       "sha256": "b9dc17c41bc3b86fdda1ae35679f4d0e704fc05ca1cceb7a05e219fb53e10410"
     },
     {
-      "bytes": 86,
+      "bytes": 87,
       "path": "software/projective-reed-solomon/rust-toolchain.toml",
-      "sha256": "e1633ee4dccddc1fd314c184e83109e96a8366e1fbc8f8e51e505f8aa879a929"
+      "sha256": "d4580150cd6aec323fffc3d1b193cbbf262855081a3e1fb330c18b7ba8a98dff"
     },
     {
       "bytes": 16898,

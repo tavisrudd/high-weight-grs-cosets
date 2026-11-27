@@ -80,22 +80,5 @@
         "matched": "At redundancy seven and q=8, PRS(q-6) is PRS(2) of length nine."
       }
     ]
-  },
-  "zwk-full-support-rank-two": {
-    "citation": "ZWK2020",
-    "pinpoint": "Theorems I.4--I.6 and Section III",
-    "used": "Full-support tangent and conjugate-secant syndrome weights in the applicable projective Reed--Solomon range.",
-    "conventions": [
-      {
-        "aspect": "normalization",
-        "requirement": "The support and coordinate conventions agree with the full projective support and the degree-(r-1) normal rational curve.",
-        "matched": "The manuscript uses the same full projective support after monomial normalization and its divided-power parity-check columns parametrize that normal rational curve."
-      },
-      {
-        "aspect": "hypothesis",
-        "requirement": "2 <= k <= q-3, i.e. 4 <= r <= q-1, and covering radius q-k; the proofs use no characteristic hypothesis, and the only role of p is the orbit split p | k versus p does not divide k.",
-        "matched": "The classification range has r >= 6 and q >= Q*_{r,s} > r+1; the orbit split is recorded separately in the persistent-count proposition and does not enter the weight or count."
-      }
-    ]
   }
 }

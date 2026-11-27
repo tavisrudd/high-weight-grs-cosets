@@ -48,8 +48,8 @@ undo the completed Version 1 publication record.
 | Source archive SHA-256 | computed from the immutable export archive |
 | Source archive bytes | computed from the immutable export archive |
 | PDF artifact | `high-weight-grs-cosets.pdf` |
-| Local built PDF SHA-256 | `3697c81417509d172967b47964439e2bb055dc0bc864a0194e226174fedb3c97` |
-| Local built PDF bytes | `341421` |
+| Local built PDF SHA-256 | `6ad79a32f4c943a8c6de122f509f722e4da4f0700e4cca8b90fb88a59e17aa45` |
+| Local built PDF bytes | `363083` |
 | PDF SHA-256 | computed from the immutable export build |
 | PDF bytes | computed from the immutable export build |
 | Toolchain lock | `supplement/toolchain/`; five pinned files with hashes below |
@@ -65,13 +65,13 @@ record SHA-256 plus exact byte count.
 
 | Manifest object | SHA-256 | Bytes |
 |---|---|---:|
-| `EVIDENCE-MANIFEST.json` | `3ec8ea2fdd8c9cdae35d3755a76f46b4d3bbe99054f540cea84bd53e79607ed7` | 28314 |
-| `EVIDENCE-ROWS.md` | `f10efd1f2ce99938a93f5506b9533314a8d56dfefad5cbe52cd799fff02431e8` | 18939 |
-| `package_evidence_bundle.py` | `a63ec1899ee81dd2b0ab5bad1e1ff82a29231032178f1f66bbdc8158e5c710c2` | 18102 |
-| `verify.py` | `90d77a001600fb06899243345f2ad25973d01859c1382e316dae4ce5f7444c09` | 16520 |
+| `EVIDENCE-MANIFEST.json` | `0ca463a32cd5ef354c94d04da69d47def92b306ddb79fa99b1ec24cf2fa73299` | 29165 |
+| `EVIDENCE-ROWS.md` | `8a3ca3f6dccc52e33424250e3d5b0a4412ccb3e9ed0e826c4a84d0dd9b4a3480` | 19484 |
+| `package_evidence_bundle.py` | `7e8ce6ddc49bf9830d1eff6e1427d7f300fb6d0822c9f8e98a829b1d0a555a8d` | 18464 |
+| `verify.py` | `3aa8b3ae0baf178e4cad97a9fea3138c849d6601bdbaf2d2048ef91120f64110` | 16520 |
 | `build_r6_paper_table.py` | `b46a30752ea17d85093e6181d50ca8dbd6f12386416aedc3e8509406a2060f98` | 3878 |
 | `package_software.py` | `f01c53a315c95ecafc96b4fb2402616cbb67322fd0ecd3adb512b16b60f7b8ef` | 2057 |
-| `SOFTWARE-MANIFEST.json` | `48f879f564a497916d79e6e9836da1fb585d6712ce69a7b528c866406bfe335b` | 4583 |
+| `SOFTWARE-MANIFEST.json` | `2b97a9679ef2a2443596a69aa16c6f6112b46c544d05413ee128b4eb05f1685c` | 4583 |
 
 Verify the complete local bundle from the paper directory:
 

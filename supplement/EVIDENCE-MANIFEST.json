@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+      "bytes": 188,
+      "path": "evidence/binary-carrier/SHA256SUMS",
+      "public_label": "Certificate BC",
+      "replay_class": "compare",
+      "role": "checksum",
+      "sha256": "3c621c2994951d078550fb60e72d9cd03b1539744b7304dc2faa7ecf4ab87f9c"
+    },
+    {
+      "bytes": 7498,
+      "path": "evidence/binary-carrier/binary-carrier-certificate.json",
+      "public_label": "Certificate BC",
+      "replay_class": "compare",
+      "role": "certificate",
+      "sha256": "faf0aa24535c90213b40125784180fd370f97c4258cb63aa2bd50f9fe65be6d7"
+    },
+    {
+      "bytes": 19555,
+      "path": "evidence/binary-carrier/binary_carrier_check.py",
+      "public_label": "Certificate BC",
+      "replay_class": "rederive",
+      "role": "generator-checker",
+      "sha256": "22024d07ad664a3dd1c3af9874f3280cbcc77d6221282d1b6ee34a5d082758a5"
+    },
+    {
       "bytes": 17645,
       "path": "evidence/lucas-m9/2026-07-23-degree-nine-lucas-carrier-pgl2-strata.py",
       "public_label": "Certificate Lucas M9",
@@ -601,12 +625,12 @@
       "sha256": "232849ccd9b502308075d1d50c396dc2c34a51d2858dcbdfc39172055f3b3606"
     },
     {
-      "bytes": 12345,
+      "bytes": 12510,
       "path": "CERTIFICATE-SCHEMA.md",
       "public_label": "Supplement",
       "replay_class": "compare",
       "role": "Certificate schema",
-      "sha256": "172a42ec4e530bc4e8f63bc7eb447017e2c55d7c64742c01238005823885cb81"
+      "sha256": "e34d656b6ca7bd67d2c9a58ef2eb3dfe08c1b658a31699411170d6c6ce5343a5"
     },
     {
       "bytes": 545936,
@@ -633,20 +657,20 @@
       "sha256": "b315418d7323eb9979aa60b12bbe4e72116fc751d9b2caa42e487c568cdd4231"
     },
     {
-      "bytes": 17488,
+      "bytes": 18151,
       "path": "LEAN-STATEMENTS.md",
       "public_label": "Supplement",
       "replay_class": "compare",
       "role": "Lean statement-adequacy source",
-      "sha256": "0bdc151fe367504266237becfa300aed02f21227fe484f08e1e2b1bd2e2b2ddd"
+      "sha256": "93b5cbd20561b9d709cba03c26f09982f375b2f7b777615f63cbf57ae95ef50a"
     },
     {
-      "bytes": 12979,
+      "bytes": 13569,
       "path": "REPRODUCING.md",
       "public_label": "Supplement",
       "replay_class": "compare",
       "role": "Reproduction guide",
-      "sha256": "1d89e2ade056a74cdc587c80c30c0bfb605c276faf653c4e90d9640fa64b0d0e"
+      "sha256": "8203d67bf3cb8e1372bf05509a11501448d072307eccea93ec953e472964a0f7"
     },
     {
       "bytes": 4583,
@@ -654,7 +678,7 @@
       "public_label": "Supplement",
       "replay_class": "compare",
       "role": "Companion-software manifest",
-      "sha256": "48f879f564a497916d79e6e9836da1fb585d6712ce69a7b528c866406bfe335b"
+      "sha256": "2b97a9679ef2a2443596a69aa16c6f6112b46c544d05413ee128b4eb05f1685c"
     },
     {
       "bytes": 12038,
@@ -681,12 +705,12 @@
       "sha256": "04ca5952db5f167a38dffe9b70d5e083dd024eab7c8b69f81763d50e099766c7"
     },
     {
-      "bytes": 18102,
+      "bytes": 18464,
       "path": "package_evidence_bundle.py",
       "public_label": "Supplement",
       "replay_class": "compare",
       "role": "Bundle verifier",
-      "sha256": "a63ec1899ee81dd2b0ab5bad1e1ff82a29231032178f1f66bbdc8158e5c710c2"
+      "sha256": "7e8ce6ddc49bf9830d1eff6e1427d7f300fb6d0822c9f8e98a829b1d0a555a8d"
     },
     {
       "bytes": 2057,
@@ -702,7 +726,7 @@
       "public_label": "Supplement",
       "replay_class": "compare",
       "role": "Top-level verifier",
-      "sha256": "90d77a001600fb06899243345f2ad25973d01859c1382e316dae4ce5f7444c09"
+      "sha256": "3aa8b3ae0baf178e4cad97a9fea3138c849d6601bdbaf2d2048ef91120f64110"
     },
     {
       "bytes": 17225,

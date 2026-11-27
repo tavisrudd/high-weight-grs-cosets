@@ -107,6 +107,15 @@ BUNDLES = (
         ),
     ),
     (
+        "Certificate BC",
+        "binary-carrier",
+        (
+            ("generator-checker", "binary_carrier_check.py", "binary_carrier_check.py", "rederive"),
+            ("certificate", "binary-carrier-certificate.json", "binary-carrier-certificate.json", "compare"),
+            ("checksum", "SHA256SUMS", "SHA256SUMS", "compare"),
+        ),
+    ),
+    (
         "Certificate Lucas M9",
         "lucas-m9",
         (

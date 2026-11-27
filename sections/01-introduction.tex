@@ -26,8 +26,8 @@ row \(r-2\) determine this maximal Lucas carrier.
 \begin{theorem}[High-weight cosets]
 \label{thm:main}%
 \coverage{absent}%
-\uses{thm:simultaneous-marker-escape,prop:trapped-row-space}%
-\imports{duer,seroussi-roth,zwk-full-support-rank-two}%
+\uses{thm:simultaneous-marker-escape,prop:trapped-row-space,prop:binary-carrier-support,lem:rank-two-strata}%
+\imports{duer,seroussi-roth}%
 \proves{main-fixed-level-classification-package}%
 Let \(r\geq6\), let \(A\subseteq\PP^1(\F_q)\) have size \(s\), let
 \(p=\operatorname{char}\F_q\), and assume \(r\leq q+1-s\).  Put
@@ -56,38 +56,49 @@ If \(q\geq Q^*_{r,s}\), then
  \autoeqtag{eq:main-carrier-containment}
 \]
 In characteristic two the same conclusion holds with
-\(6(r+s)-22+\lfloor2\sqrt{6(r+s)-24}\rfloor\) in place of
-\(Q^*_{r,s}\).
+\[
+ Q^{(2)}_{r,s}=6(r+s)-22+
+ \left\lfloor2\sqrt{6(r+s)-24}\right\rfloor
+\]
+in place of \(Q^*_{r,s}\).
 
-Assume in addition that \(p\) is odd, or that \(p=2\) and \(r\geq8\), so
-that \(\cE_{r,p}=\cP_r\).  If \(s=0\), the covering radius is
+Assume \(q\geq Q^*_{r,s}\), or \(p=2\) and \(q\geq Q^{(2)}_{r,s}\).  If
+\(s=0\), the covering radius is
 \(r-1\), and the cosets of weight \(r-1\) are exactly the tangent and
-conjugate-secant directions.  If \(s>0\), the covering radius is \(r\): the
+conjugate-secant directions, together with the points of
+\(\cM^{\max}_{r,2}\) when \(p=2\), \(r\in\{6,7\}\), and \(q=2^m\) with \(m\)
+odd.  If \(s>0\), the covering radius is \(r\): the
 weight-\(r\) directions are the omitted curve points, and the weight-\(r-1\)
-directions are exactly the tangent points, conjugate-secant points, and
-interior points of rational secants incident with \(A\).  Their projective
+directions are exactly the tangent points, conjugate-secant points,
+interior points of rational secants incident with \(A\), and, in the same
+binary case, the points of \(\cM^{\max}_{r,2}\).  Their projective
 counts are
 \[
  N_r=s,\qquad
  N_{r-1}=\frac{q(q+1)^2}{2}
-       +\frac{(q-1)s(2q+1-s)}2.
+       +\frac{(q-1)s(2q+1-s)}2+\varepsilon_{r,q},
 \]
+where \(\varepsilon_{6,q}=q+1\) and \(\varepsilon_{7,q}=1\) when \(q=2^m\)
+with \(m\) odd, and \(\varepsilon_{r,q}=0\) otherwise.
 The corresponding numbers of nonzero cosets are \((q-1)N_r\) and
 \((q-1)N_{r-1}\).
 \end{theorem}
 
 Geometrically, \(\cP_r\) is the second secant variety of
-\(\NRC_{r-1}\).  Its \(\F_q\)-points comprise the curve itself and the
-rational-secant, tangent, and conjugate-secant strata.
+\(\NRC_{r-1}\) in every characteristic.  Its \(\F_q\)-points comprise the
+curve itself and the rational-secant, tangent, and conjugate-secant strata
+(Lemma~\ref{lem:rank-two-strata}).
 
 Here \(Q^*_{r,s}=6(r+s)+O(\sqrt{r+s})\).  The classification has no
-characteristic hypothesis beyond the two binary cases \(r\in\{6,7\}\).
-For full support, Theorems~\ref{thm:r6} and~\ref{thm:r7} settle those over
-every prime power \(q\geq7\): the carrier contributes one nucleus orbit,
-respectively one central nucleus point, exactly when \(q=2^m\) with \(m\)
-odd; the exclusion is therefore a phenomenon, not a limitation of the
-method.  For \(s>0\) in those two cases, \eqref{eq:main-carrier-containment}
-still holds and only the arithmetic of the carrier is left open.  The Lucas carrier \(\cM^{\max}_{r,p}\) is nonempty for many other
+characteristic hypothesis.  In the two binary cases \(r\in\{6,7\}\) the
+carrier contributes one nucleus orbit, respectively one central nucleus
+point, to the weight-\((r-1)\) shell exactly when \(q=2^m\) with \(m\) odd,
+for every deleted set in the range of Theorem~\ref{thm:main}
+(Proposition~\ref{prop:binary-carrier-support}).  Below that range the
+carrier can have weight \(r\), as it does over \(\F_8\).  For full support,
+Theorems~\ref{thm:r6} and~\ref{thm:r7} settle the carrier over every prime
+power \(q\geq7\).  The carrier is therefore an arithmetic phenomenon
+of the binary fields, not a limitation of the method.  The Lucas carrier \(\cM^{\max}_{r,p}\) is nonempty for many other
 pairs \((r,p)\) and is a genuine component of the recursively contained
 carrier of Theorem~\ref{prop:recursive-component-selection}, but a
 branchwise reading of that theorem shows that it traps no syndrome above
@@ -120,7 +131,8 @@ arbitrary redundancy, every projective syndrome direction of such a code
 with coset weight at least \(r-1\) after finitely many prescribed points are
 deleted.  In the range of Theorem~\ref{thm:main}, these are exactly the
 omitted curve points in weight \(r\), and the tangent, conjugate-secant, and
-deleted-point-incident split-secant directions in weight \(r-1\).
+deleted-point-incident split-secant directions in weight \(r-1\), together
+with the binary carrier at \(r\in\{6,7\}\) when \(q\) is an odd power of two.
 
 The qualification is essential.  The covering-radius, syndrome, and
 MDS-extension dictionaries are classical

@@ -26,10 +26,10 @@ explicit bound
 q ≥ 6(r+s) − 16 + floor(2 sqrt(6(r+s) − 18)).
 ```
 
-The complete shell classification holds in odd characteristic and in
-characteristic two for `r ≥ 8`. At binary redundancies six and seven it is
-complete for full support; for deleted support the paper proves containment
-in an explicit linear carrier.
+The complete shell classification holds in every characteristic. At binary
+redundancies six and seven an explicit Lucas carrier joins the weight-`r−1`
+shell exactly when `q` is an odd power of two, for every deleted set in the
+classification range (over `F_8`, below that range, it can have weight `r`).
 
 The support may therefore be the full projective line or may have any
 prescribed finite set of points deleted; the answer depends on the size of the
@@ -49,10 +49,13 @@ The numbers of projective directions are
 
 ```text
 N_r     = s,
-N_{r−1} = q(q+1)²/2 + (q−1)s(2q+1−s)/2.
+N_{r−1} = q(q+1)²/2 + (q−1)s(2q+1−s)/2 + ε_{r,q},
 ```
 
-For full support, the second formula reduces to `q(q+1)²/2`. Literal nonzero
+where `ε_{6,q} = q+1` and `ε_{7,q} = 1` when `q` is an odd power of two (the
+binary Lucas carrier joins the weight-`r−1` shell), and `ε_{r,q} = 0`
+otherwise. For full support, the second formula reduces to
+`q(q+1)²/2 + ε_{r,q}`. Literal nonzero
 coset counts are obtained by multiplying by `q−1`.
 
 Appending `f` as a parity-check column gives
@@ -65,7 +68,7 @@ Consequently, the weight-`r` shell gives exactly the MDS one-column
 extensions, the weight-`r−1` shell gives exactly the NMDS extensions, and all
 other columns have Singleton defect at least two. Exact family-wise
 minimum-support counts determine the complete aggregate weight enumerator of
-each NMDS family.
+the tangent, conjugate-secant, and incident-split-secant NMDS families.
 
 ## Why the classification closes
 
@@ -195,9 +198,9 @@ examples and exact trust semantics.
 
 ## Scope
 
-The complete shell classification assumes odd characteristic, or
-characteristic two with `r ≥ 8`. At binary `r ∈ {6,7}` the full-support case
-is complete, while point-deleted carrier arithmetic remains open. Below the
+The complete shell classification holds in every characteristic. The
+aggregate NMDS enumerator of the odd-binary `r ∈ {6,7}` carrier family is not
+computed. Below the
 field threshold, arithmetic on later Lucas carriers is open outside the
 finite companion calculations. The paper does not claim an optimal field
 threshold, equality of individual NMDS extension enumerators, nilpotent

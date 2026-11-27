@@ -1,0 +1,267 @@
+{
+ "cases": [
+  {
+   "bruteforce_replay_points": 2,
+   "carrier_meets_NRC": false,
+   "carrier_min_second_catalecticant_rank": 3,
+   "carrier_size": 9,
+   "dim_W_e3": 3,
+   "m": 3,
+   "orbit_e3_equals_carrier": true,
+   "orbit_e3_size": 9,
+   "q": 8,
+   "q8_exact_dS_distribution": {
+    "s=0,SR=True,d=5": 9,
+    "s=1,SR=False,d=5": 72,
+    "s=1,SR=False,d=6": 9,
+    "s=2,SR=False,d=5": 252,
+    "s=2,SR=False,d=6": 72,
+    "s=3,SR=False,d=5": 504,
+    "s=3,SR=False,d=6": 252
+   },
+   "q8_r6_weight_r_carrier_points_are_f_a_for_a_in_A": true,
+   "r": 6,
+   "s_thr": -1,
+   "split_free_full_support_all_carrier_points": true,
+   "witness_count_per_carrier_point": [
+    0
+   ],
+   "witness_family_sha256_e3": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "bruteforce_replay_points": 1,
+   "carrier_meets_NRC": false,
+   "carrier_min_second_catalecticant_rank": 3,
+   "carrier_size": 1,
+   "dim_W_e3": 4,
+   "m": 3,
+   "orbit_e3_equals_carrier": true,
+   "orbit_e3_size": 1,
+   "q": 8,
+   "q8_exact_dS_distribution": {
+    "s=0,SR=False,d=7": 1,
+    "s=1,SR=False,d=7": 9,
+    "s=2,SR=False,d=7": 36
+   },
+   "r": 7,
+   "s_thr": -1,
+   "split_free_full_support_all_carrier_points": true,
+   "witness_count_per_carrier_point": [
+    0
+   ],
+   "witness_family_sha256_e3": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "audit_coset_witnesses_present_e3": 4,
+   "bruteforce_replay_points": 2,
+   "carrier_meets_NRC": false,
+   "carrier_min_second_catalecticant_rank": 3,
+   "carrier_size": 17,
+   "dim_W_e3": 3,
+   "e3_witnesses_are_exactly_affine_F4_lines": true,
+   "exact_hitting_number_tau": [
+    7
+   ],
+   "m": 4,
+   "min_greedy_disjoint_witness_packing": 4,
+   "orbit_e3_equals_carrier": true,
+   "orbit_e3_size": 17,
+   "pigeonhole_guarantee_s_less_than": 4,
+   "q": 16,
+   "q16_r6_witness_avoidance_distribution": {
+    "s=0,dS<=r-2:True": 17,
+    "s=1,dS<=r-2:True": 289,
+    "s=2,dS<=r-2:True": 2312,
+    "s=3,dS<=r-2:True": 11560,
+    "s=4,dS<=r-2:True": 40460,
+    "s=5,dS<=r-2:True": 105196,
+    "s=6,dS<=r-2:True": 210392
+   },
+   "r": 6,
+   "s_thr": -1,
+   "split_free_full_support_all_carrier_points": false,
+   "witness_count_per_carrier_point": [
+    20
+   ],
+   "witness_family_sha256_e3": "d2f247ce3a7704358fbbbe920cae5677a348046145e6e2b2f26bedb41488c288"
+  },
+  {
+   "audit_coset_witnesses_present_e3": 4,
+   "bruteforce_replay_points": 1,
+   "carrier_meets_NRC": false,
+   "carrier_min_second_catalecticant_rank": 3,
+   "carrier_size": 1,
+   "dim_W_e3": 4,
+   "exact_hitting_number_tau": [
+    8
+   ],
+   "m": 4,
+   "min_greedy_disjoint_witness_packing": 3,
+   "orbit_e3_equals_carrier": true,
+   "orbit_e3_size": 1,
+   "pigeonhole_guarantee_s_less_than": 4,
+   "q": 16,
+   "r": 7,
+   "s_thr": -1,
+   "split_free_full_support_all_carrier_points": false,
+   "witness_count_per_carrier_point": [
+    68
+   ],
+   "witness_family_sha256_e3": "d575451fe81d0f2c1959d124e573f0d5283225951788e47bb87dbde5473c71ee"
+  },
+  {
+   "bruteforce_replay_points": 2,
+   "carrier_meets_NRC": false,
+   "carrier_min_second_catalecticant_rank": 3,
+   "carrier_size": 33,
+   "dim_W_e3": 3,
+   "m": 5,
+   "odd_m_A_families": "q=32: all A with s<=2; plus canonical A={inf,0..s-2} and {1..s} at s in {s_thr, s_thr+1}",
+   "odd_m_rminus1_witness_checks": 18678,
+   "orbit_e3_equals_carrier": true,
+   "orbit_e3_size": 33,
+   "q": 32,
+   "r": 6,
+   "s_thr": 1,
+   "split_free_full_support_all_carrier_points": true,
+   "witness_count_per_carrier_point": [
+    0
+   ],
+   "witness_family_sha256_e3": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "carrier_meets_NRC": false,
+   "carrier_min_second_catalecticant_rank": 3,
+   "carrier_size": 1,
+   "dim_W_e3": 4,
+   "m": 5,
+   "odd_m_A_families": "q=32: all A with s<=2; plus canonical A={inf,0..s-2} and {1..s} at s in {s_thr, s_thr+1}",
+   "odd_m_rminus1_witness_checks": 566,
+   "orbit_e3_equals_carrier": true,
+   "orbit_e3_size": 1,
+   "q": 32,
+   "r": 7,
+   "s_thr": 0,
+   "split_free_full_support_all_carrier_points": true,
+   "witness_count_per_carrier_point": [
+    0
+   ],
+   "witness_family_sha256_e3": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "audit_coset_witnesses_present_e3": 16,
+   "carrier_meets_NRC": false,
+   "carrier_min_second_catalecticant_rank": 3,
+   "carrier_size": 65,
+   "dim_W_e3": 3,
+   "e3_witnesses_are_exactly_affine_F4_lines": true,
+   "m": 6,
+   "min_greedy_disjoint_witness_packing": 11,
+   "orbit_e3_equals_carrier": true,
+   "orbit_e3_size": 65,
+   "q": 64,
+   "r": 6,
+   "s_thr": 6,
+   "split_free_full_support_all_carrier_points": false,
+   "witness_count_per_carrier_point": [
+    336
+   ],
+   "witness_family_sha256_e3": "ff3bc1b7359311c8ccfdbbc6b488e48781ed6d16594c1599cf4c875e62a84bec"
+  },
+  {
+   "audit_coset_witnesses_present_e3": 16,
+   "carrier_meets_NRC": false,
+   "carrier_min_second_catalecticant_rank": 3,
+   "carrier_size": 1,
+   "dim_W_e3": 4,
+   "m": 6,
+   "min_greedy_disjoint_witness_packing": 11,
+   "orbit_e3_equals_carrier": true,
+   "orbit_e3_size": 1,
+   "q": 64,
+   "r": 7,
+   "s_thr": 5,
+   "split_free_full_support_all_carrier_points": false,
+   "witness_count_per_carrier_point": [
+    4368
+   ],
+   "witness_family_sha256_e3": "c7cf481cd9582c74be3364793e03f81df39043d72411933987495862cdcf8de5"
+  },
+  {
+   "carrier_meets_NRC": false,
+   "carrier_min_second_catalecticant_rank": 3,
+   "carrier_size": 129,
+   "dim_W_e3": 3,
+   "m": 7,
+   "odd_m_A_families": "q=32: all A with s<=2; plus canonical A={inf,0..s-2} and {1..s} at s in {s_thr, s_thr+1}",
+   "odd_m_rminus1_witness_checks": 516,
+   "orbit_e3_equals_carrier": true,
+   "orbit_e3_size": 129,
+   "q": 128,
+   "r": 6,
+   "s_thr": 15,
+   "split_free_full_support_all_carrier_points": true,
+   "witness_count_per_carrier_point": [
+    0
+   ],
+   "witness_family_sha256_e3": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "carrier_meets_NRC": false,
+   "carrier_min_second_catalecticant_rank": 3,
+   "carrier_size": 1,
+   "dim_W_e3": 4,
+   "m": 7,
+   "odd_m_A_families": "q=32: all A with s<=2; plus canonical A={inf,0..s-2} and {1..s} at s in {s_thr, s_thr+1}",
+   "odd_m_rminus1_witness_checks": 4,
+   "orbit_e3_equals_carrier": true,
+   "orbit_e3_size": 1,
+   "q": 128,
+   "r": 7,
+   "s_thr": 14,
+   "split_free_full_support_all_carrier_points": true,
+   "witness_count_per_carrier_point": [
+    0
+   ],
+   "witness_family_sha256_e3": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+ ],
+ "conventions": [
+  "Paper: papers/high_weight_grs_cosets (thm:main, prop:r6-nucleus, prop:r7-central).",
+  "Conventions (sec:dictionary): f = (a_0:...:a_{r-1}) in divided-power coordinates,",
+  "nu([u:v]) = (u x + v y)^[n] with coordinates u^{n-i} v^i, n = r-1;",
+  "H_f = [[a_0..a_{r-2}],[a_1..a_{r-1}]], W_f = ker H_f in Sym^{r-2}; a member"
+ ],
+ "schema": "binary-carrier/1",
+ "threshold_arithmetic": {
+  "Q2": "6(r+s)-22+floor(2 sqrt(6(r+s)-24))  (characteristic-two threshold of thm:main)",
+  "checked": "for r in {6,7}, 0<=s<=2000: Q2(r,s) > 4s, Q*(r,s) > 4s, Q2<=Q*, and SR range at q in {Q2, Q2+1}",
+  "per_q_s_threshold": [
+   {
+    "q": 8,
+    "s_thr_r6": -1,
+    "s_thr_r7": -1
+   },
+   {
+    "q": 16,
+    "s_thr_r6": -1,
+    "s_thr_r7": -1
+   },
+   {
+    "q": 32,
+    "s_thr_r6": 1,
+    "s_thr_r7": 0
+   },
+   {
+    "q": 64,
+    "s_thr_r6": 6,
+    "s_thr_r7": 5
+   },
+   {
+    "q": 128,
+    "s_thr_r6": 15,
+    "s_thr_r7": 14
+   }
+  ]
+ }
+}
