@@ -48,8 +48,8 @@ undo the completed Version 1 publication record.
 | Source archive SHA-256 | computed from the immutable export archive |
 | Source archive bytes | computed from the immutable export archive |
 | PDF artifact | `high-weight-grs-cosets.pdf` |
-| Local built PDF SHA-256 | `6ad79a32f4c943a8c6de122f509f722e4da4f0700e4cca8b90fb88a59e17aa45` |
-| Local built PDF bytes | `363083` |
+| Local built PDF SHA-256 | `f538a0fd33161748badcefdd4bf37119896d59fb5dba3de1f397f5a20c1f0f26` |
+| Local built PDF bytes | `362560` |
 | PDF SHA-256 | computed from the immutable export build |
 | PDF bytes | computed from the immutable export build |
 | Toolchain lock | `supplement/toolchain/`; five pinned files with hashes below |
