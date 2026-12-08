@@ -219,10 +219,7 @@ all AI-assisted material, and assumes responsibility for all content.
 ## Citation
 
 The concept DOI for all versions is
-[`10.5281/zenodo.21682069`](https://doi.org/10.5281/zenodo.21682069). The
-immutable Version 1 release, `v0.1.0`, has version DOI
-[`10.5281/zenodo.21682216`](https://doi.org/10.5281/zenodo.21682216). The
-current revision will receive its own version DOI when deposited.
+[`10.5281/zenodo.21682069`](https://doi.org/10.5281/zenodo.21682069).
 
 ## License
 
