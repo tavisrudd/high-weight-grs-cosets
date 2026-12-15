@@ -41,7 +41,7 @@ undo the completed Version 1 publication record.
 | Release tag | external publication step |
 | Release commit | set from the final paper-export commit |
 | Public Lean repository | `https://github.com/tavisrudd/finitegeom` |
-| Public Lean concept DOI | [`10.5281/zenodo.21650878`](https://doi.org/10.5281/zenodo.21650878) |
+| Public Lean concept DOI | `10.5281/zenodo.21650878` |
 | Public Lean revision | set from the immutable public verification commit |
 | Archive identifier | external publication step |
 | DOI | external publication step |
@@ -65,8 +65,8 @@ record SHA-256 plus exact byte count.
 
 | Manifest object | SHA-256 | Bytes |
 |---|---|---:|
-| `EVIDENCE-MANIFEST.json` | `0ca463a32cd5ef354c94d04da69d47def92b306ddb79fa99b1ec24cf2fa73299` | 29165 |
-| `EVIDENCE-ROWS.md` | `8a3ca3f6dccc52e33424250e3d5b0a4412ccb3e9ed0e826c4a84d0dd9b4a3480` | 19484 |
+| `EVIDENCE-MANIFEST.json` | `f2f145a57bb06336a66797ef2ef56d4cbc5772e264a5608928007f30837c2335` | 29165 |
+| `EVIDENCE-ROWS.md` | `4c199d4cdf63fb3cad1d1bd5579310077e8f7a0261b2b4dc3269e6a97e958f0b` | 19484 |
 | `package_evidence_bundle.py` | `7e8ce6ddc49bf9830d1eff6e1427d7f300fb6d0822c9f8e98a829b1d0a555a8d` | 18464 |
 | `verify.py` | `3aa8b3ae0baf178e4cad97a9fea3138c849d6601bdbaf2d2048ef91120f64110` | 16520 |
 | `build_r6_paper_table.py` | `b46a30752ea17d85093e6181d50ca8dbd6f12386416aedc3e8509406a2060f98` | 3878 |

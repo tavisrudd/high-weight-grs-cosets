@@ -665,12 +665,12 @@
       "sha256": "93b5cbd20561b9d709cba03c26f09982f375b2f7b777615f63cbf57ae95ef50a"
     },
     {
-      "bytes": 13569,
+      "bytes": 13538,
       "path": "REPRODUCING.md",
       "public_label": "Supplement",
       "replay_class": "compare",
       "role": "Reproduction guide",
-      "sha256": "8203d67bf3cb8e1372bf05509a11501448d072307eccea93ec953e472964a0f7"
+      "sha256": "75329e9886dc3fbc70cdcafdd5fbbb6973de73e532ff15abc4a47960427ec316"
     },
     {
       "bytes": 4583,

@@ -1,5 +1,5 @@
 {
-  "content_sha256": "a21644f0090277f26dc9e20a9a9cbab14e6cee0b67871a9075839648ec4c7ea8",
+  "content_sha256": "4ce3f5edd8eaa0f513da9adf0ee2b84e4b5171e3501076121e2c02fadfb94cc8",
   "excluded_path_count": 8,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -52,7 +52,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "2d61f8db926d1da58d991066055e55707c7fe4aa2f96a779490d693efa7e3eea",
+      "sha256": "326f941c200039f78ba7f2f2a51b77abc724f2ea3e16b9af183687e9601f04b0",
       "source_blob": null
     },
     {
@@ -592,8 +592,8 @@
       "path": "supplement/EVIDENCE-MANIFEST.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "0ca463a32cd5ef354c94d04da69d47def92b306ddb79fa99b1ec24cf2fa73299",
-      "source_blob": "6b44aea93f4b03e205ae04c62700e5ec2a33fb38"
+      "sha256": "f2f145a57bb06336a66797ef2ef56d4cbc5772e264a5608928007f30837c2335",
+      "source_blob": "8535f9ab4d91857aab70888bb13d51a6a508d783"
     },
     {
       "bytes": 19484,
@@ -601,8 +601,8 @@
       "path": "supplement/EVIDENCE-ROWS.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "8a3ca3f6dccc52e33424250e3d5b0a4412ccb3e9ed0e826c4a84d0dd9b4a3480",
-      "source_blob": "6fc958eb0b07f1b3253651ba71808d51efcc989b"
+      "sha256": "4c199d4cdf63fb3cad1d1bd5579310077e8f7a0261b2b4dc3269e6a97e958f0b",
+      "source_blob": "1e079da6c930b721ddc58af024e83f6264e65310"
     },
     {
       "bytes": 18151,
@@ -623,22 +623,22 @@
       "source_blob": "6560375d291b15e2b9195c046f2cc7b199883c6b"
     },
     {
-      "bytes": 4967,
+      "bytes": 4924,
       "mode": "100644",
       "path": "supplement/RELEASE-MANIFEST.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "64c7ad1936db28ea7fe8d37ae2580c84bd3ceee0c81f1d7eeede551e4db5d2c0",
-      "source_blob": "80727def099a72aa6182bd6219d580b2bd7b0e87"
+      "sha256": "8862c9a1e8e875d10c42636b78fcea2de5d231a933450b15f6ab56f08d5bf0d3",
+      "source_blob": "53dfbc147f4345b7eb8bad27ad11a680be98cde7"
     },
     {
-      "bytes": 13569,
+      "bytes": 13538,
       "mode": "100644",
       "path": "supplement/REPRODUCING.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "8203d67bf3cb8e1372bf05509a11501448d072307eccea93ec953e472964a0f7",
-      "source_blob": "3c58c22c20e2153a67b9b9fb84e597000ab997da"
+      "sha256": "75329e9886dc3fbc70cdcafdd5fbbb6973de73e532ff15abc4a47960427ec316",
+      "source_blob": "bf19664f474e361e2fc8d44fd82f1fe9c5b2fdb6"
     },
     {
       "bytes": 4583,

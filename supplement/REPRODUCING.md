@@ -72,10 +72,10 @@ subtree, excluding only build and Git directories.
 This paper repository contains the frozen statement map and toolchain locks,
 but it does not bundle a `lean/` checkout. The paper-facing formal closure is
 maintained in a separate Lean repository. Its eventual immutable public commit in
-`https://github.com/tavisrudd/finitegeom` is release metadata in
+[finitegeom](https://github.com/tavisrudd/finitegeom) is release metadata in
 `RELEASE-MANIFEST.md`.  The version-independent archival locator for that
 repository is the Zenodo concept DOI
-[`10.5281/zenodo.21650878`](https://doi.org/10.5281/zenodo.21650878).
+`10.5281/zenodo.21650878`.
 Every certificate consumed by the adopted theorem set
 is already paper-local; no separate certificate-package input belongs in the
 release workspace. Until the public Lean repository and revision are published,
