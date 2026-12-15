@@ -4,9 +4,9 @@
 
 ## Read the paper
 
-[**Open the archival paper (PDF) →**](high-weight-grs-cosets.pdf)
+[**Open the archival paper (PDF) →**](https://tavisrudd.github.io/high-weight-grs-cosets/high-weight-grs-cosets.pdf)
 
-[**Open the IEEE TIT version (PDF) →**](high-weight-grs-cosets-tit.pdf)
+[**Open the IEEE TIT version (PDF) →**](https://tavisrudd.github.io/high-weight-grs-cosets/high-weight-grs-cosets-tit.pdf)
 
 **Title:** *High-Weight Cosets of Generalized and Extended Reed--Solomon
 Codes*
