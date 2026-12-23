@@ -1,0 +1,79 @@
+{
+  "context": "In a redundancy-\\(r\\) generalized Reed–Solomon code on \\(S=\\PP^1(\\F_q)\\setminus A\\) with \\(|A|=s\\) and \\(r\\le q+1-s\\), the [coset weight](term:coset-weight) \\(d_S(f)\\) is the fewest columns of \\(H_S\\) (points of the [normal rational curve](term:normal-rational-curve) \\(\\NRC_{r-1}\\) on \\(S\\)) whose span contains the syndrome \\(f\\). The covering-radius, syndrome, and MDS-extension dictionaries are classical (Seroussi–Roth, Dür, Kaipa), and the full-support redundancy-four shell was classified earlier; to our knowledge, no earlier result classifies every coset of weight at least \\(r-1\\) at arbitrary redundancy with arbitrary finite deletions. For every \\(r\\ge 6\\) and every prime power \\(q\\ge Q^*_{r,s}=6(r+s)-16+\\lfloor 2\\sqrt{6(r+s)-18}\\rfloor\\) (or \\(q\\ge Q^{(2)}_{r,s}=6(r+s)-22+\\lfloor 2\\sqrt{6(r+s)-24}\\rfloor\\) in characteristic \\(p=2\\)), this paper classifies those cosets and shows their counts depend only on \\(q,r,s\\), not on the placement of \\(A\\) or the column multipliers.",
+  "results": [
+    [
+      "thm:main",
+      "Classifies all cosets of weight r and r − 1 for r ≥ 6, |A| = s, r ≤ q + 1 − s, and q above the uniform threshold (or the sharpened characteristic-two threshold), with exact projective shell counts."
+    ],
+    [
+      "cor:one-column-extensions",
+      "Classifies all one-column MDS and NMDS parity-check extensions under the same hypotheses; Theorem 6.3 then gives the aggregate weight enumerators of the three persistent NMDS families."
+    ]
+  ],
+  "figure": {
+    "title": "Binary Lucas carrier over 𝔽₁₆ and 𝔽₈",
+    "text": "Toggle between \\(\\F_{16}\\) (even exponent \\(m=4\\)) and \\(\\F_8\\) (odd exponent \\(m=3\\)), choose redundancy \\(r=6\\) or \\(r=7\\), and click points of \\(\\PP^1(\\F_q)\\) to delete them into \\(A\\). Over \\(\\F_{16}\\), the four cosets \\(c+\\F_4\\) keep a split squarefree locator in the [Hankel kernel](term:hankel-kernel) \\(W_{e_3}\\) whenever \\(s\\le 3\\) (after moving a point of \\(S\\) to \\(\\infty\\) when \\(r=7\\)), and other locators survive until the Certificate BC minimum hitting-set sizes \\(7\\) (at \\(r=6\\)) and \\(8\\) (at \\(r=7\\)); over \\(\\F_8\\), no split squarefree member exists in \\(W_{e_3}\\)."
+  },
+  "matters": [
+    "Under \\(q\\ge Q^*_{r,s}\\) (or \\(q\\ge Q^{(2)}_{r,s}\\) when \\(p=2\\)), simultaneous polar contraction reduces any syndrome outside the persistent rank-two locus \\(\\cP_r\\) and—only when \\(p=2\\) and \\(r\\in\\{6,7\\}\\)—the binary [maximal Lucas carrier](term:lucas-carrier) \\(\\cM^{\\max}_{r,2}\\) to a redundancy-five cubic pencil with a split squarefree locator avoiding \\(A\\), proving \\(d_S(f)\\le r-2\\).",
+    "On the binary carrier \\(\\cM^{\\max}_{r,2}\\) at \\(r\\in\\{6,7\\}\\), [Proposition 6.1](result:prop:binary-carrier-support) splits by field-exponent parity: for odd \\(m\\) and \\(q\\ge 2(r+s)-4\\) every carrier point has weight \\(r-1\\), whereas for even \\(m\\) and \\(s<q/4\\) every carrier point drops to weight at most \\(r-2\\).",
+    "Because appending a syndrome column raises its coset weight by one, the weight-\\(r\\) shell yields all one-column MDS extensions and the weight-\\((r-1)\\) shell yields all one-column [NMDS extensions](term:nmds-extension). [Theorem 6.3](result:thm:family-aggregate-nmds) computes the aggregate weight enumerators for the tangent, conjugate-secant, and \\(A\\)-incident split-secant NMDS families (the odd-binary carrier NMDS enumerator at \\(r\\in\\{6,7\\}\\) remains open)."
+  ],
+  "terms": {
+    "coset-weight": {
+      "title": "Coset weight",
+      "text": "The minimum Hamming weight of a vector in a coset of a linear code. For a parity-check matrix \\(H_S\\) and syndrome \\(f\\), \\(d_S(f)\\) is the least number of columns of \\(H_S\\) whose span contains \\(f\\).",
+      "pictures": [],
+      "more": {
+        "text": "Reed–Solomon error correction",
+        "url": "https://en.wikipedia.org/wiki/Reed%E2%80%93Solomon_error_correction"
+      }
+    },
+    "normal-rational-curve": {
+      "title": "Normal rational curve",
+      "text": "The degree-\\((r-1)\\) Veronese image \\(\\NRC_{r-1}=\\{(1,t,\\ldots,t^{r-1}):t\\in\\F_q\\}\\cup\\{(0,\\ldots,0,1)\\}\\subset\\PP^{r-1}\\). Its points on \\(S=\\PP^1(\\F_q)\\setminus A\\) are the projective columns of the parity-check matrix \\(H_S\\).",
+      "pictures": [],
+      "more": {
+        "text": "Rational normal curve",
+        "url": "https://en.wikipedia.org/wiki/Rational_normal_curve"
+      }
+    },
+    "hankel-kernel": {
+      "title": "Hankel kernel",
+      "text": "The space \\(W_f\\) of degree-\\((r-2)\\) binary forms orthogonal to the syndrome \\(f\\) under the divided-power Hankel pairing. By Lemma 3.1, \\(d_S(f)\\le r-2\\) if and only if \\(W_f\\) contains a nonzero product of \\(r-2\\) distinct linear factors with roots in \\(S\\).",
+      "pictures": [],
+      "more": {
+        "text": "Hankel matrix",
+        "url": "https://en.wikipedia.org/wiki/Hankel_matrix"
+      }
+    },
+    "lucas-carrier": {
+      "title": "Maximal Lucas carrier",
+      "text": "The linear subspace \\(\\cM^{\\max}_{r,p}\\subset\\PP^{r-1}\\) spanned by divided-power basis vectors \\(e_j\\) where adjacent binomial coefficients \\(\\binom{r-2}{j}\\) and \\(\\binom{r-2}{j-1}\\) both vanish modulo \\(p\\). It is nonempty for many pairs \\((r,p)\\), but above the classification threshold it traps syndromes only for \\(p=2\\) and \\(r\\in\\{6,7\\}\\), where \\(\\cM^{\\max}_{6,2}=\\PP\\langle e_2,e_3\\rangle\\) and \\(\\cM^{\\max}_{7,2}=\\{[e_3]\\}\\).",
+      "pictures": [],
+      "more": {
+        "text": "Lucas's theorem",
+        "url": "https://en.wikipedia.org/wiki/Lucas%27s_theorem"
+      }
+    },
+    "nmds-extension": {
+      "title": "NMDS extension",
+      "text": "A linear code whose primal and dual both have Singleton defect one (near-MDS). Appending a syndrome column \\(f\\) of weight \\(d_S(f)=r-1\\) to \\(H_S\\) produces an NMDS code \\(\\widehat C_f=\\ker[H_S\\mid f]\\) of minimum distance \\(r\\); weight \\(d_S(f)=r\\) gives an MDS extension of distance \\(r+1\\).",
+      "pictures": [],
+      "more": {
+        "text": "Singleton bound",
+        "url": "https://en.wikipedia.org/wiki/Singleton_bound"
+      }
+    }
+  },
+  "related": [
+    {
+      "paper": "arcs-complete-outside-conic",
+      "relation": "Derives a secant-defect identity and lower bounds for complete arcs in finite projective planes, with exhaustive minimum-size classifications at small orders."
+    },
+    {
+      "paper": "integral-secant-arcs",
+      "relation": "Analyzes secant distributions and line-code obstructions for complete arcs in finite projective planes."
+    }
+  ]
+}

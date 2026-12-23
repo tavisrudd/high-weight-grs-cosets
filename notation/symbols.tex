@@ -1,0 +1,1911 @@
+% Scoped symbol definitions for "High-Weight Cosets of Generalized and Extended Reed--Solomon Codes".
+
+% =====================================================================
+% Scope 1: Opening (paper-start), Section 1 (sec:introduction),
+%          Section 2 (sec:results-map), Section 3 (sec:dictionary)
+% =====================================================================
+
+% --- Opening / abstract ---
+\ReaderSymbol{paper-start}{r}
+  {Code redundancy}{Integer $\ge 6$}
+  {The redundancy $r=|S|-\dim C_S(v)$ of the generalized or extended Reed--Solomon code.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{q}
+  {Field order}{Prime power}
+  {The size of the finite field $\F_q$; all numerical thresholds apply to prime powers $q$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{A}
+  {Deleted point set}{Subset of $\PP^1(\F_q)$}
+  {The prescribed finite set of points removed from the projective line $\PP^1(\F_q)$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{s}
+  {Number of deleted points}{Nonnegative integer}
+  {The cardinality $s=|A|$ of the deleted set $A\subseteq\PP^1(\F_q)$, subject to $r\le q+1-s$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{S}
+  {Evaluation set}{Subset of $\PP^1(\F_q)$}
+  {The surviving evaluation set $S=\PP^1(\F_q)\setminus A$ of size $q+1-s$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{\mathbb F_q}
+  {Finite field of order q}{Finite field}
+  {The finite field with $q$ elements and characteristic $p$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{\mathbf P^1}
+  {Projective line}{Projective space}
+  {The projective line $\mathbf P^1(\mathbb F_q)$ of $q+1$ points.}
+  {}
+  {sec:introduction}
+
+% --- Section 1: Introduction ---
+\ReaderUse{sec:introduction}{paper-start}{r}
+\ReaderUse{sec:introduction}{paper-start}{q}
+\ReaderUse{sec:introduction}{paper-start}{A}
+\ReaderUse{sec:introduction}{paper-start}{s}
+\ReaderUse{sec:introduction}{paper-start}{S}
+\ReaderSymbol{sec:introduction}{\F_q}
+  {Finite field of order q}{Finite field}
+  {The finite field with $q$ elements and characteristic $p$.}
+  {}
+  {sec:introduction}
+\ReaderAlias{sec:introduction}{\F_q}{\F_8}
+\ReaderSymbol{sec:introduction}{\PP}
+  {Projective space}{Projective geometry}
+  {Projective space; $\PP^1(\F_q)$ is the projective line and $\PP^{r-1}$ is the ambient syndrome space.}
+  {}
+  {sec:introduction}
+\ReaderAlias{sec:introduction}{\PP}{\PP^1}
+\ReaderAlias{sec:introduction}{\PP}{\PP^{r-1}}
+\ReaderSymbol{sec:introduction}{C_S}
+  {Generalized Reed--Solomon code}{Linear code}
+  {The redundancy-$r$ generalized Reed--Solomon code $C_S(v)$ on $S=\PP^1(\F_q)\setminus A$ with nonzero column multipliers $v$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{v}
+  {Column multiplier vector}{Nonzero tuple in $(\F_q^\times)^{|S|}$}
+  {Arbitrary nonzero coordinate multipliers of $C_S(v)$; they do not alter projective column spans.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{H_S}
+  {Parity-check matrix}{Matrix over $\F_q$}
+  {A parity-check matrix of $C_S(v)$ whose columns are proportional to the points of $\NRC_{r-1}$ on $S$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\NRC_{r-1}}
+  {Normal rational curve}{Algebraic curve in $\PP^{r-1}$}
+  {The degree-$(r-1)$ normal rational curve $\{(1,t,\ldots,t^{r-1}):t\in\F_q\}\cup\{(0,\ldots,0,1)\}\subset\PP^{r-1}$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{t}
+  {Affine curve parameter}{Element of $\F_q$}
+  {The affine coordinate parametrizing the finite points $(1,t,\ldots,t^{r-1})$ of $\NRC_{r-1}$.}
+  {}
+  {sec:introduction}
+\ReaderAlias{sec:introduction}{t}{t^{r-1}}
+\ReaderSymbol{sec:introduction}{f}
+  {Syndrome}{Projective point or vector}
+  {A nonzero syndrome (or its projective direction $[f]\in\PP^{r-1}$) representing a coset of $C_S(v)$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{d_S}
+  {Coset weight}{Integer in $\{0,\ldots,r\}$}
+  {For a syndrome $f$, $d_S(f)$ is the least number of columns of $H_S$ whose span contains $f$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{p}
+  {Field characteristic}{Prime}
+  {The characteristic $p=\operatorname{char}\F_q$ of the base field.}
+  {}
+  {thm:main}
+\ReaderSymbol{sec:introduction}{Q^*_{r,s}}
+  {Uniform field threshold}{Integer}
+  {The general-characteristic threshold $6(r+s)-16+\lfloor 2\sqrt{6(r+s)-18}\rfloor$ in Theorem 1.1.}
+  {}
+  {thm:main}
+\ReaderSymbol{sec:introduction}{Q^{(2)}_{r,s}}
+  {Binary field threshold}{Integer}
+  {The sharpened characteristic-two threshold $6(r+s)-22+\lfloor 2\sqrt{6(r+s)-24}\rfloor$ in Theorem 1.1.}
+  {}
+  {thm:main}
+\ReaderSymbol{sec:introduction}{\cP_r}
+  {Persistent rank-two locus}{Projective variety}
+  {The locus where the consecutive three-row Hankel (second catalecticant) matrix of $f$ has rank at most two; geometrically the second secant variety of $\NRC_{r-1}$.}
+  {}
+  {thm:main}
+\ReaderSymbol{sec:introduction}{\cE_{r,p}}
+  {Exceptional locus}{Closed subset of $\PP^{r-1}$}
+  {Equals $\cP_r$, except that $\cE_{r,2}=\cP_r\cup\cM^{\max}_{r,2}$ for $r\in\{6,7\}$.}
+  {}
+  {thm:main}
+\ReaderAlias{sec:introduction}{\cE_{r,p}}{\cE_{r,2}}
+\ReaderSymbol{sec:introduction}{\cM^{\max}_{r,p}}
+  {Maximal Lucas carrier}{Linear subspace of $\PP^{r-1}$}
+  {The subspace spanned by divided-power basis vectors $e_j$ with $\binom{r-2}{j}=\binom{r-2}{j-1}=0\pmod p$; in characteristic two, $\cM^{\max}_{6,2}=\PP\langle e_2,e_3\rangle$ and $\cM^{\max}_{7,2}=\{[e_3]\}$.}
+  {}
+  {thm:main}
+\ReaderAlias{sec:introduction}{\cM^{\max}_{r,p}}{\cM^{\max}_{r,2}}
+\ReaderAlias{sec:introduction}{\cM^{\max}_{r,p}}{\cM^{\max}_{6,2}}
+\ReaderAlias{sec:introduction}{\cM^{\max}_{r,p}}{\cM^{\max}_{7,2}}
+\ReaderSymbol{sec:introduction}{e_j}
+  {Divided-power basis vector}{Basis element of $\Gamma^{r-1}E$}
+  {The $j$-th standard divided-power coordinate basis vector $e_0,\ldots,e_{r-1}$ of the syndrome space.}
+  {}
+  {thm:main}
+\ReaderAlias{sec:introduction}{e_j}{e_0}
+\ReaderAlias{sec:introduction}{e_j}{e_2}
+\ReaderAlias{sec:introduction}{e_j}{e_3}
+\ReaderAlias{sec:introduction}{e_j}{e_{r-1}}
+\ReaderSymbol{sec:introduction}{j}
+  {Coordinate index}{Integer in $\{0,\ldots,r-1\}$}
+  {Index of the divided-power basis vector $e_j$ in the Lucas carrier condition.}
+  {}
+  {thm:main}
+\ReaderSymbol{sec:introduction}{n}
+  {Binomial upper index}{Integer}
+  {Dummy upper index in the binomial convention $\binom{n}{k}=0$ for $k\notin\{0,\ldots,n\}$.}
+  {}
+  {thm:main}
+\ReaderSymbol{sec:introduction}{k}
+  {Binomial lower index}{Integer}
+  {Dummy lower index in the binomial convention $\binom{n}{k}=0$ for $k\notin\{0,\ldots,n\}$.}
+  {}
+  {thm:main}
+\ReaderSymbol{sec:introduction}{m}
+  {Binary field exponent}{Positive integer}
+  {The degree $m$ in $q=2^m$ over a binary field; its parity governs whether $\cM^{\max}_{r,2}$ joins the weight-$(r-1)$ shell.}
+  {}
+  {thm:main}
+\ReaderSymbol{sec:introduction}{N_r}
+  {Weight-r projective shell count}{Nonnegative integer}
+  {Number of projective syndrome directions with $d_S(f)=r$; equals $s$ in the range of Theorem 1.1.}
+  {}
+  {thm:main}
+\ReaderSymbol{sec:introduction}{N_{r-1}}
+  {Weight-(r-1) projective shell count}{Nonnegative integer}
+  {Number of projective syndrome directions with $d_S(f)=r-1$ in Theorem 1.1.}
+  {}
+  {thm:main}
+\ReaderSymbol{sec:introduction}{\varepsilon_{r,q}}
+  {Binary carrier count increment}{Integer}
+  {Equals $q+1$ at $r=6$ and $1$ at $r=7$ when $q=2^m$ with $m$ odd, and $0$ otherwise.}
+  {}
+  {thm:main}
+\ReaderAlias{sec:introduction}{\varepsilon_{r,q}}{\varepsilon_{6,q}}
+\ReaderAlias{sec:introduction}{\varepsilon_{r,q}}{\varepsilon_{7,q}}
+\ReaderSymbol{sec:introduction}{O}
+  {Asymptotic big-O}{Asymptotic notation}
+  {Standard upper-order growth notation; $O_{r,s}$ indicates an implied constant depending on $r$ and $s$.}
+  {}
+  {sec:introduction}
+\ReaderAlias{sec:introduction}{O}{O_{r,s}}
+\ReaderSymbol{sec:introduction}{\widehat C_f}
+  {One-column extension code}{Linear code}
+  {The code $\ker[H_S\mid f]$ obtained by appending a nonzero syndrome column $f$ to $H_S$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{d}
+  {Minimum distance}{Positive integer}
+  {The minimum Hamming distance $d(\widehat C_f)=d_S(f)+1$ of the one-column extension.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{W_f}
+  {Hankel kernel}{Linear subspace of $\Sym^{r-2}E^\vee$}
+  {The space of degree-$(r-2)$ binary forms orthogonal to $f$ under the Hankel pairing.}
+  {}
+  {sec:introduction}
+
+% --- Section 2: Results at a glance ---
+\ReaderUse{sec:results-map}{paper-start}{r}
+\ReaderUse{sec:results-map}{paper-start}{q}
+\ReaderUse{sec:results-map}{paper-start}{A}
+\ReaderUse{sec:results-map}{paper-start}{s}
+\ReaderUse{sec:results-map}{paper-start}{S}
+\ReaderUse{sec:results-map}{sec:introduction}{p}
+\ReaderUse{sec:results-map}{sec:introduction}{f}
+\ReaderUse{sec:results-map}{sec:introduction}{d_S}
+\ReaderUse{sec:results-map}{sec:introduction}{d}
+\ReaderUse{sec:results-map}{sec:introduction}{H_S}
+\ReaderUse{sec:results-map}{sec:introduction}{Q^*_{r,s}}
+\ReaderUse{sec:results-map}{sec:introduction}{Q^{(2)}_{r,s}}
+\ReaderUse{sec:results-map}{sec:introduction}{\cM^{\max}_{r,p}}
+\ReaderUse{sec:results-map}{sec:introduction}{\varepsilon_{r,q}}
+\ReaderUse{sec:results-map}{sec:introduction}{W_f}
+
+% --- Section 3: The syndrome--Hankel dictionary ---
+\ReaderSymbol{sec:dictionary}{r}
+  {Code redundancy}{Integer $\ge 5$}
+  {The redundancy $r=|S|-\dim C_S(v)$ ($r=q+1-k$ for full support); Lemmas 3.3 and 3.4 hold for $r\ge 5$.}
+  {}
+  {tab:notation}
+\ReaderUse{sec:dictionary}{paper-start}{q}
+\ReaderUse{sec:dictionary}{paper-start}{S}
+\ReaderUse{sec:dictionary}{sec:introduction}{\F_q}
+\ReaderSymbol{sec:dictionary}{\F_{q^2}}
+  {Quadratic extension field}{Finite field of order $q^2$}
+  {The quadratic extension of $\F_q$ over which conjugate-secant roots split in Lemma 3.3.}
+  {}
+  {lem:rank-two-strata}
+\ReaderUse{sec:dictionary}{sec:introduction}{\PP}
+\ReaderUse{sec:dictionary}{sec:introduction}{C_S}
+\ReaderUse{sec:dictionary}{sec:introduction}{f}
+\ReaderUse{sec:dictionary}{sec:introduction}{t}
+\ReaderUse{sec:dictionary}{sec:introduction}{\cP_r}
+\ReaderUse{sec:dictionary}{sec:introduction}{W_f}
+\ReaderUse{sec:dictionary}{sec:introduction}{e_j}
+\ReaderAlias{sec:dictionary}{e_j}{e_1}
+\ReaderAlias{sec:dictionary}{e_j}{e_i}
+\ReaderAlias{sec:dictionary}{e_j}{e_{r-2}}
+\ReaderSymbol{sec:dictionary}{E}
+  {Two-dimensional base space}{Vector space}
+  {The two-dimensional vector space whose divided powers $\Gamma^{r-1}E$ house syndromes and whose dual $E^\vee$ houses linear forms.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{E^\vee}
+  {Dual space of linear forms}{Two-dimensional vector space}
+  {The dual space of $E$; its projective points $\PP(E^\vee)$ correspond to linear forms $\lambda$ and points of $\PP^1$.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{\Gamma^{r-1}}
+  {Divided-power space}{Vector space}
+  {The divided-power space $\Gamma^d E$ of the indicated degree ($n=r-1$ for syndromes, $2$ for second-catalecticant targets).}
+  {}
+  {sec:dictionary}
+\ReaderAlias{sec:dictionary}{\Gamma^{r-1}}{\Gamma^n}
+\ReaderAlias{sec:dictionary}{\Gamma^{r-1}}{\Gamma^2}
+\ReaderSymbol{sec:dictionary}{\Sym^{r-2}}
+  {Symmetric-power space}{Vector space of binary forms}
+  {Homogeneous binary forms on $E$ of the indicated degree in $E^\vee$.}
+  {}
+  {sec:dictionary}
+\ReaderAlias{sec:dictionary}{\Sym^{r-2}}{\Sym^{r-1}}
+\ReaderAlias{sec:dictionary}{\Sym^{r-2}}{\Sym^{r-3}}
+\ReaderAlias{sec:dictionary}{\Sym^{r-2}}{\Sym^{r-4}}
+\ReaderAlias{sec:dictionary}{\Sym^{r-2}}{\Sym^n}
+\ReaderAlias{sec:dictionary}{\Sym^{r-2}}{\Sym^{n-1}}
+\ReaderAlias{sec:dictionary}{\Sym^{r-2}}{\Sym^{n-2}}
+\ReaderAlias{sec:dictionary}{\Sym^{r-2}}{\Sym^{n-3}}
+\ReaderAlias{sec:dictionary}{\Sym^{r-2}}{\Sym^2}
+\ReaderSymbol{sec:dictionary}{n}
+  {Divided-power degree}{Integer $r-1$}
+  {The degree $n=r-1$ of a syndrome representative $f\in\Gamma^n E$ and of the normal rational curve $\NRC_n$.}
+  {}
+  {tab:notation}
+\ReaderSymbol{sec:dictionary}{k}
+  {Full-support code dimension}{Integer $q+1-r$}
+  {Dimension of the full-support projective Reed--Solomon code $\PRS(k)$.}
+  {}
+  {tab:notation}
+\ReaderSymbol{sec:dictionary}{\PRS}
+  {Projective Reed--Solomon code}{Linear code}
+  {The full-support projective Reed--Solomon code $\PRS(k)$ of length $q+1$ and dimension $k=q+1-r$.}
+  {}
+  {tab:notation}
+\ReaderSymbol{sec:dictionary}{a_i}
+  {Syndrome coordinates}{Field elements}
+  {The divided-power coordinates $f=(a_0:\cdots:a_{r-1})$ of a syndrome.}
+  {}
+  {sec:dictionary}
+\ReaderAlias{sec:dictionary}{a_i}{a_0}
+\ReaderAlias{sec:dictionary}{a_i}{a_1}
+\ReaderAlias{sec:dictionary}{a_i}{a_2}
+\ReaderAlias{sec:dictionary}{a_i}{a_3}
+\ReaderAlias{sec:dictionary}{a_i}{a_{r-3}}
+\ReaderAlias{sec:dictionary}{a_i}{a_{r-2}}
+\ReaderAlias{sec:dictionary}{a_i}{a_{r-1}}
+\ReaderAlias{sec:dictionary}{a_i}{a_{i+j}}
+\ReaderSymbol{sec:dictionary}{b_i}
+  {Binary-form coefficients}{Field elements}
+  {Coefficients of a binary form $\sum_{i=0}^n b_i X^{n-i}Y^i\in\Sym^n E^\vee$ in the divided-power pairing.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{\nu}
+  {Veronese parametrization}{Map $\PP^1\to\PP(\Gamma^{r-1}E)$}
+  {Sends $t$ to $(1,t,\ldots,t^{r-1})$ and $\infty$ to $e_{r-1}$, or $\lambda=vX-uY$ to $(ux+vy)^{[r-1]}$; $\nu'$ denotes its derivative.}
+  {}
+  {sec:dictionary}
+\ReaderAlias{sec:dictionary}{\nu}{\nu'}
+\ReaderSymbol{sec:dictionary}{x}
+  {First basis vector of E}{Vector in $E$}
+  {First element of a basis $x,y$ of $E$, with divided powers $x^{[n-i]}$.}
+  {}
+  {sec:dictionary}
+\ReaderAlias{sec:dictionary}{x}{x^{[n-i]}}
+\ReaderSymbol{sec:dictionary}{y}
+  {Second basis vector of E}{Vector in $E$}
+  {Second element of a basis $x,y$ of $E$, with divided powers $y^{[i]}$.}
+  {}
+  {sec:dictionary}
+\ReaderAlias{sec:dictionary}{y}{y^{[i]}}
+\ReaderSymbol{sec:dictionary}{X}
+  {First dual basis form}{Linear form in $E^\vee$}
+  {Dual to $x$ in the dual basis $X,Y$ of $E^\vee$.}
+  {}
+  {sec:dictionary}
+\ReaderAlias{sec:dictionary}{X}{X^{n-i}}
+\ReaderAlias{sec:dictionary}{X}{X^{n-j}}
+\ReaderAlias{sec:dictionary}{X}{X^{n-2-j}}
+\ReaderAlias{sec:dictionary}{X}{X^2}
+\ReaderSymbol{sec:dictionary}{Y}
+  {Second dual basis form}{Linear form in $E^\vee$}
+  {Dual to $y$ in the dual basis $X,Y$ of $E^\vee$.}
+  {}
+  {sec:dictionary}
+\ReaderAlias{sec:dictionary}{Y}{Y^i}
+\ReaderAlias{sec:dictionary}{Y}{Y^j}
+\ReaderAlias{sec:dictionary}{Y}{Y^2}
+\ReaderSymbol{sec:dictionary}{\delta_{ij}}
+  {Kronecker delta}{Indicator in $\{0,1\}$}
+  {Equals $1$ if $i=j$ and $0$ otherwise in the divided-power/symmetric-power pairing.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{i}
+  {Summation or coordinate index}{Integer}
+  {Index of coordinates, rows, or linear factors in the Hankel dictionary.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{j}
+  {Column or exponent index}{Integer}
+  {Secondary index in pairings and Hankel matrix entries.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{u}
+  {First projective coordinate}{Field element}
+  {First homogeneous coordinate of $[u:v]\in\PP^1$.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{v}
+  {Second projective coordinate}{Field element}
+  {Second homogeneous coordinate of $[u:v]\in\PP^1$ (and column multipliers in $C_S(v)$).}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{\lambda}
+  {Linear form or marker}{Nonzero element of $E^\vee$}
+  {A linear form $\lambda=vX-uY\in E^\vee$ vanishing at $[u:v]\in\PP^1$; $\lambda_1,\ldots,\lambda_{r-2}$ denote distinct markers.}
+  {}
+  {sec:dictionary}
+\ReaderAlias{sec:dictionary}{\lambda}{\lambda_1}
+\ReaderAlias{sec:dictionary}{\lambda}{\lambda_2}
+\ReaderAlias{sec:dictionary}{\lambda}{\lambda_i}
+\ReaderAlias{sec:dictionary}{\lambda}{\lambda_{r-2}}
+\ReaderAlias{sec:dictionary}{\lambda}{\lambda^2}
+\ReaderAlias{sec:dictionary}{\lambda}{\lambda^q}
+\ReaderSymbol{sec:dictionary}{g}
+  {Binary form}{Element of $\Sym^{r-1}E^\vee$ or $W_f\subset\Sym^{r-2}E^\vee$}
+  {A degree-$(r-1)$ form in the divided-power pairing (Section 3, Lemma 3.3) or a degree-$(r-2)$ witness locator $g=\prod_i\lambda_i\in W_f$ (Lemma 3.1).}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{H_f}
+  {Two-row Hankel matrix}{$2\times(r-1)$ matrix}
+  {The matrix with rows $(a_0,\ldots,a_{r-2})$ and $(a_1,\ldots,a_{r-1})$ whose kernel is $W_f$.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{\Span}
+  {Linear span}{Subspace operator}
+  {Linear span of a family of vectors or projective points.}
+  {}
+  {lem:hankel}
+\ReaderSymbol{sec:dictionary}{\PGammaL_2}
+  {Projective semilinear group}{Group}
+  {The group $\PGammaL_2(q)$ acting equivariantly on $\PP^1(\F_q)$, $\NRC_{r-1}$, and the Hankel kernel.}
+  {}
+  {lem:hankel}
+\ReaderSymbol{sec:dictionary}{\rho}
+  {Covering radius}{Positive integer}
+  {The covering radius $\rho(\PRS(q+1-r))$ of the full-support projective Reed--Solomon code.}
+  {}
+  {cor:splitfree}
+\ReaderSymbol{sec:dictionary}{\iota_\lambda}
+  {Polar contraction}{Linear map $\Gamma^n E\to\Gamma^{n-\deg R}E$}
+  {Contraction of $f\in\Gamma^n E$ by a linear form $\lambda\in E^\vee$ (to $\Gamma^{n-1}E$) or by $R\in\Sym^{r-3}E^\vee$ (to $\Gamma^2 E$, written $\iota_R$).}
+  {}
+  {sec:dictionary}
+\ReaderAlias{sec:dictionary}{\iota_\lambda}{\iota_R}
+\ReaderSymbol{sec:dictionary}{C_f^{(2)}}
+  {Second catalecticant matrix}{$3\times(r-2)$ Hankel matrix}
+  {The consecutive three-row Hankel matrix of $f$; its rank is at most two iff $[f]\in\cP_r$.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{Q}
+  {Quadratic annihilator}{Binary quadratic form in $\Sym^2 E^\vee$}
+  {A nonzero quadratic form generating $W_f=Q\cdot\Sym^{r-4}E^\vee$ on the rank-two locus $\cP_r$; $Q'$ denotes a second quadratic form.}
+  {}
+  {lem:rank-two-strata}
+\ReaderAlias{sec:dictionary}{Q}{Q'}
+\ReaderSymbol{sec:dictionary}{\ell_Q}
+  {Rank-two subspace for Q}{Two-dimensional subspace of $\Gamma^{r-1}E$}
+  {The two-dimensional subspace of syndromes annihilated by the quadratic form $Q$; its projectivization $\PP(\ell_Q)$ is the rank-two line.}
+  {}
+  {lem:rank-two-strata}
+\ReaderAlias{sec:dictionary}{\ell_Q}{\ell_{Q'}}
+\ReaderSymbol{sec:dictionary}{K}
+  {Current base field}{Field}
+  {The base field in Lemma 3.3, with algebraic closure $\overline K$.}
+  {}
+  {lem:rank-two-strata}
+\ReaderAlias{sec:dictionary}{K}{\overline K}
+\ReaderSymbol{sec:dictionary}{c_i}
+  {Quadratic-form coefficients}{Field elements}
+  {Coefficients $(c_0,c_1,c_2)$ of the binary quadratic form $Q=c_0 X^2+c_1 XY+c_2 Y^2$.}
+  {}
+  {lem:rank-two-strata}
+\ReaderAlias{sec:dictionary}{c_i}{c_0}
+\ReaderAlias{sec:dictionary}{c_i}{c_1}
+\ReaderAlias{sec:dictionary}{c_i}{c_2}
+\ReaderSymbol{sec:dictionary}{R}
+  {Contraction binary form}{Element of $\Sym^{r-3}E^\vee$}
+  {A binary form in $\Sym^{r-3}E^\vee$ (including products of linear markers) used in the contraction $\iota_R\colon\Gamma^{r-1}E\to\Gamma^2 E$.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:dictionary}{L}
+  {Base-point linear form}{Linear form in $E^\vee$}
+  {A common linear factor of $W_f$ in Lemma 3.4 ($L_1,L_2$ for two factors; $K_L=(LE^\vee)^\perp\subset\Gamma^2 E$).}
+  {}
+  {lem:basepointfree-off-persistent}
+\ReaderAlias{sec:dictionary}{L}{L_1}
+\ReaderAlias{sec:dictionary}{L}{L_2}
+\ReaderAlias{sec:dictionary}{L}{L^2}
+\ReaderSymbol{sec:dictionary}{K_L}
+  {Orthogonal complement}{One-dimensional subspace of $\Gamma^2 E$}
+  {The one-dimensional subspace $K_L=(LE^\vee)^\perp\subset\Gamma^2 E$ in the proof of Lemma 3.4.}
+  {}
+  {lem:basepointfree-off-persistent}
+\ReaderSymbol{sec:dictionary}{\mu}
+  {Linear form}{Element of $E^\vee$}
+  {Auxiliary linear form in the proof of Lemma 3.3.}
+  {}
+  {lem:rank-two-strata}
+\ReaderSymbol{sec:dictionary}{M}
+  {Independent linear form}{Element of $E^\vee$}
+  {Independent linear forms $M,M'\in E^\vee$ in the proof of Lemma 3.3.}
+  {}
+  {lem:rank-two-strata}
+\ReaderAlias{sec:dictionary}{M}{M'}
+
+% =====================================================================
+% Scope 2: Section 4 (sec:recursive-carriers, scope:s4-polar,
+%          scope:s4-orbits) and Section 5 (sec:simultaneous-contraction)
+% =====================================================================
+
+% --- Section 4: Recursive carriers ---
+\ReaderUse{sec:recursive-carriers}{paper-start}{r}
+\ReaderSymbol{sec:recursive-carriers}{q}
+  {Field order or apolar quadric}{Prime power or binary quadratic form}
+  {Finite-field order $q$; in the remark before Proposition 4.9, a quadric $q$ in the apolar ideal of $c\in V(D)$.}
+  {}
+  {sec:recursive-carriers}
+\ReaderSymbol{sec:recursive-carriers}{s}
+  {Root coordinate, curve parameter, or deletion count}{Indeterminate or nonnegative integer}
+  {Second affine variable in $\Phi_z(t,s)$ (Definition 4.1), homogeneous curve parameter in $(s^4:s^3t:st^3:t^4)$ (Proposition 4.8), and deleted-set size $s=|A|$ in Theorem 4.10.}
+  {}
+  {def:terminal-bad-scheme}
+\ReaderUse{sec:recursive-carriers}{sec:introduction}{p}
+\ReaderUse{sec:recursive-carriers}{sec:introduction}{\F_q}
+\ReaderAlias{sec:recursive-carriers}{\F_q}{\F_p}
+\ReaderAlias{sec:recursive-carriers}{\F_q}{\F_{p^e}}
+\ReaderAlias{sec:recursive-carriers}{\F_q}{\F_{p^b}}
+\ReaderAlias{sec:recursive-carriers}{\F_q}{\F_{16}}
+\ReaderAlias{sec:recursive-carriers}{\F_q}{\F_{27}}
+\ReaderAlias{sec:recursive-carriers}{\F_q}{\F_{32}}
+\ReaderAlias{sec:recursive-carriers}{\F_q}{\F_{49}}
+\ReaderUse{sec:recursive-carriers}{sec:introduction}{\PP}
+\ReaderAlias{sec:recursive-carriers}{\PP}{\PP^2}
+\ReaderAlias{sec:recursive-carriers}{\PP}{\PP^5}
+\ReaderUse{sec:recursive-carriers}{sec:introduction}{f}
+\ReaderAlias{sec:recursive-carriers}{f}{f_r}
+\ReaderAlias{sec:recursive-carriers}{f}{f_j}
+\ReaderAlias{sec:recursive-carriers}{f}{f_{j-1}}
+\ReaderAlias{sec:recursive-carriers}{f}{f_5}
+\ReaderSymbol{sec:recursive-carriers}{f_c}
+  {Plain-coefficient binary quartic}{Binary quartic in $k[X,Y]$}
+  {The plain-coefficient binary quartic associated with a terminal syndrome $c$ in Proposition 4.2.}
+  {}
+  {prop:reduced-terminal-carrier}
+\ReaderUse{sec:recursive-carriers}{sec:introduction}{\cP_r}
+\ReaderAlias{sec:recursive-carriers}{\cP_r}{\cP_5}
+\ReaderAlias{sec:recursive-carriers}{\cP_r}{\cP_6}
+\ReaderAlias{sec:recursive-carriers}{\cP_r}{\cP_d}
+\ReaderAlias{sec:recursive-carriers}{\cP_r}{\cP_{d+1}}
+\ReaderUse{sec:recursive-carriers}{sec:introduction}{\cM^{\max}_{r,p}}
+\ReaderUse{sec:recursive-carriers}{sec:introduction}{\cE_{r,p}}
+\ReaderUse{sec:recursive-carriers}{sec:introduction}{e_j}
+\ReaderAlias{sec:recursive-carriers}{e_j}{e_1}
+\ReaderAlias{sec:recursive-carriers}{e_j}{e_i}
+\ReaderUse{sec:recursive-carriers}{sec:introduction}{Q^*_{r,s}}
+\ReaderAlias{sec:recursive-carriers}{Q^*_{r,s}}{Q_r^*}
+\ReaderAlias{sec:recursive-carriers}{Q^*_{r,s}}{Q^*_{r,0}}
+\ReaderUse{sec:recursive-carriers}{sec:introduction}{W_f}
+\ReaderAlias{sec:recursive-carriers}{W_f}{W_{f_{j-1}}}
+\ReaderUse{sec:recursive-carriers}{sec:dictionary}{E}
+\ReaderAlias{sec:recursive-carriers}{E}{E_\Omega}
+\ReaderAlias{sec:recursive-carriers}{E}{E_{\bar k}}
+\ReaderUse{sec:recursive-carriers}{sec:dictionary}{E^\vee}
+\ReaderAlias{sec:recursive-carriers}{E^\vee}{E^\vee_\Omega}
+\ReaderUse{sec:recursive-carriers}{sec:dictionary}{\Gamma^{r-1}}
+\ReaderAlias{sec:recursive-carriers}{\Gamma^{r-1}}{\Gamma^3}
+\ReaderAlias{sec:recursive-carriers}{\Gamma^{r-1}}{\Gamma^4}
+\ReaderAlias{sec:recursive-carriers}{\Gamma^{r-1}}{\Gamma^5}
+\ReaderAlias{sec:recursive-carriers}{\Gamma^{r-1}}{\Gamma^d}
+\ReaderAlias{sec:recursive-carriers}{\Gamma^{r-1}}{\Gamma^{d+1}}
+\ReaderUse{sec:recursive-carriers}{sec:dictionary}{\Sym^{r-2}}
+\ReaderAlias{sec:recursive-carriers}{\Sym^{r-2}}{\Sym^3}
+\ReaderAlias{sec:recursive-carriers}{\Sym^{r-2}}{\Sym^m}
+\ReaderAlias{sec:recursive-carriers}{\Sym^{r-2}}{\Sym^{r-1-d}}
+\ReaderUse{sec:recursive-carriers}{sec:dictionary}{n}
+\ReaderUse{sec:recursive-carriers}{sec:dictionary}{i}
+\ReaderSymbol{sec:recursive-carriers}{j}
+  {Coordinate or flag-level index}{Integer}
+  {Coordinate index in the maximal Lucas carrier and descending redundancy level $j=r,\ldots,6$ in a coherent polar flag (Definition 4.3).}
+  {}
+  {sec:recursive-carriers}
+\ReaderUse{sec:recursive-carriers}{sec:dictionary}{a_i}
+\ReaderAlias{sec:recursive-carriers}{a_i}{a_4}
+\ReaderAlias{sec:recursive-carriers}{a_i}{a_5}
+\ReaderAlias{sec:recursive-carriers}{a_i}{a_m}
+\ReaderAlias{sec:recursive-carriers}{a_i}{a_{m+1}}
+\ReaderAlias{sec:recursive-carriers}{a_i}{a_{m+2}}
+\ReaderAlias{sec:recursive-carriers}{a_i}{a_{m+3}}
+\ReaderAlias{sec:recursive-carriers}{a_i}{a_{m+4}}
+\ReaderAlias{sec:recursive-carriers}{a_i}{a_{i+4}}
+\ReaderSymbol{sec:recursive-carriers}{x}
+  {First basis vector or polar coordinate}{Element of $E$ or projective coordinate}
+  {First basis vector of $E$ (Section 3) and first polar-parameter coordinate in $(x:y)$ in Theorem 4.6.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:recursive-carriers}{y}
+  {Second basis vector or polar coordinate}{Element of $E$ or projective coordinate}
+  {Second basis vector of $E$ (Section 3) and second polar-parameter coordinate in $(x:y)$ in Theorem 4.6.}
+  {}
+  {sec:dictionary}
+\ReaderSymbol{sec:recursive-carriers}{X}
+  {Dual basis form or closed subvariety}{Linear form in $E^\vee$ or subvariety of $\PP(\Gamma^{r-1}E_{\bar k})$}
+  {First dual basis form $X\in E^\vee$ (and powers $X^{4-i},X^3$), and an irreducible closed subvariety $X\subset\PP(\Gamma^{r-1}E_{\bar k})$ in Definition 4.5.}
+  {}
+  {def:reduced-recursive-carrier}
+\ReaderAlias{sec:recursive-carriers}{X}{X^{4-i}}
+\ReaderAlias{sec:recursive-carriers}{X}{X^3}
+\ReaderUse{sec:recursive-carriers}{sec:dictionary}{Y}
+\ReaderAlias{sec:recursive-carriers}{Y}{Y^3}
+\ReaderUse{sec:recursive-carriers}{sec:dictionary}{\lambda}
+\ReaderAlias{sec:recursive-carriers}{\lambda}{\lambda_6}
+\ReaderAlias{sec:recursive-carriers}{\lambda}{\lambda_j}
+\ReaderAlias{sec:recursive-carriers}{\lambda}{\lambda_k}
+\ReaderAlias{sec:recursive-carriers}{\lambda}{\lambda_r}
+\ReaderSymbol{sec:recursive-carriers}{\iota_\lambda}
+  {Polar contraction}{Linear map $\Gamma^n E\to\Gamma^{n-\deg R}E$}
+  {Contraction of a syndrome by a linear marker $\lambda\in E^\vee$ (written $\iota_\lambda$) or by a composite form $R\in\Sym^m E^\vee$ or $\Sym^{r-1-d}E^\vee$ (written $\iota_R$).}
+  {}
+  {sec:recursive-carriers}
+\ReaderAlias{sec:recursive-carriers}{\iota_\lambda}{\iota_R}
+\ReaderAlias{sec:recursive-carriers}{\iota_\lambda}{\iota_{\lambda_j}}
+\ReaderAlias{sec:recursive-carriers}{\iota_\lambda}{\iota_{\lambda_6}}
+\ReaderAlias{sec:recursive-carriers}{\iota_\lambda}{\iota_{\lambda_r}}
+\ReaderAlias{sec:recursive-carriers}{\iota_\lambda}{\iota_{\lambda R}}
+\ReaderUse{sec:recursive-carriers}{sec:dictionary}{C_f^{(2)}}
+\ReaderSymbol{sec:recursive-carriers}{g}
+  {Witness form or contracted syndrome}{Element of $W_{f_{j-1}}$ or $\Gamma^d E$}
+  {An admissible split squarefree locator $g\in W_{f_{j-1}}$ (Definition 4.3), or a contracted syndrome $g\in\Gamma^d E$ in Proposition 4.8.}
+  {}
+  {def:coherent-polar-flag}
+\ReaderUse{sec:recursive-carriers}{sec:dictionary}{\rho}
+\ReaderUse{sec:recursive-carriers}{sec:dictionary}{\PRS}
+\ReaderSymbol{sec:recursive-carriers}{k}
+  {Base field or index}{Field or integer}
+  {The ground field $k$ of characteristic $p$ (with algebraic closure $\bar k$), and locally an integer index (binomial lower index and retained marker index $k=j,\ldots,r$ in Definition 4.3).}
+  {}
+  {sec:recursive-carriers}
+\ReaderAlias{sec:recursive-carriers}{k}{\bar k}
+\ReaderSymbol{sec:recursive-carriers}{\Omega}
+  {Field extension}{Extension of $k$}
+  {An arbitrary extension field $\Omega/k$ over which flags and contractions are evaluated.}
+  {}
+  {def:coherent-polar-flag}
+\ReaderSymbol{sec:recursive-carriers}{m}
+  {Contraction depth or binary exponent}{Integer}
+  {The number of simultaneous contractions $m=r-5$ (Definition 4.5), and locally the odd binary exponent in $q=2^m$ (discussion after Theorem 4.10).}
+  {}
+  {def:reduced-recursive-carrier}
+\ReaderSymbol{sec:recursive-carriers}{L}
+  {Cubic pencil}{Projective line in $\PP(\Sym^3 E^\vee)$}
+  {A pencil of binary cubics parametrized by its Plücker point $z=[z_0:\cdots:z_5]\in\PP^5$.}
+  {}
+  {def:terminal-bad-scheme}
+\ReaderSymbol{sec:recursive-carriers}{z}
+  {Plücker point}{Point in $\PP^5$}
+  {Projective Plücker coordinates $[z_0:\cdots:z_5]$ of a cubic pencil $L$ in Definition 4.1.}
+  {}
+  {def:terminal-bad-scheme}
+\ReaderAlias{sec:recursive-carriers}{z}{z_0}
+\ReaderAlias{sec:recursive-carriers}{z}{z_1}
+\ReaderAlias{sec:recursive-carriers}{z}{z_2}
+\ReaderAlias{sec:recursive-carriers}{z}{z_3}
+\ReaderAlias{sec:recursive-carriers}{z}{z_4}
+\ReaderAlias{sec:recursive-carriers}{z}{z_5}
+\ReaderSymbol{sec:recursive-carriers}{z_i}
+  {Plain quartic coefficient}{Element of $k$}
+  {Plain-coefficient quartic coordinate $z_i=\binom{4}{i}c_i$ of $f_c$ in Proposition 4.2.}
+  {}
+  {prop:reduced-terminal-carrier}
+\ReaderSymbol{sec:recursive-carriers}{z^*}
+  {Plücker substitution map}{Ring homomorphism on ideals}
+  {Pullback/substitution of an ideal in $\mathbb Z[z_0,\ldots,z_5]$ along the Plücker coordinates of $W_c$ in Definition 4.1.}
+  {}
+  {def:terminal-bad-scheme}
+\ReaderSymbol{sec:recursive-carriers}{\Phi_z}
+  {Off-diagonal fiber-square form}{Bidegree-$(2,2)$ polynomial}
+  {The off-diagonal incidence polynomial $\Phi_z(t,s)$ cutting out the fiber square of the cubic pencil $z$.}
+  {}
+  {def:terminal-bad-scheme}
+\ReaderSymbol{sec:recursive-carriers}{t}
+  {Root coordinate or curve parameter}{Indeterminate}
+  {First affine variable in $\Phi_z(t,s)$ (Definition 4.1) and homogeneous curve parameter in $(s^4:s^3t:st^3:t^4)$ (Proposition 4.8).}
+  {}
+  {def:terminal-bad-scheme}
+\ReaderSymbol{sec:recursive-carriers}{K}
+  {Elimination ideal}{Ideal in $\mathbb Z[z_0,\ldots,z_5]$}
+  {The integral elimination ideal cutting out the reducible-incidence locus of cubic pencils in $\PP^5$.}
+  {}
+  {def:terminal-bad-scheme}
+\ReaderSymbol{sec:recursive-carriers}{c}
+  {Terminal R5 syndrome}{Element of $\Gamma^4 E$}
+  {A redundancy-five syndrome $c=(c_0,\ldots,c_4)$ with Hankel matrix $H_c$ and kernel $W_c$.}
+  {}
+  {def:terminal-bad-scheme}
+\ReaderAlias{sec:recursive-carriers}{c}{c_i}
+\ReaderAlias{sec:recursive-carriers}{c}{c_0}
+\ReaderAlias{sec:recursive-carriers}{c}{c_1}
+\ReaderAlias{sec:recursive-carriers}{c}{c_2}
+\ReaderAlias{sec:recursive-carriers}{c}{c_3}
+\ReaderAlias{sec:recursive-carriers}{c}{c_4}
+\ReaderAlias{sec:recursive-carriers}{c}{c_{4-i}}
+\ReaderSymbol{sec:recursive-carriers}{H_c}
+  {Terminal Hankel matrix}{$2\times 4$ matrix}
+  {The two-row Hankel matrix of a redundancy-five syndrome $c$, with kernel $W_c$.}
+  {}
+  {def:terminal-bad-scheme}
+\ReaderSymbol{sec:recursive-carriers}{W_c}
+  {Terminal Hankel pencil}{Pencil in $\Sym^3 E^\vee$}
+  {The cubic pencil $\ker H_c$ associated with a redundancy-five syndrome $c$.}
+  {}
+  {def:terminal-bad-scheme}
+\ReaderSymbol{sec:recursive-carriers}{D}
+  {Terminal Hankel determinant}{Cubic polynomial in $c_0,\ldots,c_4$}
+  {The $3\times 3$ Hankel determinant $D(c)$ cutting out the rank-two locus $\cP_5=V(D)$; $D^\infty$ is the saturation.}
+  {}
+  {def:terminal-bad-scheme}
+\ReaderAlias{sec:recursive-carriers}{D}{D^\infty}
+\ReaderSymbol{sec:recursive-carriers}{I_{\mathrm{res},p}}
+  {Residual terminal ideal}{Homogeneous ideal in $k[c_0,\ldots,c_4]$}
+  {The saturated residual ideal of the terminal bad scheme away from $V(D)$.}
+  {}
+  {def:terminal-bad-scheme}
+\ReaderSymbol{sec:recursive-carriers}{V}
+  {Vanishing locus or residual ideal}{Algebraic subscheme or ideal}
+  {The projective zero locus $V(\cdot)$ (with $V_{\PP^5}$ in $\PP^5$), and in the proof of Proposition 4.2 the seven-generator residual ideal.}
+  {}
+  {def:terminal-bad-scheme}
+\ReaderAlias{sec:recursive-carriers}{V}{V_{\PP^5}}
+\ReaderSymbol{sec:recursive-carriers}{S_3}
+  {Symmetric group on three letters}{Finite group}
+  {Generic monodromy group of the degree-three pencil map off the terminal bad scheme.}
+  {}
+  {prop:reduced-terminal-carrier}
+\ReaderSymbol{sec:recursive-carriers}{u}
+  {Parameter coordinate}{Affine or projective parameter}
+  {First parameter in the residual component parametrizations of Proposition 4.2.}
+  {}
+  {prop:reduced-terminal-carrier}
+\ReaderSymbol{sec:recursive-carriers}{v}
+  {Second parameter coordinate}{Affine or projective parameter}
+  {Second parameter in the residual component parametrizations of Proposition 4.2.}
+  {}
+  {prop:reduced-terminal-carrier}
+\ReaderSymbol{sec:recursive-carriers}{w}
+  {Third parameter coordinate}{Projective parameter}
+  {Third parameter in the generic ($p\ne 2,3$) Veronese residual parametrization of Proposition 4.2.}
+  {}
+  {prop:reduced-terminal-carrier}
+\ReaderSymbol{sec:recursive-carriers}{F}
+  {First pencil generator}{Binary cubic form}
+  {First basis cubic of a pencil $L=\langle F,G\rangle$ in Definition 4.1.}
+  {}
+  {def:terminal-bad-scheme}
+\ReaderSymbol{sec:recursive-carriers}{G}
+  {Second pencil generator}{Binary cubic form}
+  {Second basis cubic of a pencil $L=\langle F,G\rangle$ in Definition 4.1.}
+  {}
+  {def:terminal-bad-scheme}
+\ReaderSymbol{sec:recursive-carriers}{\mu}
+  {Projective scalar}{Element of $\bar k$}
+  {Scalar parameter in the proof of Proposition 4.2.}
+  {}
+  {prop:reduced-terminal-carrier}
+\ReaderSymbol{sec:recursive-carriers}{J}
+  {Ideal of residual locus}{Homogeneous ideal}
+  {Auxiliary ideal in the prime-decomposition proof of Proposition 4.2.}
+  {}
+  {prop:reduced-terminal-carrier}
+\ReaderSymbol{sec:recursive-carriers}{C_3}
+  {Cyclic group of order three}{Finite group}
+  {Galois group of a geometrically cyclic cubic pencil in Proposition 4.2.}
+  {}
+  {prop:reduced-terminal-carrier}
+\ReaderSymbol{sec:recursive-carriers}{U_{f,m}}
+  {Ordered marker space}{Zariski open set in $\PP(E^\vee)^m$}
+  {Ordered pairwise distinct markers for which every successive contraction of $f$ is nonzero; $U^\circ_{f,m}$ deletes collision divisors.}
+  {}
+  {def:coherent-polar-flag}
+\ReaderAlias{sec:recursive-carriers}{U_{f,m}}{U_{f,r-5}}
+\ReaderAlias{sec:recursive-carriers}{U_{f,m}}{U^\circ_{f,m}}
+\ReaderAlias{sec:recursive-carriers}{U_{f,m}}{U^\circ_{\bar\eta_X,m}}
+\ReaderSymbol{sec:recursive-carriers}{d}
+  {Intermediate degree or R6 syndrome}{Integer or syndrome in $\Gamma^5 E$}
+  {Intermediate degree $4\le d\le r-1$ (Propositions 4.4 and 4.8), a redundancy-six syndrome $[d]$ in Theorem 4.6, or a plane-curve degree in Proposition 4.8.}
+  {}
+  {prop:maximal-lucas-union}
+\ReaderSymbol{sec:recursive-carriers}{a}
+  {Nucleus order}{Integer $0\le a<d$}
+  {Order $0\le a<d$ of the nucleus $\mathcal N_{d,a}$.}
+  {}
+  {prop:maximal-lucas-union}
+\ReaderSymbol{sec:recursive-carriers}{\ell}
+  {Pascal row index}{Integer in $\{a+1,\ldots,d\}$}
+  {Row index in the binomial-vanishing condition defining $\mathcal N_{d,a}$.}
+  {}
+  {prop:maximal-lucas-union}
+\ReaderSymbol{sec:recursive-carriers}{b}
+  {Endpoint exponent}{Positive integer}
+  {Exponent in the Lucas endpoint degree $d=p^b+1$.}
+  {}
+  {prop:maximal-lucas-union}
+\ReaderSymbol{sec:recursive-carriers}{e}
+  {Field extension degree}{Positive integer}
+  {Exponent in the finite field $\F_{p^e}$ of Proposition 4.4.}
+  {}
+  {prop:maximal-lucas-union}
+\ReaderSymbol{sec:recursive-carriers}{\widehat S_{d,p}}
+  {Pascal zero-support set}{Subset of $\{0,\ldots,d\}$}
+  {The index set $\{i:\binom{d}{i}=0\pmod p\}$ in the proof of Proposition 4.4.}
+  {}
+  {prop:maximal-lucas-union}
+\ReaderAlias{sec:recursive-carriers}{\widehat S_{d,p}}{\widehat S_{d+1,p}}
+\ReaderSymbol{sec:recursive-carriers}{I}
+  {Support index set}{Subset of $\{0,\ldots,d\}$}
+  {Coordinate support of a linear nucleus in the proof of Proposition 4.4.}
+  {}
+  {prop:maximal-lucas-union}
+\ReaderSymbol{sec:recursive-carriers}{L_d}
+  {One-step support lift operator}{Map on index sets}
+  {Maps a nucleus support $I\subset\{0,\ldots,d\}$ to its one-step coherent-lift support in $\{0,\ldots,d+1\}$.}
+  {}
+  {prop:maximal-lucas-union}
+\ReaderSymbol{sec:recursive-carriers}{\Psi_f}
+  {Terminal contraction map}{Morphism $U_{f,m}\to\PP(\Gamma^4 E)$}
+  {Sends an ordered $m$-tuple of markers to the contracted redundancy-five syndrome $[\iota_{\lambda_6}\cdots\iota_{\lambda_r}f]$.}
+  {}
+  {def:reduced-recursive-carrier}
+\ReaderAlias{sec:recursive-carriers}{\Psi_f}{\overline\Psi_f}
+\ReaderAlias{sec:recursive-carriers}{\Psi_f}{\overline\Psi_{\bar\eta_X}}
+\ReaderSymbol{sec:recursive-carriers}{\bar\eta_X}
+  {Geometric generic point}{Point of $X$}
+  {Geometric generic point of an irreducible closed subvariety $X\subset\PP(\Gamma^{r-1}E_{\bar k})$.}
+  {}
+  {def:reduced-recursive-carrier}
+\ReaderSymbol{sec:recursive-carriers}{H}
+  {Marker product form}{Binary form in $\Sym^m E^\vee$}
+  {Product of $m=r-5$ linear markers with coefficient row $h$ in the proof of Theorem 4.6.}
+  {}
+  {prop:recursive-component-selection}
+\ReaderSymbol{sec:recursive-carriers}{h}
+  {Marker coefficient row or binary form}{Vector in $k^{m+1}$ or form in $\Sym^d E^\vee$}
+  {Coefficient row of the degree-$m$ marker form $H$ in Theorem 4.6, and a binary form $h\in\Sym^d E^\vee$ in the pairing of Proposition 4.8.}
+  {}
+  {prop:recursive-component-selection}
+\ReaderSymbol{sec:recursive-carriers}{R}
+  {Projective row space or binary form}{Subspace of $\PP(\Gamma^4 E)$ or form in $\Sym^{r-1-d}E^\vee$}
+  {Projective row space $R\subset\PP(\Gamma^4 E)$ of the marker catalecticant in Theorem 4.6, and a binary form $R\in\Sym^{r-1-d}E^\vee$ in Proposition 4.8.}
+  {}
+  {prop:recursive-component-selection}
+\ReaderSymbol{sec:recursive-carriers}{\chi_f}
+  {Projective contraction map}{Rational map $\PP(\Sym^m E^\vee)\dashrightarrow\PP(\Gamma^4 E)$}
+  {Sends a degree-$m$ marker form $[H]$ to $[\iota_H f]$ in the proof of Theorem 4.6.}
+  {}
+  {prop:recursive-component-selection}
+\ReaderSymbol{sec:recursive-carriers}{d_i}
+  {Redundancy-six coordinates}{Field elements}
+  {Coordinates $(d_0,\ldots,d_5)$ of a redundancy-six syndrome in the case analysis of Theorem 4.6.}
+  {}
+  {prop:recursive-component-selection}
+\ReaderAlias{sec:recursive-carriers}{d_i}{d_0}
+\ReaderAlias{sec:recursive-carriers}{d_i}{d_1}
+\ReaderAlias{sec:recursive-carriers}{d_i}{d_2}
+\ReaderAlias{sec:recursive-carriers}{d_i}{d_3}
+\ReaderAlias{sec:recursive-carriers}{d_i}{d_4}
+\ReaderAlias{sec:recursive-carriers}{d_i}{d_5}
+\ReaderAlias{sec:recursive-carriers}{d_i}{d_{i+1}}
+\ReaderSymbol{sec:recursive-carriers}{L_f}
+  {Terminal contraction row space}{Projective subspace of $\PP(\Gamma^4 E)$}
+  {The projective image of the contraction map $R\mapsto \iota_R f$ from $\Sym^{r-5}E^\vee$ to $\Gamma^4 E$.}
+  {}
+  {prop:trapped-row-space}
+\ReaderSymbol{sec:recursive-carriers}{b_{s,t}}
+  {Cone-ruling base point}{Point in $\PP(\Gamma^4 E)$}
+  {Base point $b_{s,t}=(s^4:s^3t:0:st^3:t^4)$ of a cone ruling in the characteristic-three residual branch of Proposition 4.8.}
+  {}
+  {prop:trapped-row-space}
+\ReaderSymbol{sec:recursive-carriers}{\alpha}
+  {First linear-combination scalar}{Field element}
+  {First scalar in the characteristic-three residual branch of Proposition 4.8.}
+  {}
+  {prop:trapped-row-space}
+\ReaderSymbol{sec:recursive-carriers}{\beta}
+  {Second linear-combination scalar}{Field element}
+  {Second scalar in the characteristic-three residual branch of Proposition 4.8.}
+  {}
+  {prop:trapped-row-space}
+
+% --- Local scope: Polar rank containment (S4:473-545) ---
+\ReaderSymbol{scope:s4-polar}{n}
+  {Divided-power degree}{Integer $n\ge 3$}
+  {Arbitrary divided-power degree ($n\ge 5$ for three-row minors, $n\ge 3$ for two-row minors) in Lemma 4.7.}
+  {}
+  {lem:polar-rank-two}
+\ReaderUse{scope:s4-polar}{sec:recursive-carriers}{i}
+\ReaderSymbol{scope:s4-polar}{j}
+  {Second column index}{Integer}
+  {Second column index in the $3\times 3$ minor $\Delta_{ijk}=\det(v_i,v_j,v_k)$ ($0\le i<j<k\le n-2$) and $2\times 2$ minor $\delta_{ij}=\det(u_i,u_j)$ in Lemma 4.7.}
+  {}
+  {lem:polar-rank-two}
+\ReaderSymbol{scope:s4-polar}{k}
+  {Third column index}{Integer in $\{0,\ldots,n-2\}$}
+  {Third column index $0\le i<j<k\le n-2$ in the $3\times 3$ minor $\Delta_{ijk}=\det(v_i,v_j,v_k)$ of Lemma 4.7.}
+  {}
+  {lem:polar-rank-two}
+\ReaderSymbol{scope:s4-polar}{a}
+  {Exponent of s}{Nonnegative integer}
+  {Exponent of $s$ in the monomial $s^a t^b$ expanding polar catalecticant minors in Lemma 4.7.}
+  {}
+  {lem:polar-rank-two}
+\ReaderSymbol{scope:s4-polar}{b}
+  {Exponent of t}{Nonnegative integer}
+  {Exponent of $t$ in the monomial $s^a t^b$ expanding polar catalecticant minors in Lemma 4.7.}
+  {}
+  {lem:polar-rank-two}
+\ReaderUse{scope:s4-polar}{sec:recursive-carriers}{a_i}
+\ReaderAlias{scope:s4-polar}{a_i}{a_n}
+\ReaderAlias{scope:s4-polar}{a_i}{a_{i+1}}
+\ReaderAlias{scope:s4-polar}{a_i}{a_{i+2}}
+\ReaderUse{scope:s4-polar}{sec:recursive-carriers}{E}
+\ReaderUse{scope:s4-polar}{sec:recursive-carriers}{\Gamma^{r-1}}
+\ReaderAlias{scope:s4-polar}{\Gamma^{r-1}}{\Gamma^{n-1}}
+\ReaderUse{scope:s4-polar}{sec:recursive-carriers}{\cP_r}
+\ReaderAlias{scope:s4-polar}{\cP_r}{\cP_{n+1}}
+\ReaderUse{scope:s4-polar}{sec:recursive-carriers}{V}
+\ReaderUse{scope:s4-polar}{sec:recursive-carriers}{L_f}
+\ReaderUse{scope:s4-polar}{sec:recursive-carriers}{e_j}
+\ReaderAlias{scope:s4-polar}{e_j}{e_{n-1}}
+\ReaderUse{scope:s4-polar}{sec:introduction}{\F_q}
+\ReaderAlias{scope:s4-polar}{\F_q}{\F_2}
+\ReaderSymbol{scope:s4-polar}{g}
+  {Syndrome in degree n}{Element of $\Gamma^n E$}
+  {A divided-power syndrome $g=(a_0,\ldots,a_n)$ whose polar catalecticant minors are expanded in Lemma 4.7.}
+  {}
+  {lem:polar-rank-two}
+\ReaderSymbol{scope:s4-polar}{C_g^{(2)}}
+  {Three-row catalecticant of g}{$3\times(n-1)$ matrix}
+  {Three-row Hankel matrix of $g$ with columns $v_0,\ldots,v_{n-2}$; $C^{(2)}_{\iota_{(s,t)}g}$ is that of its $(s,t)$-polar.}
+  {}
+  {lem:polar-rank-two}
+\ReaderAlias{scope:s4-polar}{C_g^{(2)}}{C^{(2)}_{\iota_{(s,t)}g}}
+\ReaderSymbol{scope:s4-polar}{C^{(1)}_g}
+  {Two-row catalecticant of g}{$2\times n$ matrix}
+  {Two-row Hankel matrix of $g$ with columns $u_0,\ldots,u_{n-1}$; $C^{(1)}_{\iota_{(s,t)}g}$ is that of its $(s,t)$-polar.}
+  {}
+  {lem:polar-rank-two}
+\ReaderAlias{scope:s4-polar}{C^{(1)}_g}{C^{(1)}_{\iota_{(s,t)}g}}
+\ReaderSymbol{scope:s4-polar}{v_i}
+  {Three-row catalecticant column}{Vector in $k^3$}
+  {The $i$-th column $(a_i,a_{i+1},a_{i+2})^{\mathsf T}$ of $C_g^{(2)}$.}
+  {}
+  {lem:polar-rank-two}
+\ReaderAlias{scope:s4-polar}{v_i}{v_0}
+\ReaderAlias{scope:s4-polar}{v_i}{v_j}
+\ReaderAlias{scope:s4-polar}{v_i}{v_k}
+\ReaderAlias{scope:s4-polar}{v_i}{v_{i+1}}
+\ReaderAlias{scope:s4-polar}{v_i}{v_{n-2}}
+\ReaderSymbol{scope:s4-polar}{u_i}
+  {Two-row catalecticant column}{Vector in $k^2$}
+  {The $i$-th column $(a_i,a_{i+1})^{\mathsf T}$ of $C^{(1)}_g$.}
+  {}
+  {lem:polar-rank-two}
+\ReaderAlias{scope:s4-polar}{u_i}{u_0}
+\ReaderAlias{scope:s4-polar}{u_i}{u_j}
+\ReaderAlias{scope:s4-polar}{u_i}{u_{i+1}}
+\ReaderAlias{scope:s4-polar}{u_i}{u_{n-1}}
+\ReaderSymbol{scope:s4-polar}{w_i}
+  {Polarized catalecticant column}{Vector $sv_i+tv_{i+1}$ or $su_i+tu_{i+1}$}
+  {The $i$-th column of the three-row catalecticant $C^{(2)}_{\iota_{(s,t)}g}$ ($sv_i+tv_{i+1}$) or two-row catalecticant $C^{(1)}_{\iota_{(s,t)}g}$ ($su_i+tu_{i+1}$, up to $w_{n-2}$).}
+  {}
+  {lem:polar-rank-two}
+\ReaderAlias{scope:s4-polar}{w_i}{w_0}
+\ReaderAlias{scope:s4-polar}{w_i}{w_1}
+\ReaderAlias{scope:s4-polar}{w_i}{w_j}
+\ReaderAlias{scope:s4-polar}{w_i}{w_{j-1}}
+\ReaderAlias{scope:s4-polar}{w_i}{w_k}
+\ReaderAlias{scope:s4-polar}{w_i}{w_{n-3}}
+\ReaderAlias{scope:s4-polar}{w_i}{w_{n-2}}
+\ReaderSymbol{scope:s4-polar}{\Delta_{ijk}}
+  {Three-by-three catalecticant minor}{Determinant $\det(v_i,v_j,v_k)$}
+  {Maximal minor of $C_g^{(2)}$ cutting out the rank-two locus $\cP_{n+1}$.}
+  {}
+  {lem:polar-rank-two}
+\ReaderAlias{scope:s4-polar}{\Delta_{ijk}}{\Delta}
+\ReaderAlias{scope:s4-polar}{\Delta_{ijk}}{\Delta_{0,j,n-2}}
+\ReaderAlias{scope:s4-polar}{\Delta_{ijk}}{\Delta_{0,2,n-3}}
+\ReaderAlias{scope:s4-polar}{\Delta_{ijk}}{\Delta_{0,1,n-2}}
+\ReaderAlias{scope:s4-polar}{\Delta_{ijk}}{\Delta_{1,j-1,n-2}}
+\ReaderAlias{scope:s4-polar}{\Delta_{ijk}}{\Delta_{1,j,n-3}}
+\ReaderAlias{scope:s4-polar}{\Delta_{ijk}}{\Delta_{i,j,k+1}}
+\ReaderAlias{scope:s4-polar}{\Delta_{ijk}}{\Delta_{i,j+1,k}}
+\ReaderAlias{scope:s4-polar}{\Delta_{ijk}}{\Delta_{i+1,j,k}}
+\ReaderAlias{scope:s4-polar}{\Delta_{ijk}}{\Delta_{i,j+1,k+1}}
+\ReaderAlias{scope:s4-polar}{\Delta_{ijk}}{\Delta_{i+1,j,k+1}}
+\ReaderAlias{scope:s4-polar}{\Delta_{ijk}}{\Delta_{i+1,j+1,k}}
+\ReaderAlias{scope:s4-polar}{\Delta_{ijk}}{\Delta_{i+1,j+1,k+1}}
+\ReaderSymbol{scope:s4-polar}{\delta_{ij}}
+  {Two-by-two catalecticant minor}{Determinant $\det(u_i,u_j)$}
+  {Minor of $C^{(1)}_g$ cutting out the normal rational curve.}
+  {}
+  {lem:polar-rank-two}
+\ReaderAlias{scope:s4-polar}{\delta_{ij}}{\delta_{0,n-1}}
+\ReaderAlias{scope:s4-polar}{\delta_{ij}}{\delta_{1,n-2}}
+\ReaderAlias{scope:s4-polar}{\delta_{ij}}{\delta_{i,j+1}}
+\ReaderAlias{scope:s4-polar}{\delta_{ij}}{\delta_{i+1,j}}
+\ReaderAlias{scope:s4-polar}{\delta_{ij}}{\delta_{i+1,j+1}}
+\ReaderSymbol{scope:s4-polar}{s}
+  {First polar parameter}{Indeterminate}
+  {First coordinate in the polar contraction $\iota_{(s,t)}g$.}
+  {}
+  {lem:polar-rank-two}
+\ReaderSymbol{scope:s4-polar}{t}
+  {Second polar parameter}{Indeterminate}
+  {Second coordinate in the polar contraction $\iota_{(s,t)}g$.}
+  {}
+  {lem:polar-rank-two}
+\ReaderSymbol{scope:s4-polar}{\iota_{(s,t)}}
+  {Parametrized polar contraction}{Linear map $\Gamma^n E\to\Gamma^{n-1}E$}
+  {Contraction of $g$ by the variable linear form with coordinates $(s,t)$.}
+  {}
+  {lem:polar-rank-two}
+\ReaderSymbol{scope:s4-polar}{J_n}
+  {Polar minor ideal}{Ideal over $\mathbb Z$}
+  {Ideal generated by the $s,t$-coefficients of all $3\times 3$ minors of $C^{(2)}_{\iota_{(s,t)}g}$.}
+  {}
+  {lem:polar-rank-two}
+
+% --- Local scope: Persistent count and orbit law (S4:639-679) ---
+\ReaderUse{scope:s4-orbits}{paper-start}{r}
+\ReaderUse{scope:s4-orbits}{paper-start}{q}
+\ReaderUse{scope:s4-orbits}{sec:introduction}{p}
+\ReaderSymbol{scope:s4-orbits}{\F_q}
+  {Finite field of order q}{Finite field}
+  {The finite field $\F_q$ of order $q$ and characteristic $p$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{scope:s4-orbits}{\F_{q^2}^{\times}}
+  {Quadratic extension multiplicative group}{Group}
+  {Multiplicative group $\F_{q^2}^\times$ containing the norm-one torus $T=\{z\in\F_{q^2}^\times : z^{q+1}=1\}$ in Proposition 4.9.}
+  {}
+  {prop:persistent-count-orbits}
+\ReaderUse{scope:s4-orbits}{sec:introduction}{\cP_r}
+\ReaderUse{scope:s4-orbits}{sec:introduction}{W_f}
+\ReaderUse{scope:s4-orbits}{sec:dictionary}{n}
+\ReaderSymbol{scope:s4-orbits}{T}
+  {Norm-one torus}{Subgroup of $\F_{q^2}^\times$}
+  {The norm-one subgroup $T=\{z\in\F_{q^2}^\times : z^{q+1}=1\}$ acting on conjugate-secant syndromes; $T^n$ is its $n$-th power subgroup.}
+  {}
+  {prop:persistent-count-orbits}
+\ReaderAlias{scope:s4-orbits}{T}{T^n}
+\ReaderSymbol{scope:s4-orbits}{z}
+  {Torus or tangent coordinate}{Element of $T$ or $\F_q$}
+  {Element of $T$ indexing conjugate-secant orbits $[z]\in T/T^n$, or affine coordinate on a tangent fiber.}
+  {}
+  {prop:persistent-count-orbits}
+\ReaderSymbol{scope:s4-orbits}{u}
+  {Unipotent shift parameter}{Element of $\F_q$}
+  {Translation parameter in the tangent-fiber stabilizer action $z\mapsto z+nu$.}
+  {}
+  {prop:persistent-count-orbits}
+\ReaderSymbol{scope:s4-orbits}{\PGL_2}
+  {Projective linear group}{Group}
+  {The group $\PGL_2(q)$ acting on $\PP^1(\F_q)$ and on the syndrome strata of $\cP_r(\F_q)$.}
+  {}
+  {prop:persistent-count-orbits}
+
+% --- Section 5: Simultaneous contraction and marker escape ---
+\ReaderUse{sec:simultaneous-contraction}{paper-start}{r}
+\ReaderUse{sec:simultaneous-contraction}{paper-start}{q}
+\ReaderUse{sec:simultaneous-contraction}{paper-start}{A}
+\ReaderUse{sec:simultaneous-contraction}{paper-start}{s}
+\ReaderUse{sec:simultaneous-contraction}{paper-start}{S}
+\ReaderUse{sec:simultaneous-contraction}{sec:introduction}{p}
+\ReaderUse{sec:simultaneous-contraction}{sec:introduction}{\F_q}
+\ReaderAlias{sec:simultaneous-contraction}{\F_q}{\F_q^m}
+\ReaderUse{sec:simultaneous-contraction}{sec:introduction}{\PP}
+\ReaderUse{sec:simultaneous-contraction}{sec:introduction}{f}
+\ReaderUse{sec:simultaneous-contraction}{sec:introduction}{\cE_{r,p}}
+\ReaderUse{sec:simultaneous-contraction}{sec:introduction}{Q^*_{r,s}}
+\ReaderUse{sec:simultaneous-contraction}{sec:introduction}{O}
+\ReaderUse{sec:simultaneous-contraction}{sec:introduction}{W_f}
+\ReaderAlias{sec:simultaneous-contraction}{W_f}{W_{\iota_Rf}}
+\ReaderAlias{sec:simultaneous-contraction}{W_f}{W_b}
+\ReaderUse{sec:simultaneous-contraction}{sec:dictionary}{E}
+\ReaderUse{sec:simultaneous-contraction}{sec:dictionary}{E^\vee}
+\ReaderUse{sec:simultaneous-contraction}{sec:dictionary}{\Gamma^{r-1}}
+\ReaderAlias{sec:simultaneous-contraction}{\Gamma^{r-1}}{\Gamma^{r-1-m}}
+\ReaderUse{sec:simultaneous-contraction}{sec:dictionary}{\Sym^{r-2}}
+\ReaderAlias{sec:simultaneous-contraction}{\Sym^{r-2}}{\Sym^m}
+\ReaderAlias{sec:simultaneous-contraction}{\Sym^{r-2}}{\Sym^{r-1-m}}
+\ReaderAlias{sec:simultaneous-contraction}{\Sym^{r-2}}{\Sym^{r-2-m}}
+\ReaderUse{sec:simultaneous-contraction}{sec:dictionary}{i}
+\ReaderUse{sec:simultaneous-contraction}{sec:dictionary}{j}
+\ReaderUse{sec:simultaneous-contraction}{sec:dictionary}{\lambda}
+\ReaderAlias{sec:simultaneous-contraction}{\lambda}{\lambda_m}
+\ReaderSymbol{sec:simultaneous-contraction}{\iota_\lambda}
+  {Composite polar contraction}{Linear map $\Gamma^{r-1}E\to\Gamma^{r-1-m}E$}
+  {Contraction $\iota_R f\in\Gamma^{r-1-m}E$ by $R\in\Sym^m E^\vee$ ($0\le m\le r-2$) defined by $\langle\iota_R f,h\rangle=\langle f,Rh\rangle$, with $\iota_\lambda$ for a single linear marker $\lambda\in E^\vee$.}
+  {}
+  {eq:composite-contraction}
+\ReaderAlias{sec:simultaneous-contraction}{\iota_\lambda}{\iota_R}
+\ReaderAlias{sec:simultaneous-contraction}{\iota_\lambda}{\iota_{\lambda_1\cdots\lambda_m}}
+\ReaderSymbol{sec:simultaneous-contraction}{m}
+  {Contraction depth or number of variables}{Nonnegative integer}
+  {Contraction degree $0\le m\le r-2$ in Proposition 5.1, number of variables in Lemma 5.2, and $m=r-5$ from Lemma 5.3 onward.}
+  {}
+  {thm:composite-contraction}
+\ReaderUse{sec:simultaneous-contraction}{sec:recursive-carriers}{D}
+\ReaderUse{sec:simultaneous-contraction}{sec:recursive-carriers}{I_{\mathrm{res},p}}
+\ReaderUse{sec:simultaneous-contraction}{sec:recursive-carriers}{V}
+\ReaderUse{sec:simultaneous-contraction}{sec:recursive-carriers}{L_f}
+\ReaderUse{sec:simultaneous-contraction}{sec:recursive-carriers}{\cP_r}
+\ReaderUse{sec:simultaneous-contraction}{sec:recursive-carriers}{S_3}
+\ReaderSymbol{sec:simultaneous-contraction}{R}
+  {Composite marker polynomial}{Binary form in $\Sym^m E^\vee$}
+  {Product $R=\lambda_1\cdots\lambda_m$ of $m$ linear markers used to contract $f$ to $\iota_R f$.}
+  {}
+  {thm:composite-contraction}
+\ReaderSymbol{sec:simultaneous-contraction}{h}
+  {Lower-level witness form or coefficient row}{Element of $\Sym^{r-2-m}E^\vee$ or $k^{m+1}$}
+  {A form in $W_{\iota_R f}$ lifting to $Rh\in W_f$ (Proposition 5.1), and the coefficient row of $R$ in Lemma 5.3.}
+  {}
+  {thm:composite-contraction}
+\ReaderSymbol{sec:simultaneous-contraction}{P}
+  {Nonzero selector polynomial}{Polynomial in $\F_q[x_1,\ldots,x_m]$}
+  {A nonzero polynomial with per-variable degree $\deg_{x_i}P\le d$ avoided on the Vandermonde grid in Lemma 5.2.}
+  {}
+  {lem:vandermonde-grid}
+\ReaderSymbol{sec:simultaneous-contraction}{d}
+  {Per-variable degree bound}{Nonnegative integer}
+  {Upper bound on each individual variable degree $\deg_{x_i}P\le d$ in Lemma 5.2.}
+  {}
+  {lem:vandermonde-grid}
+\ReaderSymbol{sec:simultaneous-contraction}{x_i}
+  {Polynomial variables}{Indeterminates $x_1,\ldots,x_m$}
+  {Affine coordinates on $\F_q^m$ in the Vandermonde nonvanishing Lemma 5.2.}
+  {}
+  {lem:vandermonde-grid}
+\ReaderAlias{sec:simultaneous-contraction}{x_i}{x_1}
+\ReaderAlias{sec:simultaneous-contraction}{x_i}{x_j}
+\ReaderAlias{sec:simultaneous-contraction}{x_i}{x_m}
+\ReaderSymbol{sec:simultaneous-contraction}{A_0}
+  {Forbidden affine coordinates}{Subset of $\F_q$}
+  {Set of at most $s$ forbidden affine points in Lemma 5.2.}
+  {}
+  {lem:vandermonde-grid}
+\ReaderSymbol{sec:simultaneous-contraction}{a}
+  {Grid tuple or forbidden element}{Tuple in $(\F_q\setminus A_0)^m$ or element of $A_0$}
+  {Distinct affine marker tuple $(a_1,\ldots,a_m)$ avoiding $A_0$ with $P(a)\ne 0$, and an element $a\in A_0$ in the proof of Lemma 5.2.}
+  {}
+  {lem:vandermonde-grid}
+\ReaderAlias{sec:simultaneous-contraction}{a}{a_1}
+\ReaderAlias{sec:simultaneous-contraction}{a}{a_m}
+\ReaderSymbol{sec:simultaneous-contraction}{F_f}
+  {Terminal selector polynomial}{Homogeneous form on $L_f$}
+  {Form of degree at most $6$ (at most $4$ if $p=2$) vanishing on $L_f\cap\mathcal B_{5,p}^{\mathrm{red}}$ and nonzero on $L_f$.}
+  {}
+  {lem:terminal-selector}
+\ReaderSymbol{sec:simultaneous-contraction}{F}
+  {Base field}{Field}
+  {The ground field $F$ in the setup of composite contraction (Proposition 5.1).}
+  {}
+  {sec:simultaneous-contraction}
+\ReaderSymbol{sec:simultaneous-contraction}{S_f}
+  {Marker selector polynomial}{Multihomogeneous polynomial}
+  {Multihomogeneous pullback of $F_f$ to marker coordinates in Lemma 5.3 and Theorem 5.4.}
+  {}
+  {lem:terminal-selector}
+\ReaderSymbol{sec:simultaneous-contraction}{G}
+  {Residual-factor polynomial}{Polynomial in $I_{\mathrm{res},p}$}
+  {Auxiliary generator in the proof of Lemma 5.3.}
+  {}
+  {lem:terminal-selector}
+\ReaderSymbol{sec:simultaneous-contraction}{b}
+  {Contracted terminal syndrome}{Element of $\Gamma^4 E$}
+  {The contracted redundancy-five syndrome $b=\iota_R f$ in Theorem 5.4.}
+  {}
+  {thm:simultaneous-marker-escape}
+\ReaderSymbol{sec:simultaneous-contraction}{B_p}
+  {Branch-point budget}{Integer}
+  {Upper bound on the R5 branch-point contribution ($12$ in general, $6$ in characteristic two) in Theorem 5.4.}
+  {}
+  {thm:simultaneous-marker-escape}
+\ReaderSymbol{sec:simultaneous-contraction}{\Delta}
+  {Threshold discriminant shift}{Integer}
+  {The parameter $6(r+s)-18$ (or $6(r+s)-24$ when $p=2$) in the proof of Theorem 5.4.}
+  {}
+  {thm:simultaneous-marker-escape}
+
+% =====================================================================
+% Scope 3: Section 6 (sec:high-weight-cosets and scope:s6-nmds)
+% =====================================================================
+
+% --- Section 6: High-weight cosets and one-column extensions ---
+\ReaderUse{sec:high-weight-cosets}{paper-start}{r}
+\ReaderUse{sec:high-weight-cosets}{paper-start}{q}
+\ReaderUse{sec:high-weight-cosets}{paper-start}{A}
+\ReaderUse{sec:high-weight-cosets}{paper-start}{s}
+\ReaderUse{sec:high-weight-cosets}{paper-start}{S}
+\ReaderUse{sec:high-weight-cosets}{sec:introduction}{p}
+\ReaderUse{sec:high-weight-cosets}{sec:introduction}{m}
+\ReaderUse{sec:high-weight-cosets}{sec:introduction}{\F_q}
+\ReaderAlias{sec:high-weight-cosets}{\F_q}{\F_4}
+\ReaderAlias{sec:high-weight-cosets}{\F_q}{\F_{16}}
+\ReaderUse{sec:high-weight-cosets}{sec:introduction}{\PP}
+\ReaderUse{sec:high-weight-cosets}{sec:introduction}{f}
+\ReaderUse{sec:high-weight-cosets}{sec:introduction}{d_S}
+\ReaderAlias{sec:high-weight-cosets}{d_S}{d_{gS}}
+\ReaderAlias{sec:high-weight-cosets}{d_S}{d_{\PP^1(\F_q)}}
+\ReaderUse{sec:high-weight-cosets}{sec:introduction}{d}
+\ReaderUse{sec:high-weight-cosets}{sec:introduction}{H_S}
+\ReaderUse{sec:high-weight-cosets}{sec:introduction}{\widehat C_f}
+\ReaderUse{sec:high-weight-cosets}{sec:introduction}{\cP_r}
+\ReaderUse{sec:high-weight-cosets}{sec:introduction}{\cM^{\max}_{r,p}}
+\ReaderUse{sec:high-weight-cosets}{sec:introduction}{\cE_{r,p}}
+\ReaderUse{sec:high-weight-cosets}{sec:introduction}{e_j}
+\ReaderAlias{sec:high-weight-cosets}{e_j}{e_{3+j}}
+\ReaderUse{sec:high-weight-cosets}{sec:introduction}{Q^*_{r,s}}
+\ReaderUse{sec:high-weight-cosets}{sec:introduction}{Q^{(2)}_{r,s}}
+\ReaderUse{sec:high-weight-cosets}{sec:introduction}{N_r}
+\ReaderUse{sec:high-weight-cosets}{sec:introduction}{N_{r-1}}
+\ReaderUse{sec:high-weight-cosets}{sec:introduction}{\varepsilon_{r,q}}
+\ReaderUse{sec:high-weight-cosets}{sec:introduction}{W_f}
+\ReaderAlias{sec:high-weight-cosets}{W_f}{W_{e_3}}
+\ReaderUse{sec:high-weight-cosets}{sec:introduction}{t}
+\ReaderUse{sec:high-weight-cosets}{sec:dictionary}{E}
+\ReaderUse{sec:high-weight-cosets}{sec:dictionary}{x}
+\ReaderAlias{sec:high-weight-cosets}{x}{x^{[3]}}
+\ReaderUse{sec:high-weight-cosets}{sec:dictionary}{y}
+\ReaderAlias{sec:high-weight-cosets}{y}{y^{[3]}}
+\ReaderSymbol{sec:high-weight-cosets}{\lambda}
+  {Scaling scalar or linear form}{Element of $\F_q^\times$ or $E^\vee$}
+  {Nonzero scalar in the $\operatorname{GL}(E)$-action $y\mapsto\lambda y$ (Proposition 6.1) and a linear form in $E^\vee$.}
+  {}
+  {prop:binary-carrier-support}
+\ReaderUse{sec:high-weight-cosets}{sec:dictionary}{a_i}
+\ReaderUse{sec:high-weight-cosets}{sec:dictionary}{\nu}
+\ReaderAlias{sec:high-weight-cosets}{\nu}{\nu_{r-1}}
+\ReaderUse{sec:high-weight-cosets}{sec:dictionary}{C_f^{(2)}}
+\ReaderAlias{sec:high-weight-cosets}{C_f^{(2)}}{C_{e_3}^{(2)}}
+\ReaderUse{sec:high-weight-cosets}{sec:dictionary}{j}
+\ReaderUse{sec:high-weight-cosets}{scope:s4-orbits}{\PGL_2}
+\ReaderSymbol{sec:high-weight-cosets}{T}
+  {Support subset}{Subset of $S$}
+  {A subset $T\subseteq S$ of curve points whose span contains the syndrome $f$.}
+  {}
+  {sec:high-weight-cosets}
+\ReaderSymbol{sec:high-weight-cosets}{g}
+  {Projective transformation}{Element of $\PGL_2(q)$}
+  {Group element transporting a binary carrier syndrome to $[e_3]$ or moving a point of $S$ to $\infty$.}
+  {}
+  {prop:binary-carrier-support}
+\ReaderSymbol{sec:high-weight-cosets}{a}
+  {Scalar coordinate or evaluation point}{Element of $\F_q$ or point of $\PP^1(\F_q)$}
+  {Point $a\in S$ (in $w_a\nu_{r-1}(a)$) or $a\in A$ (in Theorem 1.1 proof), and scalar parameter in $x\mapsto x+ay$ and $ae_2+be_3$.}
+  {}
+  {sec:high-weight-cosets}
+\ReaderSymbol{sec:high-weight-cosets}{b}
+  {Second scalar coordinate}{Element of $\F_q$}
+  {Second scalar in $f=ae_2+be_3$ showing disjointness of $\cM^{\max}_{6,2}$ from $\cP_6$.}
+  {}
+  {sec:high-weight-cosets}
+\ReaderSymbol{sec:high-weight-cosets}{c}
+  {Coset shift}{Element of $\F_q$}
+  {Shift element parametrizing the $q/4$ additive cosets $c+\F_4$ in $\F_q$ when $m$ is even.}
+  {}
+  {prop:binary-carrier-support}
+\ReaderSymbol{sec:high-weight-cosets}{\cN_3}
+  {Binary R6 nucleus line}{Projective line in $\PP^5$}
+  {The characteristic-two redundancy-six nucleus line $\cM^{\max}_{6,2}=\PP\langle e_2,e_3\rangle$.}
+  {}
+  {prop:binary-carrier-support}
+\ReaderSymbol{sec:high-weight-cosets}{w_a}
+  {Column multiplier}{Nonzero scalar in $\F_q^\times$}
+  {Nonzero GRS column multiplier scaling $\nu_{r-1}(a)$ for $a\in S$ in the parity-check matrix $H_S$.}
+  {}
+  {sec:high-weight-cosets}
+
+% --- Local scope: Family-aggregate NMDS enumerators (S6:262-352) ---
+\ReaderUse{scope:s6-nmds}{paper-start}{r}
+\ReaderUse{scope:s6-nmds}{paper-start}{q}
+\ReaderUse{scope:s6-nmds}{paper-start}{A}
+\ReaderUse{scope:s6-nmds}{paper-start}{s}
+\ReaderUse{scope:s6-nmds}{paper-start}{S}
+\ReaderUse{scope:s6-nmds}{sec:introduction}{f}
+\ReaderUse{scope:s6-nmds}{sec:introduction}{\widehat C_f}
+\ReaderSymbol{scope:s6-nmds}{i}
+  {Weight-offset index}{Integer in $\{1,\ldots,K\}$}
+  {Weight-offset index in the NMDS weight-distribution coefficient $A_{r+i}(\widehat C_f)$ of Theorem 6.3.}
+  {}
+  {thm:family-aggregate-nmds}
+\ReaderSymbol{scope:s6-nmds}{j}
+  {Codeword weight or summation index}{Integer}
+  {Codeword weight $0\le j\le L$ (in particular $1\le j<r$) in $\mathcal A_j^{\mathcal F}$ and inner summation index $0\le j\le i-1$ in Theorem 6.3.}
+  {}
+  {thm:family-aggregate-nmds}
+\ReaderUse{scope:s6-nmds}{sec:dictionary}{\nu}
+\ReaderAlias{scope:s6-nmds}{\nu}{\nu_m}
+\ReaderUse{scope:s6-nmds}{sec:high-weight-cosets}{T}
+\ReaderSymbol{scope:s6-nmds}{m}
+  {Divided-power degree}{Integer $r-1$}
+  {The degree $m=r-1$ of the normal rational curve $\nu_m$ and size of minimal supports $T\subseteq S$.}
+  {}
+  {thm:family-aggregate-nmds}
+\ReaderSymbol{scope:s6-nmds}{N}
+  {Evaluation-set size}{Integer $q+1-s$}
+  {Cardinality $N=|S|=q+1-s$ of the surviving evaluation set.}
+  {}
+  {thm:family-aggregate-nmds}
+\ReaderSymbol{scope:s6-nmds}{L}
+  {Extension code length}{Integer $N+1$}
+  {Length $L=N+1$ of each one-column NMDS extension $\widehat C_f$.}
+  {}
+  {thm:family-aggregate-nmds}
+\ReaderSymbol{scope:s6-nmds}{K}
+  {Extension code dimension}{Integer $L-r$}
+  {Dimension $K=L-r$ of each one-column NMDS extension $\widehat C_f$.}
+  {}
+  {thm:family-aggregate-nmds}
+\ReaderSymbol{scope:s6-nmds}{\mu_S}
+  {Minimum-support count}{Nonnegative integer}
+  {For a syndrome $f$, $\mu_S(f)$ counts $m$-subsets $T\subseteq S$ with $f\in\langle\nu_m(T)\rangle$.}
+  {}
+  {eq:nmds-minimum-coefficient}
+\ReaderSymbol{scope:s6-nmds}{A_r}
+  {Code weight-distribution coefficient}{Nonnegative integer}
+  {Number of codewords of the indicated weight ($A_r$, $A_j$, $A_{r+i}$) in $\widehat C_f$.}
+  {}
+  {eq:nmds-minimum-coefficient}
+\ReaderAlias{scope:s6-nmds}{A_r}{A_j}
+\ReaderAlias{scope:s6-nmds}{A_r}{A_{r+i}}
+\ReaderSymbol{scope:s6-nmds}{\mathcal A_j^{\mathcal F}}
+  {Family-aggregate weight-distribution sum}{Nonnegative integer}
+  {Sum of weight-$j$ codeword counts $A_j(\widehat C_f)$ over all projective directions $[f]\in\mathcal F$ in Theorem 6.3 ($\mathcal A_r^{\mathcal F}$ for minimum weight $r$).}
+  {}
+  {thm:family-aggregate-nmds}
+\ReaderAlias{scope:s6-nmds}{\mathcal A_j^{\mathcal F}}{\mathcal A_r^{\mathcal F}}
+\ReaderSymbol{scope:s6-nmds}{M_{\mathcal F}}
+  {NMDS family size}{Nonnegative integer}
+  {Number of projective syndrome directions in the NMDS family $\mathcal F\in\{\mathrm{Tan},\mathrm{Conj},\mathrm{Split}_A\}$.}
+  {}
+  {thm:family-aggregate-nmds}
+\ReaderAlias{scope:s6-nmds}{M_{\mathcal F}}{M_{\mathrm{Tan}}}
+\ReaderAlias{scope:s6-nmds}{M_{\mathcal F}}{M_{\mathrm{Conj}}}
+\ReaderAlias{scope:s6-nmds}{M_{\mathcal F}}{M_{\mathrm{Split}_A}}
+\ReaderSymbol{scope:s6-nmds}{B_{\mathcal F}}
+  {Family support-incidence sum}{Nonnegative integer}
+  {Total sum $\sum_{[f]\in\mathcal F}\mu_S(f)$ of minimum-support counts over the family $\mathcal F$.}
+  {}
+  {thm:family-aggregate-nmds}
+\ReaderSymbol{scope:s6-nmds}{H_T}
+  {Support hyperplane}{Hyperplane in $\PP^m$}
+  {The hyperplane spanned by $\nu_m(T)$ for an $m$-subset $T\subseteq S$ in the proof of Theorem 6.3.}
+  {}
+  {thm:family-aggregate-nmds}
+\ReaderSymbol{scope:s6-nmds}{a}
+  {Tangency point}{Point of $\PP^1(\F_q)$}
+  {Point of tangency on the normal rational curve in the tangent-incidence count of Theorem 6.3.}
+  {}
+  {thm:family-aggregate-nmds}
+
+% =====================================================================
+% Scope 4: Section 7 (sec:r5, Redundancy five)
+% =====================================================================
+
+\ReaderUse{sec:r5}{paper-start}{q}
+\ReaderSymbol{sec:r5}{r}
+  {Redundancy or double root}{Integer $5$ or point of $\PP^1$}
+  {Code redundancy $r=5$ throughout Section 7, and locally a double root $r$ in the proof of Proposition 7.6.}
+  {}
+  {sec:r5}
+\ReaderUse{sec:r5}{sec:introduction}{\F_q}
+\ReaderUse{sec:r5}{sec:introduction}{\PP}
+\ReaderUse{sec:r5}{sec:introduction}{f}
+\ReaderAlias{sec:r5}{f}{f_a}
+\ReaderUse{sec:r5}{sec:introduction}{W_f}
+\ReaderAlias{sec:r5}{W_f}{W_n}
+\ReaderAlias{sec:r5}{W_f}{W_{f_a}}
+\ReaderUse{sec:r5}{sec:introduction}{e_j}
+\ReaderAlias{sec:r5}{e_j}{e_4}
+\ReaderUse{sec:r5}{sec:dictionary}{E^\vee}
+\ReaderUse{sec:r5}{sec:dictionary}{\Sym^{r-2}}
+\ReaderAlias{sec:r5}{\Sym^{r-2}}{\Sym^3}
+\ReaderUse{sec:r5}{sec:dictionary}{a_i}
+\ReaderAlias{sec:r5}{a_i}{a_4}
+\ReaderUse{sec:r5}{sec:dictionary}{i}
+\ReaderUse{sec:r5}{sec:dictionary}{X}
+\ReaderUse{sec:r5}{sec:dictionary}{Y}
+\ReaderUse{sec:r5}{sec:dictionary}{H_f}
+\ReaderUse{sec:r5}{sec:dictionary}{Q}
+\ReaderSymbol{sec:r5}{\lambda}
+  {Linear form or rational function}{Element of $E^\vee$ or $\F_q(x)^\times$}
+  {Linear form in $E^\vee$, and locally a nonzero rational function $\lambda\in\F_q(x)^\times$ in the proof of Proposition 7.13.}
+  {}
+  {sec:r5}
+\ReaderAlias{sec:r5}{\lambda}{\lambda_1}
+\ReaderAlias{sec:r5}{\lambda}{\lambda_2}
+\ReaderUse{sec:r5}{sec:dictionary}{\nu}
+\ReaderUse{sec:r5}{sec:dictionary}{\PRS}
+\ReaderAlias{sec:r5}{\PRS}{\PRS_{\F_8}}
+\ReaderUse{sec:r5}{sec:dictionary}{\rho}
+\ReaderUse{sec:r5}{sec:recursive-carriers}{S_3}
+\ReaderUse{sec:r5}{sec:recursive-carriers}{C_3}
+\ReaderUse{sec:r5}{scope:s4-orbits}{\PGL_2}
+\ReaderSymbol{sec:r5}{T}
+  {First homogeneous binary variable}{Indeterminate}
+  {First coordinate in binary cubics and quartics in $(T,U)$ (e.g. $T^3$, $T^i U^{4-i}$).}
+  {}
+  {sec:r5}
+\ReaderSymbol{sec:r5}{U}
+  {Second homogeneous binary variable}{Indeterminate}
+  {Second coordinate in binary cubics and quartics in $(T,U)$.}
+  {}
+  {sec:r5}
+\ReaderSymbol{sec:r5}{x}
+  {Root coordinate on projective line}{Coordinate on $\PP^1$}
+  {Root coordinate $x\in\PP^1$ indexing the unique pencil cubic $g_x\in W_f$ vanishing at $x$ and the base of $Y_f\to\PP^1$.}
+  {}
+  {prop:r5-count}
+\ReaderSymbol{sec:r5}{t}
+  {Root coordinate}{Coordinate on $\PP^1$}
+  {Affine root variable on $\PP^1$ in the incidence curve $X_f$ ($t_1,t_2$ on the fiber square $Y_f$).}
+  {}
+  {prop:r5-incidence}
+\ReaderAlias{sec:r5}{t}{t_1}
+\ReaderAlias{sec:r5}{t}{t_2}
+\ReaderSymbol{sec:r5}{X_f}
+  {Cubic incidence curve}{Curve in $\PP^1\times\PP^1$}
+  {The bidegree-$(1,3)$ incidence curve $\{([u:v],t):uc_1(t)+vc_2(t)=0\}\subset\PP^1\times\PP^1$ of the trivial-gcd R5 pencil $W_f$.}
+  {}
+  {prop:r5-incidence}
+\ReaderSymbol{sec:r5}{Y_f}
+  {Off-diagonal fiber square}{Curve of bidegree $(2,2)$}
+  {The off-diagonal fiber square of $\phi_f\colon\PP^1\to\PP^1$; geometrically integral of arithmetic genus one when $W_f$ has $S_3$ monodromy.}
+  {}
+  {prop:r5-incidence}
+\ReaderSymbol{sec:r5}{\phi_f}
+  {Degree-three pencil map}{Morphism $\PP^1\to\PP^1$}
+  {The degree-three rational map sending a root $t$ to the unique member of $W_f$ vanishing at $t$.}
+  {}
+  {prop:r5-incidence}
+\ReaderSymbol{sec:r5}{h_x}
+  {Residual binary quadratic}{Binary quadratic in $\Sym^2 E^\vee$}
+  {The residual quadratic factor in $g_x=\ell_x h_x$ for the pencil cubic $g_x$ vanishing at $x$ (Propositions 7.6 and 7.13).}
+  {}
+  {prop:r5-count}
+\ReaderSymbol{sec:r5}{g_x}
+  {Pencil cubic vanishing at x}{Binary cubic in $W_f$}
+  {The unique binary cubic in $W_f$ vanishing at $x\in\PP^1$ (Proposition 7.6).}
+  {}
+  {prop:r5-count}
+\ReaderSymbol{sec:r5}{N_f}
+  {Split-cubic count}{Nonnegative integer}
+  {Number of projective members of $W_f(\F_q)$ that split into three distinct $\F_q$-rational roots.}
+  {}
+  {prop:r5-count}
+\ReaderSymbol{sec:r5}{d_2}
+  {Double-root member count}{Nonnegative integer}
+  {Number of $\F_q$-rational members of $W_f$ with one double root and one simple root (Proposition 7.6).}
+  {}
+  {prop:r5-count}
+\ReaderSymbol{sec:r5}{d_3}
+  {Total-ramification fiber count}{Nonnegative integer}
+  {Number of $\F_q$-rational fibers of $\phi_f$ with a triple root.}
+  {}
+  {prop:r5-count}
+\ReaderSymbol{sec:r5}{n}
+  {Characteristic-three nucleus}{Projective point $[e_2]$}
+  {The unique $\PGL_2(q)$-invariant nucleus point $[e_2]$ in characteristic three.}
+  {}
+  {lem:cyclic}
+\ReaderSymbol{sec:r5}{c_1}
+  {Pencil basis cubics}{Binary cubics in $W_f$}
+  {Basis binary cubics $c_1,c_2$ of a trivial-gcd pencil $W_f$ (Proposition 7.4).}
+  {}
+  {prop:r5-incidence}
+\ReaderAlias{sec:r5}{c_1}{c_2}
+\ReaderSymbol{sec:r5}{a}
+  {Wild-pencil parameter}{Element of $\F_q$}
+  {Parameter indexing the characteristic-three wild cyclic pencils $f_a$ and auxiliary field elements.}
+  {}
+  {lem:cyclic}
+\ReaderSymbol{sec:r5}{u}
+  {First pencil coordinate}{Homogeneous coordinate on $\PP^1$}
+  {First coordinate of $[u:v]\in\PP^1$ in $X_f=\{([u:v],t):uc_1(t)+vc_2(t)=0\}$ (Proposition 7.4).}
+  {}
+  {prop:r5-incidence}
+\ReaderSymbol{sec:r5}{v}
+  {Second pencil coordinate}{Homogeneous coordinate on $\PP^1$}
+  {Second coordinate of $[u:v]\in\PP^1$ in $X_f=\{([u:v],t):uc_1(t)+vc_2(t)=0\}$ (Proposition 7.4).}
+  {}
+  {prop:r5-incidence}
+\ReaderSymbol{sec:r5}{\zeta}
+  {Cube root of unity or quadratic element}{Element of $\F_{q^2}$}
+  {Primitive cube root or quadratic-extension element in the $O^\pm$ orbit parametrizations.}
+  {}
+  {lem:cyclic}
+\ReaderSymbol{sec:r5}{\alpha}
+  {First root or scalar}{Field element}
+  {Field element in the characteristic-three normal form of Lemma 7.5.}
+  {}
+  {lem:cyclic}
+\ReaderSymbol{sec:r5}{\beta}
+  {Second root or scalar}{Field element}
+  {Second field element in the characteristic-three normal form of Lemma 7.5.}
+  {}
+  {lem:cyclic}
+\ReaderSymbol{sec:r5}{z}
+  {Auxiliary coordinate}{Field element}
+  {Coordinate in the cyclic-pencil transformation and cubic polynomial $z^3$ in Lemma 7.5.}
+  {}
+  {lem:cyclic}
+\ReaderSymbol{sec:r5}{e}
+  {Second bidegree}{Positive integer}
+  {Second bidegree in a hypothetical component of $X_f$ of bidegree $(0,e)$ in the proof of Proposition 7.4.}
+  {}
+  {prop:r5-incidence}
+\ReaderSymbol{sec:r5}{\kappa}
+  {Translation parameter}{Field element}
+  {Parameter satisfying $\kappa^2=-\beta$ in the characteristic-three normal form of Lemma 7.5.}
+  {}
+  {lem:cyclic}
+\ReaderSymbol{sec:r5}{s}
+  {Root index or auxiliary coordinate}{Field element}
+  {Second root parameter in fiber-square and ramification calculations ($\ell_s$).}
+  {}
+  {prop:r5-count}
+\ReaderSymbol{sec:r5}{\ell_x}
+  {Linear factor at x}{Linear form in $E^\vee$}
+  {Linear form vanishing at $x\in\PP^1$ dividing the pencil cubic $g_x=\ell_x h_x$ ($\ell_x,\ell_r,\ell_s$ in Proposition 7.6).}
+  {}
+  {prop:r5-count}
+\ReaderAlias{sec:r5}{\ell_x}{\ell_r}
+\ReaderAlias{sec:r5}{\ell_x}{\ell_s}
+\ReaderSymbol{sec:r5}{B}
+  {Branch-point constant}{Integer ($12$ or $6$)}
+  {Constant $B=12$ (or $B=6$ in characteristic two) bounding $3d_2+d_3$ in Corollary 7.8.}
+  {}
+  {cor:r5-equidistribution}
+\ReaderSymbol{sec:r5}{C}
+  {Projective curve}{Reduced geometrically integral curve}
+  {Reduced geometrically integral projective curve over $\F_q$ in the Aubry--Perret bound of Lemma 7.10.}
+  {}
+  {lem:s3}
+\ReaderSymbol{sec:r5}{\pi_C}
+  {Arithmetic genus}{Nonnegative integer}
+  {The arithmetic genus $\pi_C$ of the curve $C$ in the Aubry--Perret bound of Lemma 7.10.}
+  {}
+  {lem:s3}
+\ReaderSymbol{sec:r5}{D_f}
+  {Residual quadratic discriminant}{Polynomial $D_f(x)$}
+  {Normalized discriminant $D_f(x)=\operatorname{disc}(h_x)/4$ of the residual quadratic $h_x$, realizing $Y_f$ as $w^2=D_f(x)$ over $\PP^1$ for $p\ne 2$.}
+  {}
+  {prop:r5-fibre-is-elliptic}
+\ReaderSymbol{sec:r5}{w}
+  {Double-cover coordinate}{Coordinate on $Y_f$}
+  {Vertical coordinate in the elliptic/hyperelliptic equation $w^2=D_f(x)$ of Proposition 7.13.}
+  {}
+  {prop:r5-fibre-is-elliptic}
+\ReaderSymbol{sec:r5}{E_{W_f}}
+  {Associated elliptic curve}{Elliptic curve}
+  {The Kaipa--Pradhan elliptic curve $E_{W_f}$, isomorphic to $Y_f$ when $p\ne 2,3$ and $W_f$ misses the twisted cubic (Proposition 7.13).}
+  {}
+  {prop:r5-fibre-is-elliptic}
+\ReaderSymbol{sec:r5}{L}
+  {Projective line or linear form}{Line in $\mathrm{PG}(3,q)$ or form in $E^\vee$}
+  {A line representing a cubic pencil in Remark 7.14, and locally a linear form in $W_f=L\Sym^2 E^\vee$ (Proposition 7.12).}
+  {}
+  {rem:r5-line-literature}
+\ReaderSymbol{sec:r5}{E_L}
+  {Elliptic curve of line L}{Elliptic curve}
+  {Elliptic curve attached to the line $L$ in Remark 7.14.}
+  {}
+  {rem:r5-line-literature}
+\ReaderSymbol{sec:r5}{\eta_L}
+  {Line invariant}{Invariant of $L$}
+  {Point-count invariant of the line $L$ in Remark 7.14.}
+  {}
+  {rem:r5-line-literature}
+\ReaderSymbol{sec:r5}{D_L}
+  {Discriminant of line L}{Binary quartic}
+  {Discriminant form associated with the line $L$ in Remark 7.14.}
+  {}
+  {rem:r5-line-literature}
+\ReaderSymbol{sec:r5}{\nu_L}
+  {Incidence-count parameter}{Integer}
+  {The Kaipa--Pradhan parameter $\nu_L=(\#E_L(\F_q)-\eta_L)/2$ satisfying $|L\cap\mathcal O_3|=(\nu_L-\eta_L)/3$ in Section 7.}
+  {}
+  {prop:r5-fibre-is-elliptic}
+\ReaderSymbol{sec:r5}{O_1}
+  {BPS line orbit class}{Orbit label in $\mathrm{PG}(3,q)$}
+  {Line orbit classes $O_1,\ldots,O_8$ (and $O_1', O_3', O_{8.1}, O_{8.2}$) in the Blokhuis--Pellikaan--Szőnyi / Günay--Lavrauw dictionary of Remark 7.14.}
+  {}
+  {rem:r5-line-literature}
+\ReaderAlias{sec:r5}{O_1}{O_2}
+\ReaderAlias{sec:r5}{O_1}{O_3}
+\ReaderAlias{sec:r5}{O_1}{O_4}
+\ReaderAlias{sec:r5}{O_1}{O_5}
+\ReaderAlias{sec:r5}{O_1}{O_6}
+\ReaderAlias{sec:r5}{O_1}{O_7}
+\ReaderAlias{sec:r5}{O_1}{O_8}
+\ReaderAlias{sec:r5}{O_1}{O_1'}
+\ReaderAlias{sec:r5}{O_1}{O_3'}
+\ReaderAlias{sec:r5}{O_1}{O_{8.1}}
+\ReaderAlias{sec:r5}{O_1}{O_{8.2}}
+\ReaderSymbol{sec:r5}{\sigma}
+  {Symplectic polarity}{Polarity of $\mathrm{PG}(3,q)$}
+  {The symplectic polarity of $\mathrm{PG}(3,q)$ exchanging the two line conventions in Remark 7.14.}
+  {}
+  {rem:r5-line-literature}
+\ReaderSymbol{sec:r5}{\mu}
+  {Orbit-count offset}{Integer}
+  {Integer offset in the generic orbit count $2q-3+\mu$ in Section 7.}
+  {}
+  {sec:r5}
+
+% =====================================================================
+% Scope 5: Sections 8-9 (sec:fixed-level-roadmap, sec:boundary)
+%          and Appendices A-C (sec:polar, sec:r67, sec:verification)
+% =====================================================================
+
+% --- Section 8: Fixed-level classifications ---
+\ReaderUse{sec:fixed-level-roadmap}{paper-start}{q}
+\ReaderUse{sec:fixed-level-roadmap}{sec:introduction}{m}
+\ReaderUse{sec:fixed-level-roadmap}{sec:dictionary}{\PRS}
+
+% --- Section 9: Conclusion and open problems ---
+\ReaderUse{sec:boundary}{paper-start}{q}
+\ReaderUse{sec:boundary}{paper-start}{r}
+\ReaderUse{sec:boundary}{sec:introduction}{Q^*_{r,s}}
+\ReaderUse{sec:boundary}{sec:introduction}{\F_q}
+\ReaderAlias{sec:boundary}{\F_q}{\F_{16}}
+\ReaderAlias{sec:boundary}{\F_q}{\F_{27}}
+\ReaderAlias{sec:boundary}{\F_q}{\F_{32}}
+\ReaderAlias{sec:boundary}{\F_q}{\F_{49}}
+
+% --- Appendix A: Polar induction interface ---
+\ReaderUse{sec:polar}{paper-start}{q}
+\ReaderUse{sec:polar}{sec:introduction}{p}
+\ReaderUse{sec:polar}{sec:introduction}{\F_q}
+\ReaderUse{sec:polar}{sec:introduction}{\PP}
+\ReaderUse{sec:polar}{sec:introduction}{f}
+\ReaderUse{sec:polar}{sec:introduction}{W_f}
+\ReaderAlias{sec:polar}{W_f}{W_{\iota_\lambda f}}
+\ReaderAlias{sec:polar}{W_f}{W_{\iota_{\lambda_j}\cdots\iota_{\lambda_1}f}}
+\ReaderUse{sec:polar}{sec:dictionary}{E}
+\ReaderUse{sec:polar}{sec:dictionary}{E^\vee}
+\ReaderUse{sec:polar}{sec:dictionary}{\Gamma^{r-1}}
+\ReaderUse{sec:polar}{sec:dictionary}{\Sym^{r-2}}
+\ReaderUse{sec:polar}{sec:dictionary}{n}
+\ReaderSymbol{sec:polar}{Y}
+  {Splitting curve}{Irreducible curve of genus $g$}
+  {Irreducible splitting curve $Y$ of genus $g$ in the finite-depth polar escape Theorem A.6.}
+  {}
+  {thm:induction}
+\ReaderUse{sec:polar}{sec:dictionary}{\lambda}
+\ReaderAlias{sec:polar}{\lambda}{\lambda_j}
+\ReaderUse{sec:polar}{sec:dictionary}{C_f^{(2)}}
+\ReaderAlias{sec:polar}{C_f^{(2)}}{C_{\iota_\lambda f}^{(2)}}
+\ReaderSymbol{sec:polar}{j}
+  {Contraction level index}{Integer}
+  {Intermediate redundancy or contraction depth index in Appendix A.}
+  {}
+  {thm:polar-construction}
+\ReaderSymbol{sec:polar}{g}
+  {Witness form or curve genus}{Binary form or nonnegative integer}
+  {Lower-level witness form $g\in W_{\iota_\lambda f}$ (or linear series $g^{j-4}_{j-2}$), and arithmetic/geometric genus $g$ in Theorem A.6.}
+  {}
+  {lem:marker-collision}
+\ReaderAlias{sec:polar}{g}{g^{\,j-4}_{\,j-2}}
+\ReaderSymbol{sec:polar}{B}
+  {Lower bad scheme}{Closed subscheme}
+  {Bad locus $B$ in a one-step lower package (Definitions A.2 and A.3).}
+  {}
+  {def:lower-package}
+\ReaderSymbol{sec:polar}{s}
+  {Number of escape stages}{Positive integer}
+  {Number of finite-depth contraction stages in Theorem A.6.}
+  {}
+  {thm:induction}
+\ReaderSymbol{sec:polar}{d_i}
+  {Stage bad-degree bound}{Nonnegative integer}
+  {Degree bound on the $i$-th lower bad locus along the polar line in Theorem A.6.}
+  {}
+  {thm:induction}
+\ReaderSymbol{sec:polar}{\kappa}
+  {Curve point-count offset}{Integer}
+  {Constant offset in the Hasse--Weil lower bound $q+\kappa-2g\sqrt{q}>\delta$ of Theorem A.6.}
+  {}
+  {thm:induction}
+\ReaderSymbol{sec:polar}{\delta}
+  {Forbidden-point bound}{Nonnegative integer}
+  {Total bound on deleted and collision points in Theorem A.6.}
+  {}
+  {thm:induction}
+\ReaderSymbol{sec:polar}{A}
+  {Second catalecticant matrix}{$3\times(n-1)$ matrix}
+  {Shorthand $A=C_f^{(2)}$ in the proof of Proposition A.7.}
+  {}
+  {prop:contained-rank-two}
+\ReaderSymbol{sec:polar}{K}
+  {Catalecticant kernel}{Subspace of $k^{n-1}$}
+  {The kernel of $A=C_f^{(2)}$ in the proof of Proposition A.7.}
+  {}
+  {prop:contained-rank-two}
+\ReaderSymbol{sec:polar}{H_\lambda}
+  {Hyperplane cut by marker}{Hyperplane in $\Sym^{n-2}E^\vee$}
+  {The hyperplane $H_\lambda=\lambda\Sym^{n-3}E^\vee\subset\Sym^{n-2}E^\vee$ cut out by the marker $\lambda$ in the proof of Proposition A.7.}
+  {}
+  {prop:contained-rank-two}
+
+% --- Appendix B: Complete classifications at redundancies six and seven ---
+\ReaderUse{sec:r67}{paper-start}{q}
+\ReaderUse{sec:r67}{sec:introduction}{m}
+\ReaderUse{sec:r67}{sec:introduction}{\F_q}
+\ReaderAlias{sec:r67}{\F_q}{\F_4}
+\ReaderAlias{sec:r67}{\F_q}{\F_7}
+\ReaderAlias{sec:r67}{\F_q}{\F_{2^m}}
+\ReaderAlias{sec:r67}{\F_q}{\F_{19}^{\times}}
+\ReaderAlias{sec:r67}{\F_q}{\F_{q^2}^\times}
+\ReaderUse{sec:r67}{sec:introduction}{\PP}
+\ReaderUse{sec:r67}{sec:introduction}{f}
+\ReaderUse{sec:r67}{sec:introduction}{W_f}
+\ReaderAlias{sec:r67}{W_f}{W_{b(r)}}
+\ReaderAlias{sec:r67}{W_f}{W_c}
+\ReaderAlias{sec:r67}{W_f}{W_{e_3}}
+\ReaderAlias{sec:r67}{W_f}{W_h}
+\ReaderUse{sec:r67}{sec:introduction}{e_j}
+\ReaderAlias{sec:r67}{e_j}{e_1}
+\ReaderAlias{sec:r67}{e_j}{e_4}
+\ReaderAlias{sec:r67}{e_j}{e_5}
+\ReaderAlias{sec:r67}{e_j}{e_1^\vee}
+\ReaderAlias{sec:r67}{e_j}{e_3^\vee}
+\ReaderUse{sec:r67}{sec:dictionary}{E}
+\ReaderUse{sec:r67}{sec:dictionary}{E^\vee}
+\ReaderUse{sec:r67}{sec:dictionary}{\Gamma^{r-1}}
+\ReaderAlias{sec:r67}{\Gamma^{r-1}}{\Gamma^4}
+\ReaderAlias{sec:r67}{\Gamma^{r-1}}{\Gamma^5}
+\ReaderAlias{sec:r67}{\Gamma^{r-1}}{\Gamma^6}
+\ReaderUse{sec:r67}{sec:dictionary}{\Sym^{r-2}}
+\ReaderAlias{sec:r67}{\Sym^{r-2}}{\Sym^3}
+\ReaderUse{sec:r67}{sec:dictionary}{n}
+\ReaderUse{sec:r67}{sec:dictionary}{i}
+\ReaderSymbol{sec:r67}{j}
+  {Redundancy index}{Integer}
+  {Intermediate redundancy index ($j=6$ in Proposition B.4 and $j=7$ in Proposition B.11) in the collision-degree bound.}
+  {}
+  {prop:r6-degrees}
+\ReaderUse{sec:r67}{sec:dictionary}{a_i}
+\ReaderAlias{sec:r67}{a_i}{a_4}
+\ReaderAlias{sec:r67}{a_i}{a_5}
+\ReaderAlias{sec:r67}{a_i}{a_6}
+\ReaderSymbol{sec:r67}{x}
+  {Tangent coordinate, basis vector, or forbidden root}{Element of $\F_q$, $E$, $\Gamma^2 E$, or $\PP^1$}
+  {Affine tangent-fiber coordinate in Proposition B.1, basis vector $x\in E$ (with divided power $x^{[2]}\in\Gamma^2 E$) in Proposition B.6, and prescribed forbidden root $x$ in Proposition B.10.}
+  {}
+  {prop:r6-persistent}
+\ReaderAlias{sec:r67}{x}{x^{[2]}}
+\ReaderUse{sec:r67}{sec:dictionary}{y}
+\ReaderAlias{sec:r67}{y}{y^{[3]}}
+\ReaderAlias{sec:r67}{y}{y^{[4]}}
+\ReaderAlias{sec:r67}{y}{y^{[5]}}
+\ReaderSymbol{sec:r67}{\lambda}
+  {Scaling scalar or linear form}{Element of $\F_q^\times$ or $E^\vee$}
+  {Nonzero scalar in $y\mapsto\lambda y$ (Proposition B.6) and linear form in $E^\vee$ in Appendix B.}
+  {}
+  {prop:r6-nucleus}
+\ReaderUse{sec:r67}{sec:dictionary}{\nu}
+\ReaderUse{sec:r67}{sec:dictionary}{Q}
+\ReaderUse{sec:r67}{sec:dictionary}{\PRS}
+\ReaderUse{sec:r67}{sec:dictionary}{\rho}
+\ReaderUse{sec:r67}{sec:recursive-carriers}{\cP_r}
+\ReaderUse{sec:r67}{sec:recursive-carriers}{S_3}
+\ReaderUse{sec:r67}{sec:recursive-carriers}{C_3}
+\ReaderUse{sec:r67}{scope:s4-orbits}{\PGL_2}
+\ReaderUse{sec:r67}{sec:high-weight-cosets}{\cN_3}
+\ReaderSymbol{sec:r67}{T}
+  {Binary variable or norm-one torus}{Indeterminate or subgroup of $\F_{q^2}^\times$}
+  {First homogeneous binary variable in $(T,U)$, and the norm-one torus $T\subset\F_{q^2}^\times$ in Proposition B.1.}
+  {}
+  {prop:r6-persistent}
+\ReaderUse{sec:r67}{sec:r5}{U}
+\ReaderUse{sec:r67}{sec:r5}{t}
+\ReaderAlias{sec:r67}{t}{t_0}
+\ReaderSymbol{sec:r67}{r}
+  {First-polar marker}{Element of $\F_q$ or $\PP^1(\F_q)$}
+  {First-polar contraction marker $r\in\F_q$ (Proposition B.2 and Subsection B.2) or $r\in\PP^1(\F_q)$ including $\infty$ (in $I_f(r)$ and $E_f$ after Theorem B.9).}
+  {}
+  {prop:r6-secant}
+\ReaderSymbol{sec:r67}{s}
+  {Second affine marker}{Element of $\F_q$}
+  {Second contraction marker coordinate in the two-marker R7 package of Proposition B.10.}
+  {}
+  {prop:r7-pointed}
+\ReaderSymbol{sec:r67}{z}
+  {Torus parameter}{Element of $T\subset\F_{q^2}^\times$}
+  {Norm-one torus parameter $z\in T\subset\F_{q^2}^\times$ ($z^{q+1}=1$) in Proposition B.1.}
+  {}
+  {prop:r6-persistent}
+\ReaderSymbol{sec:r67}{u}
+  {Unipotent or binary-form parameter}{Element of $\F_q$}
+  {Shift parameter in $x\mapsto x+5u$ and affine parameter in modular R6 calculations.}
+  {}
+  {prop:r6-persistent}
+\ReaderSymbol{sec:r67}{g}
+  {Witness form, matrix, or linear series}{Binary form, matrix in $\PGL_2$, or linear series}
+  {Binary cubic witness form (Proposition B.2), binary quartic witness form (Subsection B.2), $2\times 2$ matrix in $\PGL_2$ (Propositions B.3 and B.5), or moving linear series $g^3_5$ (Proposition B.11).}
+  {}
+  {prop:r6-secant}
+\ReaderAlias{sec:r67}{g}{g^3_5}
+\ReaderSymbol{sec:r67}{b}
+  {Contracted syndrome or unipotent scalar}{Element of $\Gamma^4 E$, $\Gamma^5 E$, or $\F_q$}
+  {First-polar contracted syndrome $b(r)$ in $\Gamma^4 E$ (Proposition B.2 and after Theorem B.9) or $\Gamma^5 E$ (Subsection B.2), and lower-unipotent scalar $b\in\F_q$ in Proposition B.6.}
+  {}
+  {prop:r6-secant}
+\ReaderSymbol{sec:r67}{D_f}
+  {Secant determinant}{Cubic polynomial $D_f(r)$}
+  {The $3\times 3$ Hankel determinant along the R6 first-polar line in Proposition B.2.}
+  {}
+  {prop:r6-secant}
+\ReaderSymbol{sec:r67}{\Delta_{012}}
+  {Cauchy--Binet minor}{Three-by-three minor}
+  {Catalecticant minors $\Delta_{012},\Delta_{013},\Delta_{023},\Delta_{123}$ expanding $D_f(r)$ in Proposition B.2.}
+  {}
+  {prop:r6-secant}
+\ReaderAlias{sec:r67}{\Delta_{012}}{\Delta_{013}}
+\ReaderAlias{sec:r67}{\Delta_{012}}{\Delta_{023}}
+\ReaderAlias{sec:r67}{\Delta_{012}}{\Delta_{123}}
+\ReaderSymbol{sec:r67}{C_4}
+  {Quartic normal rational curve}{Curve in $\PP^4$}
+  {The degree-four normal rational curve in $\PP(\Gamma^4 E)$ in Proposition B.3.}
+  {}
+  {prop:r6-lower-carrier}
+\ReaderSymbol{sec:r67}{\Pi_{\mathrm{cyc}}}
+  {Characteristic-two cyclic plane}{Projective plane in $\PP(\Gamma^4 E)$}
+  {The characteristic-two R5 cyclic failure plane lifting uniquely to $\cN_3$ in Propositions B.3 and B.5.}
+  {}
+  {prop:r6-lower-carrier}
+\ReaderSymbol{sec:r67}{C}
+  {Quartic coefficient}{Field element}
+  {Coefficient of $t^4$ in $A+Bt+Ct^4$ in the proof of Proposition B.6.}
+  {}
+  {prop:r6-nucleus}
+\ReaderSymbol{sec:r67}{C_f}
+  {Three-row catalecticant matrix}{$3\times 4$ matrix}
+  {Three-row catalecticant matrix of the R6 syndrome $f$ in Proposition B.2.}
+  {}
+  {prop:r6-secant}
+\ReaderSymbol{sec:r67}{B}
+  {Linear coefficient}{Field element}
+  {Coefficient of $t$ in $A+Bt+Ct^4$ in the proof of Proposition B.6.}
+  {}
+  {prop:r6-nucleus}
+\ReaderSymbol{sec:r67}{A}
+  {Constant coefficient}{Field element}
+  {Constant coefficient in the binary polynomial calculations of Proposition B.6.}
+  {}
+  {prop:r6-nucleus}
+\ReaderSymbol{sec:r67}{a}
+  {Auxiliary scalar}{Field element}
+  {Scalar parameter in $e_2-ae_4$ (Proposition B.3) and upper-unipotent shift $x\mapsto x+ay$ (Proposition B.6).}
+  {}
+  {prop:r6-lower-carrier}
+\ReaderSymbol{sec:r67}{c}
+  {Contracted R5 syndrome}{Point in $\PP(\Gamma^4 E)$}
+  {Trivial-gcd R5 syndrome $c\in\PP(\Gamma^4 E)$ (with cubic pencil $W_c$) in Proposition B.3.}
+  {}
+  {prop:r6-lower-carrier}
+\ReaderSymbol{sec:r67}{d}
+  {Degree bound}{Positive integer}
+  {Degree bound ($d\le 13$) on the excluded one-step parameter scheme in Proposition B.8.}
+  {}
+  {prop:r6-one-step}
+\ReaderSymbol{sec:r67}{\alpha}
+  {Basis generator or matrix entry}{Element of $\F_q$}
+  {Polynomial-basis generator $\alpha$ of $\F_8$ ($\alpha^3=\alpha+1$) or $\F_9$ ($\alpha^2=-1$) below Table 6, and top-left entry of the $\PGL_2$ matrix $g$ in Propositions B.3 and B.5.}
+  {}
+  {tab:r6-exceptional}
+\ReaderSymbol{sec:r67}{\beta}
+  {Matrix entry}{Field element}
+  {Top-right entry of the $\PGL_2$ matrix $g$ in Propositions B.3 and B.5.}
+  {}
+  {prop:r6-lower-carrier}
+\ReaderSymbol{sec:r67}{\gamma}
+  {Matrix entry}{Field element}
+  {Bottom-left entry of the $\PGL_2$ matrix $g$ in Propositions B.3 and B.5.}
+  {}
+  {prop:r6-lower-carrier}
+\ReaderSymbol{sec:r67}{\delta}
+  {Matrix entry}{Field element}
+  {Bottom-right entry of the $\PGL_2$ matrix $g$ in Propositions B.3 and B.5.}
+  {}
+  {prop:r6-lower-carrier}
+\ReaderSymbol{sec:r67}{\mu}
+  {Scalar multiplier}{Element of $\F_q^\times$}
+  {Scalar parameter in the characteristic-three cone calculation of Proposition B.5.}
+  {}
+  {prop:r6-modular}
+\ReaderSymbol{sec:r67}{I_f}
+  {Irreducible cubic count}{Nonnegative integer}
+  {Number $I_f(r)$ of irreducible cubic members of the quotient pencil $W_{b(r)}$ (including the infinity chart) for an exceptional R6 net $W_f$.}
+  {}
+  {thm:r6}
+\ReaderSymbol{sec:r67}{E_f}
+  {Shared-root pair count}{Nonnegative integer}
+  {Total shared-root pair count $E_f=\sum_r\binom{I_f(r)}{2}$ recorded in Table 6 for exceptional R6 classes.}
+  {}
+  {tab:r6-exceptional}
+\ReaderSymbol{sec:r67}{F_f}
+  {Associated binary quintic}{Binary quintic form}
+  {Binary quintic invariant associated with an exceptional R6 syndrome $f$ in odd characteristic.}
+  {}
+  {thm:r6}
+\ReaderSymbol{sec:r67}{\tau_5}
+  {Binary-quintic factor type}{Factorization degree pattern with multiplicities}
+  {Rational irreducible factorization type $\tau_5(f)$ of the binary quintic $F_f$ in odd characteristic, recording degrees with multiplicities (e.g. $1^3+2$), in Table 6.}
+  {}
+  {tab:r6-exceptional}
+\ReaderSymbol{sec:r67}{\phi}
+  {Frobenius fusion count}{Positive integer}
+  {Number of $\PGL_2(q)$-orbits fused into one projective-semilinear class by coefficient Frobenius in Table 6.}
+  {}
+  {tab:r6-exceptional}
+\ReaderSymbol{sec:r67}{G_f}
+  {Projective stabilizer}{Subgroup of $\PGL_2(q)$}
+  {Stabilizer of the canonical R6 syndrome representative $f$ in $\PGL_2(q)$ (Table 6).}
+  {}
+  {tab:r6-exceptional}
+\ReaderSymbol{sec:r67}{h}
+  {Contracted R6 syndrome}{Element of $\Gamma^5 E$}
+  {First-polar contracted R6 syndrome $h$ (with quartic net $W_h$) in Proposition B.10.}
+  {}
+  {prop:r7-pointed}
+\ReaderSymbol{sec:r67}{W}
+  {Pointed lower quartic net}{Subspace of $\Sym^4 E^\vee$}
+  {The $q=19$ lower quartic net $W=\langle 1,t^3,t^4\rangle$ illustrating pointed obstruction after Theorem B.14.}
+  {}
+  {thm:r7}
+
+% --- Appendix C: Verification and formal boundary ---
+\ReaderUse{sec:verification}{paper-start}{q}
+\ReaderSymbol{sec:verification}{r}
+  {Code redundancy}{Integer $\ge 5$}
+  {Redundancy parameter $r\ge 5$ of the Projective Reed--Solomon Toolkit commands in Appendix C.}
+  {}
+  {sec:verification}
+\ReaderUse{sec:verification}{sec:introduction}{m}
+\ReaderUse{sec:verification}{sec:introduction}{e_j}
+\ReaderAlias{sec:verification}{e_j}{e_{r-2}}

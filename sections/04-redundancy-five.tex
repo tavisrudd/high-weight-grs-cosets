@@ -79,6 +79,7 @@ nonsporadic totals are
 according as $q\equiv1\pmod3$ with characteristic not three,
 $q\equiv2\pmod3$, or $\operatorname{char}\F_q=3$.
 \end{theorem}
+\uses{prop:r5-radius,prop:r5-gcd2,lem:cyclic,prop:r5-bridge}%
 
 \begin{proposition}[Covering radius]\label{prop:r5-radius}%
 \coverage{fragment}%
@@ -89,6 +90,7 @@ For every prime power $q\geq7$,
        \rho(\PRS(q-4))=4.
 \]
 \end{proposition}
+\ReaderCites{Dur1994,Kaipa2017,SeroussiRoth1986}%
 
 \begin{proof}
 The coding/arc criterion identifies radius four with completeness of
@@ -104,7 +106,8 @@ completeness--covering-radius equivalence \cite{Dur1994}, as stated by
 Kaipa \cite[Sec.~IV and Prop.~4(1)]{Kaipa2017}, now gives radius four. Thus
 Corollary~\ref{cor:splitfree} applies.  The finite certificate
 independently checks the same conclusion only in its declared finite
-domain; it is not the all-field radius proof.
+domain; it is not the all-field radius proof.%
+\uses{cor:splitfree}%
 \end{proof}
 
 \subsection{Gcd strata}
@@ -125,6 +128,7 @@ families has the displayed gcd.  Their deep-family sizes are
        |\mathrm S|=\frac{q(q^2-1)}2.
 \]
 \end{proposition}
+\ReaderCites{Kaipa2017,ZWK2020}%
 
 \begin{proof}
 The equality follows by dimension.  A split $Q$ and a linear cofactor
@@ -135,7 +139,8 @@ and conjugate-root forms, identifies the corresponding syndromes with
 the secant and tangent spans.  The sizes are the established
 tangent/conjugate-secant counts from the lower-redundancy
 classification
-\cite[Prop.~1]{Kaipa2017} and \cite[Thms.~I.4--I.6]{ZWK2020}.
+\cite[Prop.~1]{Kaipa2017} and \cite[Thms.~I.4--I.6]{ZWK2020}.%
+\uses{lem:hankel}%
 \end{proof}
 
 \subsection{The trivial-gcd cubic cover}
@@ -334,6 +339,7 @@ If $\phi_f$ has geometric monodromy $S_3$, then
 \]
 where $B=12$, and $B=6$ when $\operatorname{char}\F_q=2$.
 \end{corollary}
+\ReaderCites{AubryPerret1995}%
 
 \begin{proof}
 Proposition~\ref{prop:r5-count} gives $6N_f=\#Y_f(\F_q)-3d_2-d_3$, and
@@ -342,7 +348,8 @@ by $6$ in characteristic two, where $d_2+d_3\leq2$; it is bounded below
 by $0$ in every characteristic.  The $S_3$ hypothesis makes $Y_f$
 geometrically integral of arithmetic genus one, so Aubry--Perret
 confines $\#Y_f(\F_q)$ to $q+1\pm2\sqrt q$
-\cite[p.~468]{AubryPerret1995}.
+\cite[p.~468]{AubryPerret1995}.%
+\uses{lem:r5-branch,prop:r5-count}%
 \end{proof}
 
 \begin{corollary}[Binary $S_3$ shallowness above $q=8$]
@@ -353,13 +360,15 @@ confines $\#Y_f(\F_q)$ to $q+1\pm2\sqrt q$
 If $\operatorname{char}\F_q=2$ and $\phi_f$ has geometric monodromy
 $S_3$, then $f$ is shallow for every $q\geq16$.
 \end{corollary}
+\ReaderCites{AubryPerret1995}%
 
 \begin{proof}
 A split-free $f$ has $\#Y_f(\F_q)=3d_2+d_3\leq6$ by
 Lemma~\ref{lem:r5-branch}, while Aubry--Perret gives
 $\#Y_f(\F_q)\geq q+1-2\sqrt q$.  For $q=16$ the latter is $9$, and it
 increases with $q$, so no binary field with $q\geq16$ admits a split-free
-$S_3$ pencil.
+$S_3$ pencil.%
+\uses{lem:r5-branch}%
 \end{proof}
 
 The identity class has $S_3$ splitting density $1/6$, so $(q+1)/6$ is
@@ -389,6 +398,7 @@ contains a completely split squarefree cubic.  For odd $q$ the same
 conclusion holds for every $q\geq20$ without the monodromy hypothesis
 whenever $Y_f$ is geometrically integral.
 \end{lemma}
+\ReaderCites{AubryPerret1995}%
 
 \begin{proof}
 By Proposition~\ref{prop:r5-incidence}, components of $Y_f$ correspond
@@ -406,7 +416,8 @@ genus \(\pi_C\), gives
 \cite[p.~468]{AubryPerret1995}.  Suppose $f$ were split-free.  Then
 $\#Y_f(\F_q)\leq12$ by Lemma~\ref{lem:r5-branch}, so
 $q+1-2\sqrt q\leq12$, that is $(\sqrt q-1)^2\leq12$ and
-$q\leq(1+2\sqrt3)^2<20$.
+$q\leq(1+2\sqrt3)^2<20$.%
+\uses{lem:r5-branch,prop:r5-incidence}%
 \end{proof}
 
 \begin{corollary}[Forced fiber-square invariants]\label{cor:r5-forced}%
@@ -424,7 +435,8 @@ Lemma~\ref{lem:r5-branch} restricts $\#Y_f(\F_q)=3d_2+d_3$ to the
 values $0,1,2,3,4,6,7,9,12$.  Aubry--Perret forces
 $\#Y_f(\F_q)\geq q+1-2\sqrt q$, which exceeds $9$ for $q\geq17$; the
 only admissible value left is $12$, and by Lemma~\ref{lem:r5-branch}
-that value is attained only at $(d_2,d_3)=(4,0)$.
+that value is attained only at $(d_2,d_3)=(4,0)$.%
+\uses{lem:r5-branch}%
 \end{proof}
 
 \begin{proposition}[Exhaustion and finite bridge]\label{prop:r5-bridge}%
@@ -455,7 +467,8 @@ and the overlap equations give the all-cube nucleus pencil.  A
 separable transitive cubic has geometric monodromy $C_3$ or $S_3$,
 settled by Lemmas~\ref{lem:cyclic} and \ref{lem:s3}.  The stated finite
 residue, canonical representatives, stabilizers, histograms, and
-Frobenius links are exactly the domain of Certificate R5.
+Frobenius links are exactly the domain of Certificate R5.%
+\uses{cor:r5-binary-shallow,lem:basepointfree-off-persistent,lem:cyclic,lem:s3,prop:r5-gcd2}%
 \end{proof}
 
 The fiber square is also the genus-one curve of the incidence literature.
@@ -482,6 +495,7 @@ normalization of $Y_f$ is their elliptic curve $E_{W_f}$ and
        \#Y_f(\F_q)=\#E_{W_f}(\F_q).
 \]
 \end{proposition}
+\ReaderCites{KaipaPradhan2025}%
 
 \begin{proof}
 The fiber of $Y_f$ over $x$ under the first projection is the root set
@@ -508,7 +522,8 @@ isomorphic and their counts agree.  Away from that stratum the
 identification is birational and the counts may differ at a rational
 singularity, which is why the exact count of
 Proposition~\ref{prop:r5-count} is stated for $\#Y_f(\F_q)$ rather than
-for the count on a normalization.
+for the count on a normalization.%
+\uses{prop:r5-count}%
 \end{proof}
 
 Proposition~\ref{prop:r5-count} is a counting identity valid in every
@@ -637,6 +652,7 @@ The promotion of this redundancy-five syndrome classification from
 split-free to deep, through Proposition~\ref{prop:r5-radius}, is also
 not supplied by the cited line-incidence classifications.
 \end{remark}
+\ReaderCites{BPS2022,CeriaPavese2023,DMP2021,DMP2022,DMP2023,FerragutiMicheli2020,GunayLavrauw2022,KaipaPradhan2025,KaipaPradhan2025char3}%
 
 Redundancy five is the terminal model for the transverse branch of the
 recursion.  Its proof separates those later tasks cleanly: identify the lower
@@ -738,3 +754,4 @@ reading applies at every redundancy classified here, since each radius
 gate proves \(\rho=r-1\).
 
 \end{remark}
+\ReaderCites{Dur1994,Kaipa2017}%

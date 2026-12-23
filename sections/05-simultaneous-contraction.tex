@@ -115,7 +115,8 @@ surjective onto the affine cone over \(L_f\).  Hence the pullback of the
 nonzero restriction \(F_f|_{L_f}\) is nonzero.  Every
 coefficient of \(\lambda_1\cdots\lambda_m\) is linear in each marker;
 therefore composition preserves the degree bound separately in every
-marker.
+marker.%
+\uses{prop:reduced-terminal-carrier,prop:trapped-row-space}%
 \end{proof}
 
 \begin{theorem}[Simultaneous-marker escape]
@@ -174,7 +175,8 @@ For an integer \(\Delta\geq0\), the least integer bound forced by
 Taking \(\Delta=6(r+s)-18\), or \(6(r+s)-24\) in characteristic two,
 gives the stated thresholds.  Proposition~\ref{thm:composite-contraction}
 multiplies the terminal cubic by \(R\), producing the required locator in
-\(W_f\).
+\(W_f\).%
+\uses{lem:basepointfree-off-persistent,lem:terminal-selector,lem:vandermonde-grid,prop:r5-count,lem:r5-branch,prop:reduced-terminal-carrier,thm:composite-contraction}%
 \end{proof}
 
 The proof yields many locators rather than one isolated witness.
@@ -209,7 +211,8 @@ with \(6m\) replaced by \(4m\) in characteristic two.  Each has at least
 \]
 terminal cubics.  A degree-\((m+3)\) locator has at most
 \((m+3)!/6\) ordered marker--cubic decompositions.  Division by this
-multiplicity gives the displayed leading term and error.
+multiplicity gives the displayed leading term and error.%
+\uses{thm:simultaneous-marker-escape,lem:terminal-selector,prop:r5-count,lem:r5-branch}%
 \end{proof}
 
 For fixed \(r\), successive specialization of the selector gives a

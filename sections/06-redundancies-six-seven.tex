@@ -166,7 +166,8 @@ hence the complete wild closure is
 \(\operatorname{Join}(e_2,C_4)\).  The only inseparable trivial-gcd
 pencil is the all-cube nucleus pencil, namely its vertex \(e_2\), by
 Proposition~\ref{prop:r5-bridge}.  This proves (iv) and exhausts the
-inseparable case.  The three alternatives are therefore exhaustive.
+inseparable case.  The three alternatives are therefore exhaustive.%
+\uses{lem:cyclic,prop:r5-bridge,prop:r5-incidence}%
 \end{proof}
 
 \begin{proposition}[Cyclic, collision, and terminal bounds]\label{prop:r6-degrees}%
@@ -215,7 +216,8 @@ size at most \(18\), and a permitted split member exists as soon as
 \[
        q+1-2\sqrt q>18.
 \]
-The first prime-power solution is $29$.
+The first prime-power solution is $29$.%
+\uses{lem:r5-branch,lem:uniform-collision,prop:r5-count,prop:r6-modular}%
 \end{proof}
 
 \begin{proposition}[Modular contained components]\label{prop:r6-modular}%
@@ -303,7 +305,8 @@ to \(e_2\), so it is the full stabilizer of \([e_3]\) and the orbit has
  \qquad b\in\F_q,
 \]
 and together with \(e_2\) these are the \(q+1\) points of
-\(\PP\langle e_2,e_3\rangle(\F_q)=\cN_3(\F_q)\).
+\(\PP\langle e_2,e_3\rangle(\F_q)=\cN_3(\F_q)\).%
+\uses{lem:hankel}%
 \end{proof}
 
 \pagebreak[3]
@@ -342,7 +345,8 @@ complete trivial-gcd lower failure loci, rather than a selected list
 of examples.  Together they are all the clauses of the terminal carrier in
 Definition~\ref{def:contained}: contraction
 indeterminacy, containment in each component of the lower bad scheme,
-and identical collision.  Hence the list is exhaustive.
+and identical collision.  Hence the list is exhaustive.%
+\uses{prop:contained-rank-two,prop:r6-degrees,prop:r6-lower-carrier,prop:r6-modular,prop:r6-secant}%
 \end{proof}
 
 \begin{proposition}[R6 one-step exhaustion]\label{prop:r6-one-step}%
@@ -399,7 +403,8 @@ estimates: the first characteristic-three and characteristic-two
 prime powers above it happen to be \(81\) and \(32\), respectively.
 On \(\cN_3\),
 Proposition~\ref{prop:r6-nucleus} gives the asserted odd-degree
-split-free orbit and proves shallowness in even extension degree.
+split-free orbit and proves shallowness in even extension degree.%
+\uses{lem:basepointfree-off-persistent,lem:s3,prop:r6-contained,prop:r6-degrees,prop:r6-modular,prop:r6-nucleus,prop:r6-secant,thm:induction}%
 \end{proof}
 
 The covering-radius input is complete.  Its exact high-rate endpoint is
@@ -438,6 +443,7 @@ and the corresponding total numbers of deep syndrome directions are
                   5376,\quad5037,\quad2250,\quad1584,\quad1820.
 \]
 \end{theorem}
+\ReaderCites{Dur1994,SeroussiRoth1986}%
 
 \begin{proof}
 Propositions~\ref{prop:r6-contained} and~\ref{prop:r6-one-step} give
@@ -449,7 +455,8 @@ q\in\{7,8,9,11,13,16,17,19,23,25,27\},
 finds exceptional projective-orbit counts $18,11,4,2,1$ only at the
 five displayed fields, and no further orbit at the remaining fields.
 Together with the separate covering-radius argument, this covers every prime power
-$q\geq7$.
+$q\geq7$.%
+\uses{prop:r6-contained,prop:r6-one-step,prop:r6-persistent}%
 \end{proof}
 
 The listed sources are disjoint.  The persistent locus has quadratic
@@ -560,7 +567,8 @@ markers.  Aubry--Perret supplies an allowed member when
 \]
 whose first prime-power solution is \(37\).  The cubic
 lifts through \(s\) to a split squarefree quartic in \(W_h\) avoiding
-\(x\).
+\(x\).%
+\uses{lem:basepointfree-off-persistent,lem:r5-branch,prop:r5-count,prop:r6-degrees,prop:r6-modular,prop:r6-secant}%
 \end{proof}
 
 \begin{proposition}[Collision divisor]\label{prop:r7-collision}%
@@ -571,7 +579,8 @@ moving $g^3_5$ has degree at most eight.
 
 \begin{proof}
 This is Lemma~\ref{lem:uniform-collision} with \(j=7\):
-the series is separable and \(2j-6=8\).
+the series is separable and \(2j-6=8\).%
+\uses{lem:uniform-collision}%
 \end{proof}
 
 The characteristic-two nucleus line at redundancy six has exactly one
@@ -598,7 +607,8 @@ $W_{e_3}=\langle1,t,t^4,t^5\rangle$.  For odd $m$, contraction at a
 root of a hypothetical split quintic would give a split quartic on the
 R6 nucleus line, contradicting Proposition~\ref{prop:r6-nucleus}.  For
 even $m$, $\F_4\subset\F_q$ and the homogenization of $t^4+t$ has its
-four affine $\F_4$ roots and the simple root at infinity.
+four affine $\F_4$ roots and the simple root at infinity.%
+\uses{prop:r6-nucleus}%
 \end{proof}
 
 \begin{corollary}[Exhaustive R7 contained-component classification]
@@ -627,7 +637,8 @@ Proposition~\ref{prop:r7-central}.  Proposition~\ref{prop:r7-collision}
 shows that the collision divisor is nonzero.  These are respectively
 the contraction-indeterminacy, lower-component-containment, and
 identical-collision alternatives of Definition~\ref{def:contained},
-so the list is exhaustive.
+so the list is exhaustive.%
+\uses{prop:contained-rank-two,prop:r7-central,prop:r7-collision}%
 \end{proof}
 
 \pagebreak[3]
@@ -649,9 +660,9 @@ at redundancy seven are the persistent locus of size
 \(q(q+1)^2/2\), together with the
 central nucleus point when $q=2^m$ and $m$ is odd.  At $q=7,8,9,11$ the additional
 split-free orbit-size profiles, after removing the persistent locus
-and also the central nucleus singleton at \(q=8\), are:
-An exponent records multiplicity, so, for example, \(84^5\) means five
-distinct orbits of size \(84\).
+and also the central nucleus singleton at \(q=8\), are shown below, where
+an exponent records multiplicity (for example, \(84^5\) means five
+distinct orbits of size \(84\)):
 \[
 \begin{array}{c|l}
 7&56,\ 84^5,\ 112^2,\ 168^{45},\ 336^{141}\\
@@ -673,6 +684,7 @@ $q=8$ classification is complete. The
 persistent orbit law is $T/T^6$ modulo inversion and Frobenius, with
 tangent splitting in characteristics two and three.
 \end{theorem}
+\ReaderCites{BallDeBeule2012,Dur1994,SeroussiRoth1986,WuDingChen2023}%
 
 \begin{proof}
 For fixed irreducible quadratic \(Q\), the persistent fiber has
@@ -722,7 +734,8 @@ Ball--De Beule~\cite[Thm.~5.2]{BallDeBeule2012}: here
 Thus every syndrome has weight at most six in both fields.  The nonempty
 split-free lists above give the reverse inequality, so the radius is six.
 Together with the cited \(q=8\) radius and exact-distance replay, this promotes
-the split-free classification over every prime power \(q\geq7\).
+the split-free classification over every prime power \(q\geq7\).%
+\uses{cor:one-column-extensions,cor:r7-contained,lem:basepointfree-off-persistent,prop:contained-rank-two,prop:r7-central,prop:r7-collision,prop:r7-pointed,thm:induction,thm:r6}%
 \end{proof}
 
 For the four finite rows Certificate R7 contains the canonical

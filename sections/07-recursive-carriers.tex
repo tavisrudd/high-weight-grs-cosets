@@ -211,7 +211,7 @@ degree is four generically and one in characteristic two.  Constancy of the
 Hilbert polynomial in a flat projective family rules out the final assertion.
 The exact eliminations and the characteristic-\(2,3,5\) reductions are
 replayed by the stable-component certificates described in
-Section~\ref{sec:verification}.
+Appendix~\ref{sec:verification}.
 
 Lemma~\ref{lem:basepointfree-off-persistent} makes every pencil outside
 \(V(D)\) base-point-free.  An inseparable cubic pencil can occur only in
@@ -225,14 +225,15 @@ monodromy \(C_3\) or \(S_3\).  Its off-diagonal ordered-pair curve is
 reducible exactly in the cyclic case, and the noncollision reducibility is
 precisely the saturated residual factorization encoded by \(K\).  A pencil
 outside the displayed scheme therefore has geometric monodromy \(S_3\),
-which proves the last clause.
+which proves the last clause.%
+\uses{lem:basepointfree-off-persistent}%
 \end{proof}
 
 For every extension \(\Omega/k\), let \(U_{f,m}(\Omega)\) be the open set of
 ordered, pairwise distinct markers in \(\PP(E^\vee_\Omega)^m\) for which every
 successive contraction is nonzero.
 
-\begin{definition}[Coherent polar flag]
+\begin{definition}[Coherent polar flag]\label{def:coherent-polar-flag}
 A coherent polar flag from redundancy \(r\) to redundancy five is a sequence
 \[
  f=f_r,\qquad f_{j-1}=\iota_{\lambda_j}f_j
@@ -287,6 +288,7 @@ block family is nonempty exactly when \(b\mid e\), and its blocks are the
 projective \(\F_{p^b}\)-sublines of \(\PP^1(\F_{p^e})\)
 \cite[Prop.~11]{WangWuHu2026}.
 \end{proposition}
+\ReaderCites{WangWuHu2026}%
 
 \begin{proof}
 The displayed coordinate description shows that the support of
@@ -316,7 +318,7 @@ endpoint clause is the cited result of Wang--Wu--Hu; the carrier equality,
 Pascal nesting, and Hankel incidence above are independent of it.
 \end{proof}
 
-\begin{definition}[Reduced recursively contained carrier]
+\begin{definition}[Reduced recursively contained carrier]\label{def:reduced-recursive-carrier}
 Put \(m=r-5\).  For a geometric upper syndrome
 \([f]\in\PP(\Gamma^{r-1}E_\Omega)\) over any extension \(\Omega/k\), define
 the terminal contraction map
@@ -464,9 +466,11 @@ The consecutive-row part of Certificate SC verifies these substitutions,
 including the characteristic-three ruling and the
 characteristic-two successive supports, against the same incidence ideal.
 This exhausts every component and proves \eqref{eq:recursive-carrier} by
-induction on the flag length.
+induction on the flag length.%
+\uses{lem:uniform-collision,prop:maximal-lucas-union,prop:reduced-terminal-carrier}%
 \end{proof}
 
+\ReaderScope{scope:s4-polar}{Polar rank containment}%
 The four rows of the table say more than their union.  Read branch by
 branch, they identify the syndromes whose whole marker row space is trapped
 in the terminal bad scheme, and the modular carrier occurs only in
@@ -540,6 +544,7 @@ geometric, not merely rational, parameters: over \(\F_2\) the form
 \(e_1+\cdots+e_{n-1}\) has all three rational polars of rank at most two and
 itself has rank three.  Below, \(L_f\) is always taken over an algebraic
 closure, so this distinction never arises.
+\ReaderScopeEnd%
 
 \begin{proposition}[Trapped row spaces]
 \label{prop:trapped-row-space}%
@@ -620,7 +625,8 @@ Lemma~\ref{lem:polar-rank-two} again gives \([f]\in\cP_r\).
 \(m\geq3\) the two index ranges cover every coordinate and \(f=0\).  Pascal
 row \(4\) modulo two is \(1,0,0,0,1\), with adjacent zeros at \(j=2,3\), and
 row \(5\) is \(1,1,0,0,1,1\), with adjacent zeros at \(j=3\) only, so the two
-surviving loci are \(\cM^{\max}_{6,2}\) and \(\cM^{\max}_{7,2}\).
+surviving loci are \(\cM^{\max}_{6,2}\) and \(\cM^{\max}_{7,2}\).%
+\uses{lem:polar-rank-two,prop:reduced-terminal-carrier}%
 \end{proof}
 
 The union in \eqref{eq:recursive-carrier} therefore over-approximates the
@@ -632,6 +638,7 @@ squarefree members whenever \(q\) splits.  Thus \(\cP_5\) is where the
 counting argument of Section~\ref{sec:r5} fails, not where split witnesses
 fail to exist.
 
+\ReaderScope{scope:s4-orbits}{Persistent count and orbit law}%
 \begin{proposition}[Persistent count and orbit law]
 \label{prop:persistent-count-orbits}%
 \coverage{absent}%
@@ -649,6 +656,7 @@ affine coordinate \(z\) to \(z+nu\), \(u\in\F_q\).  Hence the tangent part is
 one \(\PGL_2(q)\)-orbit when \(p\nmid n\).  No complete tangent-orbit
 classification is asserted here when \(p\mid n\).
 \end{proposition}
+\ReaderCites{ZWK2020}%
 
 \begin{proof}
 The split-free identification and the count are
@@ -669,8 +677,10 @@ norm-one torus \(T\), acting by \(n\)-th powers; its normalizer inverts \(T\),
 and field Frobenius raises its elements to the \(p\)-th power.  The tangent
 normalization gives the displayed additive action.  These are the same
 uniform rank-two calculations instantiated at redundancies six and seven in
-Section~\ref{sec:r67}.
+Appendix~\ref{sec:r67}.%
+\uses{lem:rank-two-strata}%
 \end{proof}
+\ReaderScopeEnd%
 
 \begin{theorem}[Arbitrary-redundancy carrier theorem]
 \label{thm:recursive-carrier}%
@@ -697,6 +707,7 @@ identification uses the Seroussi--Roth extension theorem
 \cite{Dur1994}.  In characteristic two the containment holds under
 \(q\geq6r-22+\lfloor2\sqrt{6r-24}\rfloor\).
 \end{theorem}
+\ReaderCites{Dur1994,SeroussiRoth1986}%
 
 \begin{proof}
 Proposition~\ref{prop:trapped-row-space} identifies the syndromes whose
@@ -714,7 +725,8 @@ families and are split-free.  The threshold lies in the
 Seroussi--Roth--Dür radius range, so split-free and deep coincide.  The count
 and orbit law are Proposition~\ref{prop:persistent-count-orbits}, whose
 uniform calculation is instantiated, not assumed, at redundancies six and
-seven.
+seven.%
+\uses{prop:persistent-count-orbits,prop:trapped-row-space,thm:simultaneous-marker-escape}%
 \end{proof}
 
 The carrier theorem is fiberwise and reduced.  It makes no assertion about
@@ -749,6 +761,7 @@ For the following fixed-level ranges,
 More generally, the radius is \(r-1\) under the full-support
 hypotheses of Theorem~\ref{thm:main}, in every characteristic.
 \end{proposition}
+\ReaderCites{Dur1994,Kaipa2017,SeroussiRoth1986}%
 
 \begin{proof}
 The dual GRS code has dimension \(r\).  In each displayed range, and also

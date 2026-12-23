@@ -121,7 +121,7 @@ companion records but are not included in the paper's theorem set.
 The manuscript contains the mathematical proof from the explicit terminal
 scheme to the coding-theoretic classification. Its sole computer-algebra
 input to the uniform theorem is the reduced terminal decomposition in
-Proposition IV.2: the ordered-pair equation, elimination ideal, Hankel--Plücker
+Proposition 4.2: the ordered-pair equation, elimination ideal, Hankel--Plücker
 pullback, saturation, and resulting characteristic-wise primes are printed in
 the paper. Certificate SC supplies deterministic Python and Singular
 elimination replays. Recursive component selection, simultaneous marker
@@ -183,9 +183,9 @@ examples and exact trust semantics.
 
 ## Files
 
-- `high-weight-grs-cosets.pdf` is the 43-page archival paper.
+- `high-weight-grs-cosets.pdf` is the 49-page archival paper.
 - `high-weight-grs-cosets.tex` is its manuscript driver.
-- `high-weight-grs-cosets-tit.pdf` is the 31-page IEEE TIT version.
+- `high-weight-grs-cosets-tit.pdf` is the 35-page IEEE TIT version.
 - `high-weight-grs-cosets-tit.tex` is the corresponding submission driver.
 - `sections/` contains the common theorem spine and fixed R5--R7 refinements.
 - `supplement/companion-source/` preserves the R8--R10 companion record; its
@@ -211,8 +211,7 @@ deep-hole conjecture.
 
 This project was developed with extensive assistance from OpenAI Codex and
 Anthropic Claude. Under the author's direction, the systems assisted with proof
-exploration, literature research, exact computation, formal-proof development,
-verification, and manuscript drafting and revision. The author checked the
+exploration, literature research, exact computation, verification, and manuscript drafting and revision. The author checked the
 resulting arguments, computations, code, and cited sources, reviewed and edited
 all AI-assisted material, and assumes responsibility for all content.
 

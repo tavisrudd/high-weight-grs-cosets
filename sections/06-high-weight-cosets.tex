@@ -51,6 +51,8 @@ Let \(q=2^m\), let \(r\in\{6,7\}\), let \(A\subseteq\PP^1(\F_q)\) have size
       \(f\in\cM^{\max}_{r,2}\).
 \end{enumerate}
 \end{proposition}
+\ReaderCites{Dur1994,SeroussiRoth1986}%
+\ReaderInteractive{carrier}%
 
 \begin{proof}
 The substitutions \(x\mapsto x+ay\), \(y\mapsto\lambda y\), and
@@ -99,7 +101,8 @@ because \(r\leq q+1-s\); choose \(g\) moving a point of \(S\) to \(\infty\),
 so that \(gA\subseteq\F_q\), and a coset \(c+\F_4\) disjoint from \(gA\).
 Read as a quintic, \(t^4+t+(c^4+c)\) has the simple root \(\infty\) besides
 its four affine roots, all in \(gS\).  Lemma~\ref{lem:hankel} gives
-\(d_S(f)=d_{gS}(e_3)\leq5=r-2\).
+\(d_S(f)=d_{gS}(e_3)\leq5=r-2\).%
+\uses{lem:hankel,prop:r6-nucleus,prop:r7-central}%
 \end{proof}
 
 The range in~(a) cannot be dropped.  Over \(\F_8\) it fails at \(r=6\) for
@@ -192,7 +195,9 @@ from \(\cP_r\); when \(p=2\), \(r\in\{6,7\}\), and \(m\) is odd, it adds its
 \(q+1\) points at \(r=6\), respectively its one point at \(r=7\), which is the
 term \(\varepsilon_{r,q}\).  This gives \(N_{r-1}\).
 Syndrome vectors parametrize cosets, and every nonzero projective direction
-has \(q-1\) representatives, giving the literal coset counts.
+has \(q-1\) representatives, giving the literal coset counts.%
+\proves{thm:main}%
+\uses{lem:hankel,lem:rank-two-strata,prop:binary-carrier-support,thm:simultaneous-marker-escape}%
 \end{proof}
 
 For the full affine support \(A=\{\infty\}\), the theorem reads
@@ -226,6 +231,7 @@ points of \(\cM^{\max}_{r,2}\) when \(p=2\), \(r\in\{6,7\}\), and \(q\) is an
 odd power of two, give exactly the NMDS extensions; every other appended
 column has Singleton defect at least two.  For \(s=0\), the MDS class is empty.
 \end{corollary}
+\ReaderInteractive{shells}%
 
 \begin{proof}
 The old columns of \(H_S\) have no dependent set of at most \(r\) columns.
@@ -247,11 +253,13 @@ the reverse bound.  Thus its weight is exactly \(|S|+1-r\), and the extension
 is NMDS.
 Conversely, an NMDS extension has primal distance \(r\), so
 \eqref{eq:extension-distance} forces \(d_S(f)=r-1\).  The theorem now gives
-the stated classes.
+the stated classes.%
+\uses{thm:main}%
 \end{proof}
 
 \subsection{Family-aggregate NMDS enumerators}
 
+\ReaderScope{scope:s6-nmds}{Family-aggregate NMDS enumerators}%
 Put \(m=r-1\), \(N=|S|=q+1-s\), and define
 \[
  \mu_S(f)=\#\{T\subseteq S:|T|=m,\quad
@@ -311,6 +319,7 @@ enumerators and, when \(M_{\mathcal F}>0\), the family averages.  They do not
 assert that individual extensions in one family have equal weight
 distributions.
 \end{theorem}
+\ReaderCites{MeneghettiPellegriniSala2020}%
 
 When \(p=2\), \(r\in\{6,7\}\), and \(q\) is an odd power of two, the carrier
 \(\cM^{\max}_{r,2}\) is a further NMDS family.  Its aggregate
@@ -339,5 +348,7 @@ Equation~\eqref{eq:nmds-minimum-coefficient} gives
  &+(-1)^i\binom Ki A_r(\widehat C_f),\qquad 1\leq i\leq K.
 \end{align*}
 Summing this identity over the \(M_{\mathcal F}\) directions in a family proves
-\eqref{eq:aggregate-nmds-enumerator} and the final assertion.
+\eqref{eq:aggregate-nmds-enumerator} and the final assertion.%
+\uses{thm:main}%
 \end{proof}
+\ReaderScopeEnd%

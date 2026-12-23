@@ -1,0 +1,18 @@
+.hwg .hwg-row { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:.25em .45em; margin:.35em 0 }
+.hwg .hwg-grid { display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:.3em; margin:.45em 0 }
+.hwg .hwg-coset { border:1px solid var(--rule); border-radius:4px; padding:.3em; background:transparent }
+.hwg .hwg-coset.is-free { border-color:var(--blue); background:color-mix(in srgb,var(--blue) 9%,transparent) }
+.hwg .hwg-coset.is-hit { border-color:var(--rust); background:color-mix(in srgb,var(--rust) 8%,transparent) }
+.hwg .hwg-coset-head { text-align:center; color:var(--muted); margin:0 0 .25em }
+.hwg .hwg-coset.is-free .hwg-coset-head { color:var(--blue) }
+.hwg .hwg-coset.is-hit .hwg-coset-head { color:var(--rust) }
+.hwg .hwg-pts { display:flex; flex-wrap:wrap; justify-content:center; gap:.2em }
+.hwg .hwg-pts button { padding:.2em .38em; min-width:2.3em }
+.hwg .hwg-pts button[aria-pressed="true"],
+.hwg .hwg-inf button[aria-pressed="true"] { border-color:var(--rust); color:var(--rust); background:color-mix(in srgb,var(--rust) 16%,transparent) }
+.hwg .hwg-pts button.is-witness,
+.hwg .hwg-inf button.is-witness { border-color:var(--blue); outline:2px solid var(--blue); outline-offset:-1px; color:var(--blue); background:color-mix(in srgb,var(--blue) 18%,transparent) }
+.hwg .hwg-inf { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:.4em; margin:.3em 0 }
+@media (max-width: 520px) {
+  .hwg .hwg-grid { grid-template-columns:repeat(2, minmax(0, 1fr)) }
+}
